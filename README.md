@@ -1,4 +1,10 @@
-# joey-releases (privado)
+# joey-releases
 
-APK del port personal. La app lee `version.txt` y baja `joey.apk` si hay una versión nueva.
-No hacer público: el APK contiene código derivado del juego.
+Builds de Joey the Passion (port personal, no oficial) para Android, Mac y Windows.
+Cada cliente lee el `version.txt` de su carpeta y baja la versión nueva desde este repo público, sin token.
+
+- Android: `joey.apk` (versión en `version.txt`)
+- Mac: `mac/joey_mac.zip` (código fuente + script de compilación)
+- Windows: `windows/joey_windows.zip` (exe precompilado)
+
+Los datos del juego (`data.dat`, `Voice.dat`) no se incluyen: cada uno usa los de su propia copia.
