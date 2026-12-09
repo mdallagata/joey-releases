@@ -1,0 +1,12 @@
+Joey the Passion (port) - app para Mac (chip Apple o Intel, macOS 11 o mas nuevo)
+
+1. Descomprimi Joey.zip y arrastra Joey.app a la carpeta Aplicaciones.
+2. La primera vez macOS avisa que no puede verificar al desarrollador (la app no esta firmada por Apple):
+   abri Configuracion del Sistema > Privacidad y seguridad, baja hasta el final y toca "Abrir igual".
+   Despues abre normal con doble clic.
+3. Al abrirla te pide el archivo data.dat de tu copia del juego (si Voice.dat esta en la misma carpeta,
+   tambien se copia) y los idiomas. Los datos del juego no vienen incluidos.
+4. Se actualiza sola cada vez que la abris.
+Para cambiar el idioma: abri la app con la tecla Option (alt) apretada.
+Partida, cuenta y datos: ~/Library/Application Support/dallagata/joey (la misma partida que jugar.command).
+Proyecto personal, no oficial.
