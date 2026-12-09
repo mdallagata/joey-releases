@@ -29,7 +29,7 @@ El juego se reescribió en C con SDL3 a partir del estudio del ejecutable origin
 1. Bajá [joey_windows.zip](https://github.com/mdallagata/joey-releases/raw/main/windows/joey_windows.zip) y descomprimilo.
 2. Copiá `data.dat` (y `Voice.dat`) de tu copia del juego a la carpeta `datos`.
    En una instalación típica están en `C:\Program Files (x86)\KONAMI\Yu-Gi-Oh! Power of Chaos JOEY THE PASSION\`.
-3. Doble clic en `jugar.bat`. Si Windows muestra "Windows protegió su PC": **Más información → Ejecutar de todas formas**.
+3. Doble clic en `joey.exe` (se actualiza solo). Si Windows muestra "Windows protegió su PC": **Más información → Ejecutar de todas formas**.
 
 ### Mac (chip Apple o Intel, macOS 11+)
 1. Bajá [Joey.zip](https://github.com/mdallagata/joey-releases/raw/main/mac/app/Joey.zip), descomprimilo y arrastrá **Joey.app** a Aplicaciones.
