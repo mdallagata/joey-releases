@@ -24,6 +24,8 @@ El juego se reescribió en C con SDL3 a partir del estudio del ejecutable origin
 - Duelo vertical y controles táctiles en el celular: diálogos, menús y lista de cartas pensados para el dedo, con letra grande. En PC se juega como el original.
 - Gráficos y letras en alta resolución: nítido en Full HD, 2K y 4K, y sin bordes negros en pantallas 16:9.
 - ATK/DEF de cada monstruo a la vista en el campo (azul si subió, rojo si bajó).
+- Online con dos modos: Ranked (rival al azar, cuenta para el ranking y al ganar te llevás una copia de una carta del rival) y Normal (con amigos, sin nada en juego).
+- En el celular: volumen separado, vibración, botón Atrás, toques más fáciles y pantalla encendida durante el duelo.
 - Joey comenta el duelo con su voz y sus frases originales: invocaciones, golpes, trampas, pocos LP (en el celular, sin frenar la partida).
 - En el celular, si salís de la app en medio de un duelo, al volver seguís donde estabas.
 - Guardado en la nube (cuenta de Google): la misma partida en el celular, la Mac y la PC.

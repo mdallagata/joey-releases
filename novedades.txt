@@ -1,3 +1,10 @@
+Versión 0.32
+• Online: nuevo menú con el estilo del juego, modos Ranked y Normal
+• Ranked: al ganar te llevás una copia de una carta al azar del rival
+• Arreglado: al entrar al online ya no salta directo a crear partida
+• Opciones: volumen de música, efectos y voces, y vibración
+• Botón Atrás, toques más fáciles, pantalla encendida en el duelo
+
 Versión 0.31
 • Torneo: si salís de la app en medio de un duelo, al volver seguís en el mismo match con su marcador
 
