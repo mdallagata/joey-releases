@@ -1,0 +1,56 @@
+Versión 0.27
+• Novedades con el estilo del panel; actualizaciones sin reinstalar
+
+Versión 0.26
+• Novedades al día
+
+Versión 0.24
+• Modo TORNEO (al mejor de 3), Rango y Repetición
+• Online: chat, zumbido, notas de voz, conectados, LAN y cambiar nick
+• Más pantallas en vertical (opciones, online, nivel y premio)
+• Arreglo al elegir cartas en vertical
+
+Versión 0.23
+• Busca data.dat, Voice.dat y hd.dat en Descargas, WhatsApp y Telegram
+
+Versión 0.22
+• Arreglo del cierre del panel
+
+Versión 0.21
+• Online: amigos, invitaciones, rankings y partida rápida
+• Joey vuelve a hablar sin frenar el duelo
+• Diálogos, menús y lista de cartas más grandes
+• ATK/DEF a la vista en el campo
+• Imágenes HD opcionales con hd.dat
+
+Versión 0.20
+• Gráficos y letras en alta resolución (nítidos en pantallas Full HD y 2K)
+
+Versión 0.19
+• Modo ONLINE (beta): duelo contra otra persona con tu cuenta
+• Joey juega más parecido al original
+• Animaciones nuevas: barajar, moneda, dado y fusión
+
+Versión 0.18
+• Letra nueva, más grande y con tildes
+• Las cartas en otros idiomas muestran bien los acentos
+• Piedra, papel o tijera con un solo toque
+
+Versión 0.17
+• Pantalla de título en vertical con fondo nuevo
+• Detalle de magias y trampas con su subtipo
+• Armado de mazo cómodo en el celular con búsqueda, filtros y zoom
+• Soporte de joystick
+• El panel muestra la versión y las novedades
+
+Versión 0.16
+• Ajustes en los créditos
+
+Versión 0.15
+• Duelo en vertical rediseñado (tablero a todo el ancho, fases y botones abajo, fondo con arte)
+• Detalle de carta con descripción
+• Elegir idioma del texto y de las voces
+• Nueva pantalla de CRÉDITOS
+
+Versión 0.14
+• Se actualiza solo sin token
