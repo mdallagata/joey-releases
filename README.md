@@ -8,13 +8,24 @@ El juego se reescribió en C con SDL3 a partir del estudio del ejecutable origin
 
 **Estado:** beta cerrada · Progreso en vivo: https://claude.ai/artifact/5VXPCAg4x2GyAfd2EjpMxq
 
+## Índice
+
+- [Qué tiene](#qué-tiene)
+- [Instalación](#instalación): [Android](#android) · [Windows](#windows) · [Mac](#mac-chip-apple-o-intel-macos-11)
+- [Imágenes en alta resolución (opcional)](#imágenes-en-alta-resolución-opcional)
+- [Online (en prueba)](#online-en-prueba)
+- [Reportar errores](#reportar-errores)
+- [Compilar](#compilar)
+
 ## Qué tiene
 
 - Campaña completa contra Joey con su IA original, niveles, rachas y premios de cartas.
 - Las 350 cartas del set de Joey con sus efectos.
-- Duelo vertical y controles táctiles en el celular; en PC se ve y se juega como el original.
+- Duelo vertical y controles táctiles en el celular: diálogos, menús y lista de cartas pensados para el dedo, con letra grande. En PC se juega como el original.
+- Gráficos y letras en alta resolución: nítido en Full HD, 2K y 4K, y sin bordes negros en pantallas 16:9.
+- ATK/DEF de cada monstruo a la vista en el campo (azul si subió, rojo si bajó).
 - Guardado en la nube (cuenta de Google): la misma partida en el celular, la Mac y la PC.
-- Online básico por código entre dos jugadores (en prueba).
+- Online entre dos jugadores (en prueba): amigos, invitaciones, rankings y partida rápida.
 - Se actualiza solo en las tres plataformas.
 
 ## Instalación
@@ -22,23 +33,34 @@ El juego se reescribió en C con SDL3 a partir del estudio del ejecutable origin
 ### Android
 1. Bajá el APK: [joey.apk](https://github.com/mdallagata/joey-releases/raw/main/joey.apk)
 2. Abrilo y aceptá instalar apps de origen desconocido si el celular lo pide.
-3. Abrí **Joey the Passion**: en el launcher tocá importar archivos y elegí `data.dat` (y `Voice.dat` si lo tenés). Pasalos antes al celular desde tu copia del juego.
+3. Abrí **Joey the Passion**: en el panel tocá **Copiar data.dat / Voice.dat / hd.dat** y elegí `data.dat` (obligatorio) y, si los tenés, `Voice.dat` y `hd.dat`. Pasalos antes al celular desde tu copia del juego.
 4. Opcional: iniciá sesión con Google para guardar en la nube y jugar online.
 
 ### Windows
 1. Bajá [joey_windows.zip](https://github.com/mdallagata/joey-releases/raw/main/windows/joey_windows.zip) y descomprimilo.
-2. Copiá `data.dat` (y `Voice.dat`) de tu copia del juego a la carpeta `datos`.
+2. Copiá `data.dat` (y, si los tenés, `Voice.dat` y `hd.dat`) a la carpeta `datos`.
    En una instalación típica están en `C:\Program Files (x86)\KONAMI\Yu-Gi-Oh! Power of Chaos JOEY THE PASSION\`.
 3. Doble clic en `joey.exe` (se actualiza solo). Si Windows muestra "Windows protegió su PC": **Más información → Ejecutar de todas formas**.
 
 ### Mac (chip Apple o Intel, macOS 11+)
 1. Bajá [Joey.zip](https://github.com/mdallagata/joey-releases/raw/main/mac/app/Joey.zip), descomprimilo y arrastrá **Joey.app** a Aplicaciones.
 2. La primera vez macOS avisa que no puede verificar al desarrollador: **Configuración del Sistema → Privacidad y seguridad → Abrir igual**.
-3. Al abrirla te pide `data.dat` de tu copia del juego (y copia `Voice.dat` si está en la misma carpeta).
+3. Al abrirla te pide `data.dat` de tu copia del juego (y copia `Voice.dat` y `hd.dat` si están en la misma carpeta). `hd.dat` también se puede agregar después desde el lanzador del juego.
+
+## Imágenes en alta resolución (opcional)
+
+El juego puede usar las imágenes de la interfaz reescaladas x2 con IA (estilo anime): menús, tablero, efectos, retratos. Van en un archivo aparte, `hd.dat`, que **cada uno genera con su propia copia del juego** (no se distribuye, porque es arte del original). Sin `hd.dat` el juego se ve igual que siempre.
+
+La herramienta viene en el zip de Mac (`herramientas/hd/armar_hd.sh`; necesita [Real-ESRGAN ncnn](https://github.com/xinntao/Real-ESRGAN)): toma tu `data.dat` y arma `hd.dat` (~140 MB sin las cartas). Después copialo junto a `data.dat`.
 
 ## Online (en prueba)
 
-Desde el título: **ONLINE** → la primera vez elegís un nickname → **Crear partida** te da un código de 6 letras para pasarle a tu rival, que entra con **Unirse**. Las partidas son por turnos: cuando le toca al otro aparece "Esperando al rival" con un botón para actualizar. Se juega con el mazo inicial de la campaña y no da premios.
+Desde el título: **ONLINE** → la primera vez elegís un nickname (único) y después:
+- **Partida rápida**: te junta con otro jugador que esté buscando.
+- **Amigos**: agregás gente desde **Rankings** o por su nick, y con **Invitar** le llega la invitación para aceptarla. Sin códigos.
+- **Crear partida / Unirse**: el código de 6 letras sigue funcionando.
+
+Las partidas son por turnos y se actualizan solas apenas juega el rival. Hay revancha al terminar, rendición, y una partida sin jugadas por 24 h se cierra. Se juega con el mazo inicial de la campaña y no da premios.
 
 ## Reportar errores
 
