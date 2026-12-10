@@ -1,3 +1,7 @@
+Versión 0.30
+• Tablero en vertical: nombre del rival y cartas en el cementerio
+• Joey comenta más: al dar vuelta cartas, cambiar posición y terminar el turno
+
 Versión 0.29
 • Joey comenta el duelo con su voz (invocaciones, golpes, trampas, pocos LP)
 • Repetición: botón Salir más grande en vertical
