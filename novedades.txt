@@ -1,3 +1,6 @@
+Versión 0.31
+• Torneo: si salís de la app en medio de un duelo, al volver seguís en el mismo match con su marcador
+
 Versión 0.30
 • Tablero en vertical: nombre del rival y cartas en el cementerio
 • Joey comenta más: al dar vuelta cartas, cambiar posición y terminar el turno
