@@ -1,3 +1,8 @@
+Versión 0.33
+• Online: podés editar tu mazo del online desde el menú (es aparte del de la campaña)
+• Ranked: el premio de carta ya no tiene tope por día ni por rival
+• Fusion Gate: si la tiene Joey en el campo, ahora podés usarla vos también
+
 Versión 0.32
 • Online: nuevo menú con el estilo del juego, modos Ranked y Normal
 • Ranked: al ganar te llevás una copia de una carta al azar del rival
