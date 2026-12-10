@@ -30,7 +30,8 @@ El juego se reescribió en C con SDL3 a partir del estudio del ejecutable origin
 - Online entre dos jugadores (en prueba): amigos, invitaciones, rankings con ELO, partida rápida y revancha.
 - Se actualiza solo en las tres plataformas.
 
-**En camino:** modo torneo, duelo por LAN, chat, zumbido y notas de voz en el online, lista de conectados y cambio de nick.
+- Modo TORNEO (al mejor de 3 contra Joey), Rango del duelista y Repetición del último duelo.
+- Online: chat, zumbido, notas de voz, lista de conectados, duelo por LAN y cambio de nick (en prueba).
 
 ## Instalación
 
@@ -55,7 +56,7 @@ El juego se reescribió en C con SDL3 a partir del estudio del ejecutable origin
 
 El juego puede usar las imágenes de la interfaz reescaladas x2 con IA (estilo anime): menús, tablero, efectos, retratos. Van en un archivo aparte, `hd.dat`, que **cada uno genera con su propia copia del juego** (no se distribuye, porque es arte del original). Sin `hd.dat` el juego se ve igual que siempre.
 
-La herramienta que arma `hd.dat` a partir de tu `data.dat` (usa [Real-ESRGAN ncnn](https://github.com/xinntao/Real-ESRGAN), ~140 MB sin las cartas) se publica con la próxima versión. Después se copia junto a `data.dat`.
+La herramienta que arma `hd.dat` a partir de tu `data.dat` (usa [Real-ESRGAN ncnn](https://github.com/xinntao/Real-ESRGAN), ~144 MB con todas las cartas) viene en el zip de Mac (`herramientas/hd/armar_hd.sh`, necesita ImageMagick). Después se copia junto a `data.dat`.
 
 ## Online (en prueba)
 
