@@ -6,7 +6,7 @@ El juego se reescribió en C con SDL3 a partir del estudio del ejecutable origin
 > ⚠️ **Este repo no incluye ningún archivo del juego.** Para jugar necesitás tu propia copia original de Joey the Passion, de donde salen `data.dat` (obligatorio) y `Voice.dat` (voces, opcional).
 > Proyecto personal, sin fines de lucro y sin relación con Konami. Yu-Gi-Oh! y Power of Chaos son marcas de sus respectivos dueños.
 
-**Estado:** beta cerrada · Progreso en vivo: https://claude.ai/artifact/5VXPCAg4x2GyAfd2EjpMxq
+**Estado:** beta cerrada · Progreso en vivo: https://claude.ai/artifact/MCWdTCTkeLGENYxQVYze5w
 
 ## Índice
 
@@ -51,7 +51,7 @@ El juego se reescribió en C con SDL3 a partir del estudio del ejecutable origin
 
 El juego puede usar las imágenes de la interfaz reescaladas x2 con IA (estilo anime): menús, tablero, efectos, retratos. Van en un archivo aparte, `hd.dat`, que **cada uno genera con su propia copia del juego** (no se distribuye, porque es arte del original). Sin `hd.dat` el juego se ve igual que siempre.
 
-La herramienta viene en el zip de Mac (`herramientas/hd/armar_hd.sh`; necesita [Real-ESRGAN ncnn](https://github.com/xinntao/Real-ESRGAN)): toma tu `data.dat` y arma `hd.dat` (~140 MB sin las cartas). Después copialo junto a `data.dat`.
+La herramienta que arma `hd.dat` a partir de tu `data.dat` (usa [Real-ESRGAN ncnn](https://github.com/xinntao/Real-ESRGAN), ~140 MB sin las cartas) se publica con la próxima versión. Después se copia junto a `data.dat`.
 
 ## Online (en prueba)
 
