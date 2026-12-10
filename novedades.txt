@@ -1,3 +1,7 @@
+Versión 0.28
+• Botón LAN del submenú: duelo en red local
+• Torneo: marcador más grande en vertical y premio de 3 cartas
+
 Versión 0.27
 • Novedades con el estilo del panel; actualizaciones sin reinstalar
 
