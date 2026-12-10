@@ -1,3 +1,8 @@
+Versión 0.29
+• Joey comenta el duelo con su voz (invocaciones, golpes, trampas, pocos LP)
+• Repetición: botón Salir más grande en vertical
+• Actualizaciones: se borra el APK descargado y la app se reabre sola
+
 Versión 0.28
 • Botón LAN del submenú: duelo en red local
 • Torneo: marcador más grande en vertical y premio de 3 cartas
