@@ -24,16 +24,20 @@ El juego se reescribió en C con SDL3 a partir del estudio del ejecutable origin
 - Duelo vertical y controles táctiles en el celular: diálogos, menús y lista de cartas pensados para el dedo, con letra grande. En PC se juega como el original.
 - Gráficos y letras en alta resolución: nítido en Full HD, 2K y 4K, y sin bordes negros en pantallas 16:9.
 - ATK/DEF de cada monstruo a la vista en el campo (azul si subió, rojo si bajó).
+- Joey habla durante el duelo con su voz y sus frases originales (en el celular, sin frenar la partida).
+- En el celular, si salís de la app en medio de un duelo, al volver seguís donde estabas.
 - Guardado en la nube (cuenta de Google): la misma partida en el celular, la Mac y la PC.
-- Online entre dos jugadores (en prueba): amigos, invitaciones, rankings y partida rápida.
+- Online entre dos jugadores (en prueba): amigos, invitaciones, rankings con ELO, partida rápida y revancha.
 - Se actualiza solo en las tres plataformas.
+
+**En camino:** modo torneo, duelo por LAN, chat, zumbido y notas de voz en el online, lista de conectados y cambio de nick.
 
 ## Instalación
 
 ### Android
 1. Bajá el APK: [joey.apk](https://github.com/mdallagata/joey-releases/raw/main/joey.apk)
 2. Abrilo y aceptá instalar apps de origen desconocido si el celular lo pide.
-3. Abrí **Joey the Passion**: en el panel tocá **Copiar data.dat / Voice.dat / hd.dat** y elegí `data.dat` (obligatorio) y, si los tenés, `Voice.dat` y `hd.dat`. Pasalos antes al celular desde tu copia del juego.
+3. Abrí **Joey the Passion**: en el panel tocá **Copiar data.dat / Voice.dat / hd.dat** y elegí `data.dat` (obligatorio) y, si los tenés, `Voice.dat` y `hd.dat`. Pasalos antes al celular desde tu copia del juego: el panel los busca en Descargas, WhatsApp y Telegram.
 4. Opcional: iniciá sesión con Google para guardar en la nube y jugar online.
 
 ### Windows
