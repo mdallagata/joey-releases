@@ -1,3 +1,6 @@
+Versión 0.35
+• Un solo mazo: el online usa el mismo mazo de la campaña (Editar mazo desde el menú online cambia ese)
+
 Versión 0.34
 • Arreglado: la 0.33 salió con una versión vieja del juego (menú online y traducción de cartas); vuelve todo lo de la 0.32 más lo nuevo
 • Online: podés editar tu mazo del online desde el menú (es aparte del de la campaña)
