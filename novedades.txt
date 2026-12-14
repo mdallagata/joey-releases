@@ -1,3 +1,6 @@
+Versión 0.48
+• Reportes privados con Google y captura opcional, sin cuenta de GitHub.
+
 Versión 0.47
 • Pasar de defensa a ataque ya no consume el ataque del turno. Total Defense Shogun puede atacar en defensa boca arriba.
 • Se vuelve a comprobar al atacante después de las respuestas a la declaración de ataque.
