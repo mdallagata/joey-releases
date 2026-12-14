@@ -1,3 +1,6 @@
+Versión 0.51
+• Validamos los mazos de ambos jugadores y detectamos fusiones desincronizadas. La recuperación protege el perfil local si la copia en la nube es inválida.
+
 Versión 0.50
 • Reducimos el tamaño de los indicadores de ATK y DEF en móvil y corregimos las proporciones de Joey cuando habla.
 
