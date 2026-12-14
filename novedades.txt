@@ -1,3 +1,10 @@
+Versión 0.40
+• Android permite elegir los archivos del juego sin acceso general al almacenamiento y evita descargar dos veces el motor al actualizar el APK.
+• Chat adaptado al modo vertical con últimas jugadas. Tocá el campo de texto para escribir.
+• Tocá la imagen en el editor de mazos para ampliarla. Ajustamos las animaciones de ataque e invocación.
+• Royal Command ahora niega efectos FLIP pendientes. El online comprueba también el mazo de fusión y modificadores de combate.
+• Actualicen ambos jugadores y creen una sala nueva.
+
 Versión 0.37
 • Penguin Soldier y Morphing Jar #2 ahora resuelven el efecto después del daño y la destrucción en combate.
 • Borde verde para atacantes disponibles, cartas atenuadas tras atacar y botones de batalla y fin de turno más separados.
