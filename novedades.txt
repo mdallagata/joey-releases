@@ -1,3 +1,6 @@
+Versión 0.52
+• Ajustamos la sombra del mazo, las listas de cartas y las animaciones de barajado, fusión, moneda y dado.
+
 Versión 0.51
 • Validamos los mazos de ambos jugadores y detectamos fusiones desincronizadas. La recuperación protege el perfil local si la copia en la nube es inválida.
 
