@@ -1,3 +1,6 @@
+Versión 0.49
+• Ajustamos el orden de Fairy Box y la selección de respuestas de la IA. Probamos el daño y la devolución del atacante con Penguin Soldier.
+
 Versión 0.48
 • Reportes privados con Google y captura opcional, sin cuenta de GitHub.
 
