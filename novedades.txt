@@ -3,7 +3,7 @@ Versión 0.46
 • Al retomar una partida, se comprueban las jugadas pendientes guardadas en ese dispositivo. Si hay conflicto se usa la copia de la nube. El límite de 24 horas requiere una lectura reciente del servidor.
 • El historial muestra imágenes de cartas públicas. En el chat podés cancelar una grabación y ver cuándo escribe el rival. El indicador transmite la hora de escritura, sin el borrador.
 • Buscá cartas por nombre o efecto en el editor móvil y revisá la composición del mazo. Ajustamos el robo, los sacrificios, la destrucción y la fusión.
-• Actualicen ambos jugadores y creen una sala nueva. Seguimos probando la recuperación tras cortes de internet en equipos reales.
+• Actualicen ambos jugadores y creen una sala nueva. Queda por probar la recuperación tras cortes de internet en equipos reales.
 
 Versión 0.43
 • Cyber-Stein solo permite elegir fusiones. Cancelar los tributos de Amazon Archer o Hysteric Fairy conserva los monstruos. Bazoo permite cancelar antes de retirar la primera carta.
