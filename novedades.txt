@@ -1,3 +1,9 @@
+Versión 0.43
+• Cyber-Stein solo permite elegir fusiones. Cancelar los tributos de Amazon Archer o Hysteric Fairy conserva los monstruos. Bazoo permite cancelar antes de retirar la primera carta.
+• Online descarta jugadas incompletas y detecta cuando falta un objetivo en lugar de elegir otra carta por su posición.
+• El chat divide los mensajes largos en varias líneas. El editor de mazos muestra cuántas cartas faltan para llegar a 40 y resalta las acciones disponibles.
+• Actualicen ambos jugadores y creen una sala nueva.
+
 Versión 0.40
 • Android permite elegir los archivos del juego sin acceso general al almacenamiento y evita descargar dos veces el motor al actualizar el APK.
 • Chat adaptado al modo vertical con últimas jugadas. Tocá el campo de texto para escribir.
