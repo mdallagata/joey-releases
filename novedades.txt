@@ -1,3 +1,11 @@
+Versión 0.37
+• Penguin Soldier y Morphing Jar #2 ahora resuelven el efecto después del daño y la destrucción en combate.
+• Borde verde para atacantes disponibles, cartas atenuadas tras atacar y botones de batalla y fin de turno más separados.
+• Números más grandes en celular y vibraciones distintas para daño y destrucción.
+• Mejoras de barajado, fusión, envío al cementerio y cambios de fase.
+• Reconexión automática, estado del rival e historial local por cuenta. Los reportes incluyen jugadas recientes. Revisalos antes de publicarlos.
+• Para jugar online actualicen ambos y creen una sala nueva.
+
 Versión 0.36
 • Online: cada jugador usa su propio mazo. Actualicen ambos y creen una sala nueva. Las partidas anteriores sin mazos guardados no se pueden retomar.
 • Hace falta iniciar sesión con Google y tener conexión al entrar. Usá la misma cuenta de tu partida.
