@@ -1,3 +1,9 @@
+Versión 0.47
+• Pasar de defensa a ataque ya no consume el ataque del turno. Total Defense Shogun puede atacar en defensa boca arriba.
+• Se vuelve a comprobar al atacante después de las respuestas a la declaración de ataque.
+• En campaña, si el contador supera 19 y todo el premio está repetido, podés tocar para ver el segundo sorteo. Se guarda solo el resultado final. Puede volver a salir una repetida.
+• Para jugar online actualicen ambos jugadores y creen una sala nueva.
+
 Versión 0.46
 • Fusiones y rituales con campo lleno exigen materiales que liberen espacio. El borde dorado indica un efecto de monstruo disponible.
 • Al retomar una partida, se comprueban las jugadas pendientes guardadas en ese dispositivo. Si hay conflicto se usa la copia de la nube. El límite de 24 horas requiere una lectura reciente del servidor.
