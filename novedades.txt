@@ -1,3 +1,9 @@
+Versión 0.36
+• Online: cada jugador usa su propio mazo. Actualicen ambos y creen una sala nueva. Las partidas anteriores sin mazos guardados no se pueden retomar.
+• Hace falta iniciar sesión con Google y tener conexión al entrar. Usá la misma cuenta de tu partida.
+• Mantené pulsada una carta para ampliarla y tocá de nuevo para cerrar.
+• Menú del duelo: Reportar un error abre un borrador público en GitHub. Revisalo antes de enviarlo.
+
 Versión 0.35
 • Un solo mazo: el online usa el mismo mazo de la campaña (Editar mazo desde el menú online cambia ese)
 

@@ -1,12 +1,16 @@
 # Joey the Passion — port nativo (beta cerrada)
 
 Port no oficial y hecho por fans de **Yu-Gi-Oh! Power of Chaos: Joey the Passion** (PC, 2004) para **Android, Mac y Windows**.
-El juego se reescribió en C con SDL3 a partir del estudio del ejecutable original: misma interfaz, mismas reglas y la misma IA de Joey, ahora también en el celular.
+El juego se reescribió en C con SDL3 a partir del estudio del ejecutable original: la beta todavía tiene diferencias de lógica y animaciones respecto al original.
 
 > ⚠️ **Este repo no incluye ningún archivo del juego.** Para jugar necesitás tu propia copia original de Joey the Passion, de donde salen `data.dat` (obligatorio) y `Voice.dat` (voces, opcional).
 > Proyecto personal, sin fines de lucro y sin relación con Konami. Yu-Gi-Oh! y Power of Chaos son marcas de sus respectivos dueños.
 
-**Estado:** beta cerrada · Progreso en vivo: https://claude.ai/artifact/MCWdTCTkeLGENYxQVYze5w
+**Estado:** beta cerrada · Progreso en vivo: https://mdallagata.github.io/joey-landing/
+
+**Actualización del 14 de diciembre** · Android 0.36, Windows 26, Joey.app 11 y paquete Mac 32. Para jugar se requiere conexión al iniciar y una cuenta de Google. Usá la misma cuenta de tu partida. Para jugar online, ambos deben actualizar y crear una sala nueva. Los duelos anteriores sin mazos guardados son incompatibles.
+
+[Reportar un error](https://github.com/mdallagata/joey-landing/issues/new?template=error.md) · Los informes son públicos. No compartas datos personales ni códigos de partida.
 
 ## Índice
 
@@ -41,7 +45,7 @@ El juego se reescribió en C con SDL3 a partir del estudio del ejecutable origin
 1. Bajá el APK: [joey.apk](https://github.com/mdallagata/joey-releases/raw/main/joey.apk)
 2. Abrilo y aceptá instalar apps de origen desconocido si el celular lo pide.
 3. Abrí **Joey the Passion**: en el panel tocá **Copiar data.dat / Voice.dat / hd.dat** y elegí `data.dat` (obligatorio) y, si los tenés, `Voice.dat` y `hd.dat`. Pasalos antes al celular desde tu copia del juego: el panel los busca en Descargas, WhatsApp y Telegram.
-4. Opcional: iniciá sesión con Google para guardar en la nube y jugar online.
+4. Iniciá sesión con Google para jugar. Se necesita conexión al entrar.
 
 ### Windows
 1. Bajá [joey_windows.zip](https://github.com/mdallagata/joey-releases/raw/main/windows/joey_windows.zip) y descomprimilo.
