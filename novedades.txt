@@ -1,3 +1,6 @@
+Versión 0.53
+• Pausamos música, voces y efectos al minimizar. Si falla la próxima pista, la música anterior recupera su volumen.
+
 Versión 0.52
 • Ajustamos la sombra del mazo, las listas de cartas y las animaciones de barajado, fusión, moneda y dado.
 
