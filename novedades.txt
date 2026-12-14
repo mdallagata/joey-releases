@@ -1,3 +1,6 @@
+Versión 0.54
+• El launcher de Android ahora indica si encontró data.dat, Voice.dat y hd.dat. Conserva el archivo anterior si la nueva importación está vacía.
+
 Versión 0.53
 • Pausamos música, voces y efectos al minimizar. Si falla la próxima pista, la música anterior recupera su volumen.
 
