@@ -1,3 +1,8 @@
+Versión 0.70
+• Premio: como en el original, cuando toca te pregunta «¿Quieres robar otra carta?» (Sí / No)
+• Amigos de ida y vuelta: si agregás a alguien, vos también quedás en su lista
+• En Amigos se ve quién está en línea, jugando o desconectado
+
 Versión 0.69
 • Si hay una versión nueva hay que actualizar para jugar (se puede terminar la partida online que tengas en curso)
 • Online: sin «Editar mazo» (se edita desde el menú normal) ni «Red local» (está en Modo Duelo)
