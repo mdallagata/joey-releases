@@ -8,7 +8,7 @@ El juego se reescribió en C con SDL3 a partir del estudio del ejecutable origin
 
 **Estado:** beta cerrada · Progreso en vivo: https://mdallagata.github.io/joey-landing/
 
-**Actualización del 15 de diciembre** · Android 0.64, Windows 54, Joey.app 39 y paquete Mac 60. En Android usá «Elegir archivos del juego» para importar varios archivos juntos sin dar acceso a todo el almacenamiento. Para jugar se requiere conexión al iniciar y una cuenta de Google. Usá la misma cuenta de tu partida. Para jugar online, ambos deben actualizar y crear una sala nueva. Los duelos anteriores sin mazos guardados son incompatibles.
+**Actualización del 15 de diciembre** · Android 0.64, Windows 54, Joey.app 39 y paquete Mac 60. En Android usá «Elegir archivos» para importar varios archivos juntos sin dar acceso a todo el almacenamiento. Para jugar se requiere conexión al iniciar y una cuenta de Google. Usá la misma cuenta de tu partida. Para jugar online, ambos deben actualizar y crear una sala nueva. Los duelos anteriores sin mazos guardados son incompatibles.
 
 [Reportar un error](https://mdallagata.github.io/joey-landing/reportar.html) · Usá Google. El reporte es privado.
 
@@ -44,14 +44,14 @@ El juego se reescribió en C con SDL3 a partir del estudio del ejecutable origin
 ### Android
 1. Bajá el APK: [joey.apk](https://github.com/mdallagata/joey-releases/raw/main/joey.apk)
 2. Abrilo y aceptá instalar apps de origen desconocido si el celular lo pide.
-3. Abrí **Joey the Passion**: en el panel tocá **Copiar data.dat / Voice.dat / hd.dat** y elegí `data.dat` (obligatorio) y, si los tenés, `Voice.dat` y `hd.dat`. Pasalos antes al celular desde tu copia del juego: el panel los busca en Descargas, WhatsApp y Telegram.
+3. Abrí **Joey the Passion**: en el panel tocá **Elegir archivos** y elegí `data.dat` (obligatorio) y, si los tenés, `Voice.dat` y `hd.dat`. Pasalos antes al celular desde tu copia del juego: el panel los busca en Descargas, WhatsApp y Telegram.
 4. Iniciá sesión con Google para jugar. Se necesita conexión al entrar.
 
 ### Windows
 1. Bajá [joey_windows.zip](https://github.com/mdallagata/joey-releases/raw/main/windows/joey_windows.zip) y descomprimilo.
 2. Copiá `data.dat` (y, si los tenés, `Voice.dat` y `hd.dat`) a la carpeta `datos`.
    En una instalación típica están en `C:\Program Files (x86)\KONAMI\Yu-Gi-Oh! Power of Chaos JOEY THE PASSION\`.
-3. Doble clic en `joey.exe` (se actualiza solo). Si Windows muestra "Windows protegió su PC": **Más información → Ejecutar de todas formas**.
+3. Abrí `joey.exe` desde la carpeta descomprimida. El juego busca actualizaciones al abrirse. La versión del paquete figura en `version.txt`. Si Windows muestra "Windows protegió su PC": **Más información → Ejecutar de todas formas**.
 
 ### Mac (chip Apple o Intel, macOS 11+)
 1. Bajá [Joey.zip](https://github.com/mdallagata/joey-releases/raw/main/mac/app/Joey.zip), descomprimilo y arrastrá **Joey.app** a Aplicaciones.
