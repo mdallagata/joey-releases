@@ -1,3 +1,6 @@
+Versión 0.60
+• Cada Fairy Box activa tiene su lanzamiento de moneda y su mantenimiento por separado. Actualicen ambos clientes antes de iniciar una partida online.
+
 Versión 0.59
 • Monster Reborn y los efectos de reanimación controlados respetan el historial de cada Toon clásico. Descartar una copia que nunca fue invocada correctamente no permite revivirla.
 
