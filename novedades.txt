@@ -1,3 +1,6 @@
+Versión 0.63
+• Mejoras de batalla y cadenas. Seven Tools responde a una trampa pagando 1000 LP, y el daño se cancela si el atacante o el objetivo original fue reemplazado.
+
 Versión 0.62
 • La ventana de respuesta muestra todas las opciones que ofrece el motor, con páginas cuando hay más de cinco.
 
