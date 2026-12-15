@@ -1,3 +1,8 @@
+Versión 0.71
+• El online acepta guardados antiguos con una lista de fusiones vacía.
+• El historial muestra el rival, la fecha y el resultado.
+• Tocá un jugador para ver su ELO y las partidas que jugaron. En Mi perfil podés elegir una foto.
+
 Versión 0.70
 • Premio: como en el original, cuando toca te pregunta «¿Quieres robar otra carta?» (Sí / No)
 • Amigos de ida y vuelta: si agregás a alguien, vos también quedás en su lista
