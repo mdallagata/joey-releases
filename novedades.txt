@@ -1,3 +1,6 @@
+Versión 0.57
+• Los Toon clásicos esperan un turno para atacar, pagan 500 LP al declarar el ataque y respetan los objetivos Toon.
+
 Versión 0.56
 • Los cuatro Toon clásicos requieren Mundo Toon propio boca arriba y sus tributos para invocarse desde la mano. Para jugar online, ambos deben actualizar y abrir una sala nueva.
 
