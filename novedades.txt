@@ -1,3 +1,6 @@
+Versión 0.64
+• Las ventanas de invocación y Trap Hole siguen a la carta correcta, incluso si otra copia ocupa la misma zona. Los eventos simultáneos de un tablero lleno se procesan juntos.
+
 Versión 0.63
 • Mejoras de batalla y cadenas. Seven Tools responde a una trampa pagando 1000 LP, y el daño se cancela si el atacante o el objetivo original fue reemplazado.
 
