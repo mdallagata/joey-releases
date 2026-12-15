@@ -1,3 +1,7 @@
+Versión 0.73
+• Más fiel al original: Morphing Jar #2, las barajadas en medio del duelo y el azar quedan como en el juego original
+• Cuando vuelven cartas del campo a la mano, la mano se mezcla como en el original
+
 Versión 0.72
 • Las cartas caen en la primera zona libre desde la izquierda, como en el juego original
 • Online: retomar un duelo no repite las animaciones y respeta el tiempo de espera
