@@ -8,7 +8,7 @@ El juego se reescribió en C con SDL3 a partir del estudio del ejecutable origin
 
 **Estado:** beta cerrada · Progreso en vivo: https://mdallagata.github.io/joey-landing/
 
-**Actualización del 15 de diciembre** · Android 0.77, Windows 66, Joey.app 40 y paquete Mac 72. En Android usá «Elegir archivos» para importar varios archivos juntos sin dar acceso a todo el almacenamiento. Para jugar se requiere conexión al iniciar y una cuenta de Google. Usá la misma cuenta de tu partida. Para jugar online, ambos deben actualizar y crear una sala nueva. Los duelos anteriores sin mazos guardados son incompatibles.
+**Actualización del 15 de diciembre** · Android 0.78, Windows 67, Joey.app 41 y paquete Mac 73. En Android usá «Elegir archivos» para importar varios archivos juntos. Para jugar se requiere conexión al iniciar y una cuenta de Google. Usá la misma cuenta de tu partida. Para jugar online, ambos deben actualizar a la versión de su plataforma y crear una sala nueva.
 
 [Reportar un error](https://mdallagata.github.io/joey-landing/reportar.html) · Usá Google. El reporte es privado.
 
@@ -28,7 +28,7 @@ El juego se reescribió en C con SDL3 a partir del estudio del ejecutable origin
 - Duelo vertical y controles táctiles en el celular: diálogos, menús y lista de cartas pensados para el dedo, con letra grande. En PC se juega como el original.
 - Gráficos y letras en alta resolución: nítido en Full HD, 2K y 4K, y sin bordes negros en pantallas 16:9.
 - ATK/DEF de cada monstruo a la vista en el campo (azul si subió, rojo si bajó).
-- Online con dos modos: Ranked (rival al azar, cuenta para el ranking y al ganar te llevás una copia de una carta del rival) y Normal (con amigos, sin nada en juego).
+- Online con dos modos. Normal permite salas por código. Ranked busca un rival, cuenta para el ELO y da una carta del set de Joey al ganar un duelo de al menos tres turnos.
 - En el celular: volumen separado, vibración, botón Atrás, toques más fáciles y pantalla encendida durante el duelo.
 - Joey comenta el duelo con su voz y sus frases originales: invocaciones, golpes, trampas, pocos LP (en el celular, sin frenar la partida).
 - En el celular, si salís de la app en medio de un duelo, al volver seguís donde estabas.
@@ -66,12 +66,14 @@ La herramienta que arma `hd.dat` a partir de tu `data.dat` (usa [Real-ESRGAN ncn
 
 ## Online (en prueba)
 
-Desde el título: **ONLINE** → la primera vez elegís un nickname (único) y después:
-- **Partida rápida**: te junta con otro jugador que esté buscando.
-- **Amigos**: agregás gente desde **Rankings** o por su nick, y con **Invitar** le llega la invitación para aceptarla. Sin códigos.
-- **Crear partida / Unirse**: el código de 6 letras sigue funcionando.
+Entrá en **Online** con Google y configurá un nickname y una foto de perfil.
 
-Las partidas son por turnos y se actualizan solas apenas juega el rival. Hay revancha al terminar, rendición, y una partida sin jugadas por 24 h se cierra. Se juega con el mazo inicial de la campaña y no da premios.
+- **Partida normal** permite crear una sala o unirse con un código de seis letras. También podés invitar a un jugador a un duelo normal desde **Jugadores**.
+- **Partida Ranked** busca rivales automáticamente. Las victorias elegibles dan una carta del set de Joey.
+- **Jugadores** muestra a tus amigos primero y a los demás conectados después. Podés abrir su perfil para ver el ELO, su colección y el historial de partidas entre ustedes.
+- **Invitaciones** permite aceptar o rechazar solicitudes de amistad. En el menú Online también ves quién está en línea o en duelo.
+
+Se juega con tu mazo de campaña. El chat avisa cuando llega un mensaje y silencia el juego mientras escuchás una nota de voz.
 
 ## Reportar errores
 

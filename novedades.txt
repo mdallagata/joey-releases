@@ -1,3 +1,11 @@
+Versión 0.78
+• Online pide nickname y foto. Jugadores muestra ELO y colección, y en el duelo se ve la foto del rival.
+• El menú muestra amigos conectados y en duelo. Las amistades nuevas se aceptan desde Invitaciones.
+• Normal permite salas por código. Ranked busca un rival y da una carta del set de Joey al ganar un duelo elegible.
+• El chat avisa cuando llega un mensaje y silencia el juego al escuchar audios.
+• Corregimos el resorteo de cartas repetidas y los toques en diálogos. Mac y Windows usan el editor de mazos de escritorio.
+• Para jugar online, ambos deben actualizar a la versión de su plataforma y crear una sala nueva.
+
 Versión 0.77
 • La versión de la esquina tiene un fondito oscuro y ya no se pisa con otros textos
 
