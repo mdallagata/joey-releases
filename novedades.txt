@@ -1,3 +1,9 @@
+Versión 0.67
+• Celular en vertical: el globo de Joey sale de su boca
+• Arriba, abajo y detrás de los LP, el mismo piso celeste del tablero
+• El menú vuelve a los colores del juego original
+• La mano de Joey se ve como antes
+
 Versión 0.66
 • Al terminar de actualizarse, el juego avisa con una notificación: tocala para abrirlo (Android no deja que la app se abra sola)
 • La primera vez te pide permiso para mostrar notificaciones
