@@ -8,7 +8,7 @@ El juego se reescribió en C con SDL3 a partir del estudio del ejecutable origin
 
 **Estado:** beta cerrada · Progreso en vivo: https://mdallagata.github.io/joey-landing/
 
-**Actualización del 15 de diciembre** · Android 0.67, Windows 56, Joey.app 39 y paquete Mac 62. En Android usá «Elegir archivos» para importar varios archivos juntos sin dar acceso a todo el almacenamiento. Para jugar se requiere conexión al iniciar y una cuenta de Google. Usá la misma cuenta de tu partida. Para jugar online, ambos deben actualizar y crear una sala nueva. Los duelos anteriores sin mazos guardados son incompatibles.
+**Actualización del 15 de diciembre** · Android 0.68, Windows 57, Joey.app 39 y paquete Mac 63. En Android usá «Elegir archivos» para importar varios archivos juntos sin dar acceso a todo el almacenamiento. Para jugar se requiere conexión al iniciar y una cuenta de Google. Usá la misma cuenta de tu partida. Para jugar online, ambos deben actualizar y crear una sala nueva. Los duelos anteriores sin mazos guardados son incompatibles.
 
 [Reportar un error](https://mdallagata.github.io/joey-landing/reportar.html) · Usá Google. El reporte es privado.
 

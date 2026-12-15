@@ -1,3 +1,7 @@
+Versión 0.68
+• Menú en vertical con la imagen completa del título original (alambrado, parque y calle)
+• Contra Joey ya no aparece el recuadro con su nombre y cara, como en el original (en el online sí se ve el rival)
+
 Versión 0.67
 • Celular en vertical: el globo de Joey sale de su boca
 • Arriba, abajo y detrás de los LP, el mismo piso celeste del tablero
