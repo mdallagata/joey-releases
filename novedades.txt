@@ -1,3 +1,7 @@
+Versión 0.75
+• Más fiel al original: la carta de campo tiene su propia zona, aparte de las 5 de magias y trampas
+• Las magias y trampas ya resueltas quedan en el campo hasta que termina la cadena, como en el original
+
 Versión 0.74
 • Más fiel al original: Magic-Arm Shield toma el control del monstruo, Graceful Dice y Skull Dice piden monstruos boca arriba
 • El monstruo invocado con tributo ocupa la zona del tributo, como en el original
