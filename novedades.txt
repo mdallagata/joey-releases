@@ -1,3 +1,6 @@
+Versión 0.76
+• La versión y la plataforma se ven chiquitas abajo a la derecha, en todas las pantallas
+
 Versión 0.75
 • Más fiel al original: la carta de campo tiene su propia zona, aparte de las 5 de magias y trampas
 • Las magias y trampas ya resueltas quedan en el campo hasta que termina la cadena, como en el original
