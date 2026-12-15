@@ -1,3 +1,6 @@
+Versión 0.59
+• Monster Reborn y los efectos de reanimación controlados respetan el historial de cada Toon clásico. Descartar una copia que nunca fue invocada correctamente no permite revivirla.
+
 Versión 0.58
 • Destruir Mundo Toon con efectos como Tifón del Espacio Místico destruye a los Toon clásicos boca arriba. Devolverlo a la mano los deja en el campo.
 
