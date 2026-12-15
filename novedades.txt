@@ -1,3 +1,8 @@
+Versión 0.69
+• Si hay una versión nueva hay que actualizar para jugar (se puede terminar la partida online que tengas en curso)
+• Online: sin «Editar mazo» (se edita desde el menú normal) ni «Red local» (está en Modo Duelo)
+• Las partidas online sin movimiento se cierran solas al día
+
 Versión 0.68
 • Menú en vertical con la imagen completa del título original (alambrado, parque y calle)
 • Contra Joey ya no aparece el recuadro con su nombre y cara, como en el original (en el online sí se ve el rival)
