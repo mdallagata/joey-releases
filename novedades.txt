@@ -1,3 +1,7 @@
+Versión 0.72
+• Las cartas caen en la primera zona libre desde la izquierda, como en el juego original
+• Online: retomar un duelo no repite las animaciones y respeta el tiempo de espera
+
 Versión 0.71
 • El online acepta guardados antiguos con una lista de fusiones vacía.
 • El historial muestra el rival, la fecha y el resultado.
