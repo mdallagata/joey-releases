@@ -1,3 +1,6 @@
+Versión 0.62
+• La ventana de respuesta muestra todas las opciones que ofrece el motor, con páginas cuando hay más de cinco.
+
 Versión 0.61
 • Las cadenas conservan la copia elegida del cementerio cuando cambia de posición. El menú de respuesta indica de qué zona sale cada carta.
 
