@@ -1,3 +1,11 @@
+Versión 0.65
+• Celular en vertical: tu mano entra entera de borde a borde, sin taparse
+• Al tocar una carta se ve grande con sus botones, sin tapar el tablero
+• Fases más grandes y fáciles de tocar; la cara de Joey en su recuadro
+• El cartel para elegir objetivo aparece en el medio y se puede arrastrar
+• Joey habla en un cartel más grande; menús con fondo más claro
+• Sin brillos dorados en las cartas ni monstruos oscurecidos tras atacar
+
 Versión 0.64
 • Las ventanas de invocación y Trap Hole siguen a la carta correcta, incluso si otra copia ocupa la misma zona. Los eventos simultáneos de un tablero lleno se procesan juntos.
 
