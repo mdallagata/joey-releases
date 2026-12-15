@@ -1,3 +1,6 @@
+Versión 0.77
+• La versión de la esquina tiene un fondito oscuro y ya no se pisa con otros textos
+
 Versión 0.76
 • La versión y la plataforma se ven chiquitas abajo a la derecha, en todas las pantallas
 
