@@ -1,3 +1,8 @@
+Versión 0.74
+• Más fiel al original: Magic-Arm Shield toma el control del monstruo, Graceful Dice y Skull Dice piden monstruos boca arriba
+• El monstruo invocado con tributo ocupa la zona del tributo, como en el original
+• Barajadas, búsquedas (Sangan, Witch) e invocaciones especiales usan el azar igual que el original
+
 Versión 0.73
 • Más fiel al original: Morphing Jar #2, las barajadas en medio del duelo y el azar quedan como en el juego original
 • Cuando vuelven cartas del campo a la mano, la mano se mezcla como en el original
