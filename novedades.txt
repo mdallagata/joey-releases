@@ -1,3 +1,6 @@
+Versión 0.58
+• Destruir Mundo Toon con efectos como Tifón del Espacio Místico destruye a los Toon clásicos boca arriba. Devolverlo a la mano los deja en el campo.
+
 Versión 0.57
 • Los Toon clásicos esperan un turno para atacar, pagan 500 LP al declarar el ataque y respetan los objetivos Toon.
 
