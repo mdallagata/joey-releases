@@ -1,3 +1,7 @@
+Versión 0.79
+• Corregimos la pantalla recortada al abrir o girar el juego en Android.
+• La pantalla se vuelve a ajustar al cambiar el tamaño de la ventana.
+
 Versión 0.78
 • Online pide nickname y foto. Jugadores muestra ELO y colección, y en el duelo se ve la foto del rival.
 • El menú muestra amigos conectados y en duelo. Las amistades nuevas se aceptan desde Invitaciones.
