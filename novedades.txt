@@ -1,3 +1,7 @@
+Versión 0.66
+• Al terminar de actualizarse, el juego avisa con una notificación: tocala para abrirlo (Android no deja que la app se abra sola)
+• La primera vez te pide permiso para mostrar notificaciones
+
 Versión 0.65
 • Celular en vertical: tu mano entra entera de borde a borde, sin taparse
 • Al tocar una carta se ve grande con sus botones, sin tapar el tablero
