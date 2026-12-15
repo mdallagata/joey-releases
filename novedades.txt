@@ -1,3 +1,6 @@
+Versión 0.61
+• Las cadenas conservan la copia elegida del cementerio cuando cambia de posición. El menú de respuesta indica de qué zona sale cada carta.
+
 Versión 0.60
 • Cada Fairy Box activa tiene su lanzamiento de moneda y su mantenimiento por separado. Actualicen ambos clientes antes de iniciar una partida online.
 
