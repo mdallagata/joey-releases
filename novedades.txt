@@ -1,3 +1,6 @@
+Versión 0.97
+• Al abrir el launcher primero se sincroniza la cuenta y se buscan actualizaciones, con una pantalla de carga; después aparecen los botones.
+
 Versión 0.96
 • Si el rival no tiene monstruos, el ataque directo se hace sin preguntar.
 
