@@ -1,3 +1,9 @@
+Versión 0.81
+• Más fiel al original: la CPU usa Mystical Space Typhoon como el original (en la End Phase solo contra cartas puestas ese turno y eligiendo el objetivo igual)
+• Morphing Jar #2 mezcla de lugar los monstruos que deja boca abajo, como el original
+• La carta del cementerio que se elige o que activa su efecto sube arriba del cementerio, y esos efectos salen al terminar la cadena
+• Los monstruos que invocan del mazo solo barajan si invocaron algo
+
 Versión 0.80
 • Los monstruos rituales (y de fusión) ya no se pueden invocar normal ni colocar: solo con su magia, como el original
 • Kunai with Chain se equipa al monstruo: el +500 de ATK dura mientras siga equipada, como el original
