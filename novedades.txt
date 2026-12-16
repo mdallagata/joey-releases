@@ -1,3 +1,7 @@
+Versión 0.93
+• Armado de mazo (Deck Construction) con el aspecto del juego original en PC, Mac y celular horizontal: carta grande con su descripción, contadores, cofre plegable con filtros y orden
+• En el celular vertical el armado sigue como antes
+
 Versión 0.92
 • Modo de prueba para la cuenta de desarrollo. En la partida online, la foto del rival, su etiqueta de desarrollador y el globo de chat se ven arriba a la derecha.
 
