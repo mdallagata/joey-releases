@@ -1,3 +1,6 @@
+Versión 0.89
+• El cementerio actualiza la carta de arriba y el contador cuando termina el vuelo tras una destrucción.
+
 Versión 0.88
 • El sonido de robo ahora acompaña el primer cuadro de la carta, aunque haya efectos en cola.
 
