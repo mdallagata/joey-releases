@@ -1,3 +1,7 @@
+Versión 0.86
+• Los estados de amigos y las invitaciones se refrescan al volver a la app.
+• Joey.app incorpora la recuperación de duelos y de jugadas pendientes.
+
 Versión 0.85
 • Más fiel al original: Rocket Warrior, Mask of Dispel, Dark Zebra y Premature Burial/Call of the Haunted devueltas a la mano
 • La CPU elige la posición de sus invocaciones especiales como el original
