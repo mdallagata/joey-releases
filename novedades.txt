@@ -1,3 +1,9 @@
+Versión 0.84
+• Windows: ya no se abren y cierran ventanas negras de CMD (sobre todo en el menú)
+• Sanga of the Thunder, Kazejin y Suijin funcionan como el original (el ATK del atacante pasa a 0 en ese cálculo)
+• Morphing Jar #2: los mazos se mezclan igual que en el original
+• La CPU decide más como el original: cartas de equipo, Earthshaker, Regulation of Tribe, Ceasefire, Aqua Chorus y Chain Destruction
+
 Versión 0.83
 • Los efectos de Witch of the Black Forest y Sangan cuando se ofrecen como tributo salen después de la invocación, como el original
 
