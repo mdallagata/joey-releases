@@ -1,3 +1,7 @@
+Versión 0.80
+• Los monstruos rituales (y de fusión) ya no se pueden invocar normal ni colocar: solo con su magia, como el original
+• Kunai with Chain se equipa al monstruo: el +500 de ATK dura mientras siga equipada, como el original
+
 Versión 0.79
 • Corregimos la pantalla recortada al abrir o girar el juego en Android.
 • La pantalla se vuelve a ajustar al cambiar el tamaño de la ventana.
