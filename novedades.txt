@@ -1,3 +1,9 @@
+Versión 0.85
+• Más fiel al original: Rocket Warrior, Mask of Dispel, Dark Zebra y Premature Burial/Call of the Haunted devueltas a la mano
+• La CPU elige la posición de sus invocaciones especiales como el original
+• Online: reconexión mejorada (duelos pendientes)
+• PC/Mac: el launcher arranca en español
+
 Versión 0.84
 • Windows: ya no se abren y cierran ventanas negras de CMD (sobre todo en el menú)
 • Sanga of the Thunder, Kazejin y Suijin funcionan como el original (el ATK del atacante pasa a 0 en ese cálculo)
