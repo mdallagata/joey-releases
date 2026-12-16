@@ -1,3 +1,6 @@
+Versión 0.92
+• Modo de prueba para la cuenta de desarrollo. En la partida online, la foto del rival, su etiqueta de desarrollador y el globo de chat se ven arriba a la derecha.
+
 Versión 0.91
 • Mucho más fiel al original: Chain Destruction, Magic-Arm Shield, Panther Warrior (con Mask of Restrict y su tributo), Tornado Bird y cartas devueltas a la mano
 • La CPU decide como el original en más situaciones
