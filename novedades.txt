@@ -1,3 +1,6 @@
+Versión 0.96
+• Si el rival no tiene monstruos, el ataque directo se hace sin preguntar.
+
 Versión 0.95
 • Pedir amistad ya no se traba.
 • La fase de Standby sigue el orden del original (Blast Sphere, Mask of Brutality, Mask of Dispel).
