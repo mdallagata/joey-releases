@@ -1,3 +1,8 @@
+Versión 0.82
+• Repetición de ataque como el original: si aparece o se va un monstruo durante la declaración, el atacante vuelve a elegir objetivo (no se pierde el ataque)
+• Límite de 6 cartas: ahora elegís qué carta descartar; la CPU descarta como en el original
+• Call of the Haunted va al cementerio después de su monstruo
+
 Versión 0.81
 • Más fiel al original: la CPU usa Mystical Space Typhoon como el original (en la End Phase solo contra cartas puestas ese turno y eligiendo el objetivo igual)
 • Morphing Jar #2 mezcla de lugar los monstruos que deja boca abajo, como el original
