@@ -1,3 +1,8 @@
+Versión 0.91
+• Mucho más fiel al original: Chain Destruction, Magic-Arm Shield, Panther Warrior (con Mask of Restrict y su tributo), Tornado Bird y cartas devueltas a la mano
+• La CPU decide como el original en más situaciones
+• 41 de los 71 duelos grabados del original ya salen idénticos
+
 Versión 0.90
 • El paquete Mac compilable abre el launcher antes de importar datos. Los dos paquetes de Mac comprueban la versión del ZIP antes de instalarlo.
 
