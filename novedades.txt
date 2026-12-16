@@ -1,3 +1,6 @@
+Versión 0.95
+- Pedir amistad ya no se traba.\n- Fase de Standby en el orden del original (Blast Sphere, Mask of Brutality, Mask of Dispel).\n- Penguin Soldier, Beast of Gilfer y Backup Soldier se comportan como en el original.\n- La invocacion por fusion usa el azar del original.
+
 Versión 0.94
 • Jugadores muestra tu cuenta y las victorias de campaña. La cuenta de desarrollo puede mostrar una escena de cinco cartas al rendirse. El rival recibe la victoria mediante el cierre normal.
 
