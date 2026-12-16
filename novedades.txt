@@ -1,3 +1,7 @@
+Versión 0.87
+• El launcher de Mac y Windows indica si encontró data.dat, Voice.dat y hd.dat. Podés elegir esos archivos desde el panel, incluso en la primera apertura.
+• Agregamos la comprobación de actualizaciones con un indicador mientras se consulta.
+
 Versión 0.86
 • Los estados de amigos y las invitaciones se refrescan al volver a la app.
 • Joey.app incorpora la recuperación de duelos y de jugadas pendientes.

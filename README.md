@@ -8,7 +8,7 @@ El juego se reescribió en C con SDL3 a partir del estudio del ejecutable origin
 
 **Estado:** beta cerrada · Progreso en vivo: https://mdallagata.github.io/joey-landing/
 
-**Actualización del 15 de diciembre** · Android 0.86, Windows 75, Joey.app 43 y paquete Mac 81. En Android usá «Elegir archivos» para importar varios archivos juntos. Para jugar se requiere conexión al iniciar y una cuenta de Google. Usá la misma cuenta de tu partida. Para jugar online, ambos deben actualizar a la versión de su plataforma y crear una sala nueva.
+**Actualización del 15 de diciembre** · Android 0.87, Windows 76, Joey.app 44 y paquete Mac 82. En Android usá «Elegir archivos» para importar varios archivos juntos. Para jugar se requiere conexión al iniciar y una cuenta de Google. Usá la misma cuenta de tu partida. Para jugar online, ambos deben actualizar a la versión de su plataforma y crear una sala nueva.
 
 [Reportar un error](https://mdallagata.github.io/joey-landing/reportar.html) · Usá Google. El reporte es privado.
 
@@ -49,14 +49,13 @@ El juego se reescribió en C con SDL3 a partir del estudio del ejecutable origin
 
 ### Windows
 1. Bajá [joey_windows.zip](https://github.com/mdallagata/joey-releases/raw/main/windows/joey_windows.zip) y descomprimilo.
-2. Copiá `data.dat` (y, si los tenés, `Voice.dat` y `hd.dat`) a la carpeta `datos`.
-   En una instalación típica están en `C:\Program Files (x86)\KONAMI\Yu-Gi-Oh! Power of Chaos JOEY THE PASSION\`.
-3. Abrí `joey.exe` desde la carpeta descomprimida. El juego busca actualizaciones al abrirse. La versión del paquete figura en `version.txt`. Si Windows muestra "Windows protegió su PC": **Más información → Ejecutar de todas formas**.
+2. Abrí `joey.exe` desde la carpeta descomprimida. Si Windows muestra "Windows protegió su PC", elegí **Más información → Ejecutar de todas formas**.
+3. En el launcher, tocá **Elegir archivos** para importar `data.dat` y, si los tenés, `Voice.dat` y `hd.dat`. El launcher indica cuáles encontró y comprueba actualizaciones. La versión del paquete figura en `version.txt`.
 
 ### Mac (chip Apple o Intel, macOS 11+)
 1. Bajá [Joey.zip](https://github.com/mdallagata/joey-releases/raw/main/mac/app/Joey.zip), descomprimilo y arrastrá **Joey.app** a Aplicaciones.
 2. La primera vez macOS avisa que no puede verificar al desarrollador: **Configuración del Sistema → Privacidad y seguridad → Abrir igual**.
-3. Al abrirla te pide `data.dat` de tu copia del juego (y copia `Voice.dat` y `hd.dat` si están en la misma carpeta). `hd.dat` también se puede agregar después desde el lanzador del juego.
+3. En el launcher, tocá **Elegir archivos** para importar `data.dat` de tu copia del juego. Podés importar `Voice.dat` y `hd.dat` en el mismo paso o agregarlos después.
 
 ## Imágenes en alta resolución (opcional)
 
