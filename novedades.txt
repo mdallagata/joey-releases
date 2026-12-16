@@ -1,3 +1,6 @@
+Versión 0.83
+• Los efectos de Witch of the Black Forest y Sangan cuando se ofrecen como tributo salen después de la invocación, como el original
+
 Versión 0.82
 • Repetición de ataque como el original: si aparece o se va un monstruo durante la declaración, el atacante vuelve a elegir objetivo (no se pierde el ataque)
 • Límite de 6 cartas: ahora elegís qué carta descartar; la CPU descarta como en el original
