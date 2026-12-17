@@ -8,7 +8,7 @@ El juego se reescribió en C con SDL3 a partir del estudio del ejecutable origin
 
 **Estado:** beta cerrada · Progreso en vivo: https://mdallagata.github.io/joey-landing/
 
-**Actualización del 16 de diciembre** · Android 0.97, Windows 86, Joey.app 50 y paquete Mac 92. En Android usá «Elegir archivos» para importar varios archivos juntos. Para jugar se requiere conexión al iniciar y una cuenta de Google. Usá la misma cuenta de tu partida. Para jugar online, ambos deben actualizar a la versión de su plataforma y crear una sala nueva.
+**Actualización del 16 de diciembre** · Android 0.97, Windows 87, Joey.app 50 y paquete Mac 92. En Android usá «Elegir archivos» para importar varios archivos juntos. Para jugar se requiere conexión al iniciar y una cuenta de Google. Usá la misma cuenta de tu partida. Para jugar online, ambos deben actualizar a la versión de su plataforma y crear una sala nueva.
 
 [Reportar un error](https://mdallagata.github.io/joey-landing/reportar.html) · Usá Google. El reporte es privado.
 
@@ -48,6 +48,11 @@ El juego se reescribió en C con SDL3 a partir del estudio del ejecutable origin
 4. Iniciá sesión con Google para jugar. Se necesita conexión al entrar.
 
 ### Windows
+
+Si ya tenés el juego, cerralo y volvé a abrir `joey.exe` desde su carpeta. A partir de Windows 87, las actualizaciones descargan los componentes que cambiaron y vuelven a abrir el juego. También podés usar **Actualizar y reiniciar** en el launcher.
+
+Para instalar por primera vez, seguí estos pasos.
+
 1. Bajá [joey_windows.zip](https://github.com/mdallagata/joey-releases/raw/main/windows/joey_windows.zip) y descomprimilo.
 2. Abrí `joey.exe` desde la carpeta descomprimida. Si Windows muestra "Windows protegió su PC", elegí **Más información → Ejecutar de todas formas**.
 3. En el launcher, tocá **Elegir archivos** para importar `data.dat` y, si los tenés, `Voice.dat` y `hd.dat`. El launcher indica cuáles encontró y comprueba actualizaciones. La versión del paquete figura en `version.txt`.
