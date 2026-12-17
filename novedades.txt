@@ -1,4 +1,5 @@
 Versión 0.97
+• Windows 88 y Mac 51/93 agrandan el retrato del rival y muestran su nombre debajo. El globo blanco muestra el texto y avisa cuando se reproduce una nota de voz. Las notas nuevas se escuchan en orden y el juego baja el volumen durante la reproducción.
 • Al abrir el launcher primero se sincroniza la cuenta y se buscan actualizaciones, con una pantalla de carga; después aparecen los botones.
 • Windows 87 actualiza solo los componentes que cambiaron y vuelve a abrir el juego. El launcher incluye «Actualizar y reiniciar».
 
