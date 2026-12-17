@@ -1,7 +1,7 @@
 {
-  "version": 91,
+  "version": 92,
   "files": {
-    "joey.exe": "d58948cc88e152ac2b2f09c3c3a3450b060cd5cd80af108738dd9cfb1ef40804",
+    "joey.exe": "ff8812fa4666fcff714cb81ff5e5d7d39a938068ee5ce6b71b34faea82562fde",
     "SDL3.dll": "acf1f17c5ae86a6b5e4ec0de5ebc2df0a0a578dc1dd0e0fa19d4b559c020adde"
   }
 }

@@ -8,7 +8,7 @@ El juego se reescribió en C con SDL3 a partir del estudio del ejecutable origin
 
 **Estado:** beta cerrada · Progreso en vivo: https://mdallagata.github.io/joey-landing/
 
-**Actualización del 16 de diciembre** · Android 0.97 (juego 0.97.1), Windows 88, Joey.app 51 y paquete Mac 93. En Android usá «Elegir archivos» para importar varios archivos juntos. Para jugar se requiere conexión al iniciar y una cuenta de Google. Usá la misma cuenta de tu partida. Para jugar online, ambos deben actualizar a la versión de su plataforma y crear una sala nueva.
+**Actualización del 17 de diciembre** · Android 1.01, Windows 92, Joey.app 55 y paquete Mac 97. En Android usá «Elegir archivos» para importar varios archivos juntos. Para jugar se requiere conexión al iniciar y una cuenta de Google. Usá la misma cuenta de tu partida. Para jugar online, ambos deben actualizar a la versión de su plataforma y crear una sala nueva.
 
 [Reportar un error](https://mdallagata.github.io/joey-landing/reportar.html) · Usá Google. El reporte es privado.
 
@@ -81,7 +81,7 @@ Se juega con tu mazo de campaña. El chat avisa cuando llega un mensaje y silenc
 
 ## Reportar errores
 
-[Contanos qué pasó](https://mdallagata.github.io/joey-landing/reportar.html). Podés adjuntar una captura sin datos personales.
+[Contanos qué pasó](https://mdallagata.github.io/joey-landing/reportar.html). Escribí qué pasó, en qué versión jugabas y cómo se puede repetir.
 
 ## Compilar
 
