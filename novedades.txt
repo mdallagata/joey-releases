@@ -1,3 +1,6 @@
+Versión 0.98
+• Mejoras en las animaciones del duelo y pequeños arreglos
+
 Versión 0.97
 • Android 0.97.1, Windows 88 y Mac 51/93 agrandan el retrato del rival y muestran su nombre debajo. El globo blanco muestra el texto y avisa cuando se reproduce una nota de voz. Las notas nuevas se escuchan en orden y el juego se silencia durante la reproducción.
 • Al abrir el launcher primero se sincroniza la cuenta y se buscan actualizaciones, con una pantalla de carga; después aparecen los botones.
