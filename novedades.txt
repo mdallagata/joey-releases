@@ -1,3 +1,6 @@
+Versión 1.00
+• La foto de perfil ahora se ve nítida. Hay que volver a subirla desde la página, con encuadre y zoom
+
 Versión 0.99
 • Más animaciones y sonidos del duelo, como en el juego original
 
