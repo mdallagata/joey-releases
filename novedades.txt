@@ -1,3 +1,6 @@
+Versión 0.99
+• Más animaciones y sonidos del duelo, como en el juego original
+
 Versión 0.98
 • Mejoras en las animaciones del duelo y pequeños arreglos
 
