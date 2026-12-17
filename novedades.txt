@@ -1,3 +1,6 @@
+Versión 1.03
+• Las mágicas colocadas se pueden activar en una fase principal propia desde el turno siguiente si cumplen sus condiciones.
+
 Versión 1.02
 • Al armar el mazo, las cartas dejan de mostrar NEW después de revisarlas. En horizontal las copias disponibles aparecen primero, con brillo normal y un contador. Quitamos Importar y Exportar del editor.
 
