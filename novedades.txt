@@ -1,3 +1,6 @@
+Versión 1.04
+• La rendición especial con Exodia entrega el premio Ranked a quien ganó la partida si cumple las condiciones.
+
 Versión 1.03
 • Las mágicas colocadas se pueden activar en una fase principal propia desde el turno siguiente si cumplen sus condiciones.
 
