@@ -1,3 +1,7 @@
+Versión 1.06
+• Las invitaciones online también se anuncian mientras jugás contra Joey.
+• «Continuar partida» muestra el nombre de tu rival cuando está disponible.
+
 Versión 1.05
 • Las respuestas a una invocación muestran el monstruo. «Ver campo» te deja mirar el tablero y volver a decidir si activás la trampa.
 
