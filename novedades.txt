@@ -1,3 +1,6 @@
+Versión 1.07
+• Abrí Mensajes desde cualquier pantalla o usá Chat junto a un amigo en Jugadores. Podés escribirle e invitarlo a una partida normal.
+
 Versión 1.06
 • Las invitaciones online también se anuncian mientras jugás contra Joey.
 • «Continuar partida» muestra el nombre de tu rival cuando está disponible.
