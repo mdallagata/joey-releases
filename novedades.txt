@@ -1,3 +1,6 @@
+Versión 1.05
+• Las respuestas a una invocación muestran el monstruo. «Ver campo» te deja mirar el tablero y volver a decidir si activás la trampa.
+
 Versión 1.04
 • La rendición especial con Exodia entrega el premio Ranked a quien ganó la partida si cumple las condiciones.
 
