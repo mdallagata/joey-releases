@@ -1,3 +1,8 @@
+Versión 1.08
+• Ranked muestra quién está buscando, tu rango y el del rival, y cómo cambió tu ELO al cerrar.
+• Retomá un duelo online en otro equipo con la misma cuenta.
+• En Android, el chat mantiene el mensaje y Enviar accesibles con el teclado abierto.
+
 Versión 1.07
 • Abrí Mensajes desde cualquier pantalla o usá Chat junto a un amigo en Jugadores. Podés escribirle e invitarlo a una partida normal.
 
