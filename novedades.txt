@@ -1,3 +1,6 @@
+Versión 1.10
+• El botón Zumbido vuelve a estar disponible a los 10 segundos. Al recibirlo, el teléfono vibra si tiene activada la vibración.
+
 Versión 1.09
 • Desde Jugadores, usá Ver duelo para seguir partidas normales entre amigos y Ranked en vivo.
 
