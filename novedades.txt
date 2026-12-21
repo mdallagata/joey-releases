@@ -1,3 +1,6 @@
+Versión 1.09
+• Desde Jugadores, usá Ver duelo para seguir partidas normales entre amigos y Ranked en vivo.
+
 Versión 1.08
 • Ranked muestra quién está buscando, tu rango y el del rival, y cómo cambió tu ELO al cerrar.
 • Retomá un duelo online en otro equipo con la misma cuenta.
