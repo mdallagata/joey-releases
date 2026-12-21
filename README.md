@@ -70,6 +70,12 @@ La herramienta que arma `hd.dat` a partir de tu `data.dat` (usa [Real-ESRGAN ncn
 
 ## Online (en prueba)
 
+En **Jugadores**, tocá **Ver duelo** para mirar partidas normales de amigos o partidas Ranked en vivo. Las manos y las cartas boca abajo quedan ocultas.
+
+Podés mandar un **zumbido** cada 10 segundos. Al recibirlo, el dispositivo vibra si tenés la vibración activada y usás Android o un navegador compatible.
+
+También podés [jugar desde el navegador](https://mdallagata.github.io/joey-landing/jugar/) con la misma cuenta de Google. La versión web de esta tanda es la 0.1.12.
+
 Entrá en **Online** con Google y configurá un nickname y una foto de perfil.
 
 - **Partida normal** permite crear una sala o unirse con un código de seis letras. También podés invitar a un jugador a un duelo normal desde **Jugadores**.
