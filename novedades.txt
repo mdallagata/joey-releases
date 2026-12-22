@@ -1,3 +1,9 @@
+Versión 1.19
+- Corregido: «Temporada mensual» cerraba el juego.
+- Rituales: ahora podés tocar los monstruos del campo y de tu mano para ofrecerlos, y el cartel ya no los tapa. Al final elegís la posición.
+- Forced Requisition y Magic Thorn cuentan los descartes como en el original.
+- Para jugar online, los dos tienen que tener esta versión.
+
 Versión 1.18
 - Magic-Arm Shield: el monstruo vuelve a su dueño al terminar la batalla, como en el original.
 - Joey ya no revive tu Sangan ni tu Witch of the Black Forest con Monster Reborn, y sabe usar Fusion Gate.
