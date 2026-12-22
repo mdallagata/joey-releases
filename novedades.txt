@@ -1,3 +1,8 @@
+Versión 1.11
+• Online consulta el perfil en segundo plano y permite volver mientras carga.
+• Tocá una carta de cualquier cementerio para verla completa y volvé a tocar para cerrar la ficha.
+• Mensajes deja libres el buscador y los filtros del editor de mazos y la lista de cartas.
+
 Versión 1.10
 • El botón Zumbido vuelve a estar disponible a los 10 segundos. Al recibirlo, el teléfono vibra si tiene activada la vibración.
 
