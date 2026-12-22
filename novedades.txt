@@ -1,3 +1,6 @@
+Versión 1.22
+- Ranked muestra cuándo se reinicia el ELO: el 1 de cada mes todos vuelven a 1000. También aparece en el menú Online y en Rankings.
+
 Versión 1.21
 - Ranked es una sola: se juega por temporadas de un mes y muestra tu rango, tu ELO y los días que quedan. Ya no hay una opción aparte de «Temporada mensual».
 - El ATK y la DEF de Machine King, Buster Blader, Dark Magician Girl, Insect Queen, Muka Muka, Harpie's Pet Dragon y otros cambian según el campo, la mano o el cementerio, como en el original.
