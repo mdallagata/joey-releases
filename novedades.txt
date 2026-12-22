@@ -1,6 +1,9 @@
+Versión 1.24
+- Los avisos llegan a cualquier hora y ya no tienen un máximo por día.
+
 Versión 1.23
 - Avisos con el juego cerrado: te invitaron a un duelo, tu rival te espera, alguien busca Ranked, un amigo está conectado, faltan pocos días para que se reinicie el ELO o hay una versión nueva.
-- Android los revisa cada tanto, así que pueden llegar con demora. No llegan de noche.
+- Android los revisa cada tanto, así que pueden llegar con demora.
 - Para apagar un tipo de aviso, tocá «Ajustes» en la notificación.
 
 Versión 1.22
