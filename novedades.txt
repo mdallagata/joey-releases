@@ -1,3 +1,11 @@
+Versión 1.18
+- Magic-Arm Shield: el monstruo vuelve a su dueño al terminar la batalla, como en el original.
+- Joey ya no revive tu Sangan ni tu Witch of the Black Forest con Monster Reborn, y sabe usar Fusion Gate.
+- Podés fusionar con monstruos boca abajo.
+- La magia que te presta Graverobber se puede colocar, y no perdés los 2000 LP si te la niegan.
+- Gearfried destruye Blast Sphere apenas se le equipa.
+- Para jugar online, los dos tienen que tener esta versión.
+
 Versión 1.17
 - Joey aparece con su retrato también en Windows, Mac y la web, arriba y sin frenar el duelo.
 - Las caras y los globos de Joey se ven enteros.
