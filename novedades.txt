@@ -1,3 +1,8 @@
+Versión 1.13
+• Los duelos siguen más de cerca al original: Beast of Gilfer, Nobleman of Crossout, Graceful Dice, Skull Dice, Tornado Bird, Call of the Haunted y Blast Sphere.
+• Los monstruos de fusión, ritual e invocación propia solo se pueden revivir si antes salieron por su método.
+• La CPU decide como el original cuándo usar Karate Man.
+
 Versión 1.12
 • En Online → Duelos en vivo podés ver quién juega, su rango y los LP de cada lado.
 • Recibís avisos de amigos dentro del juego y ves el historial entre ambos al terminar.
