@@ -1,3 +1,11 @@
+Versión 1.20
+- Cartas ganadas: mantené apretada una carta para leer su descripción, y tocá «Equipar» para sumarla a tu mazo.
+- The Rock Spirit, Insect Soldiers of the Sky y Cold Wave funcionan como en el original.
+- Joey usa mejor Jar of Greed, Time Seal y Sebek's Blessing.
+- Al invocar de forma especial desde la mano elegís ataque o defensa.
+- Podés responder al efecto de un monstruo destruido en batalla (Michizure, Time Machine).
+- Para jugar online, los dos tienen que tener esta versión.
+
 Versión 1.19
 - Corregido: «Temporada mensual» cerraba el juego.
 - Rituales: ahora podés tocar los monstruos del campo y de tu mano para ofrecerlos, y el cartel ya no los tapa. Al final elegís la posición.
