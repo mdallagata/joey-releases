@@ -1,3 +1,12 @@
+Versión 1.16
+- Joey habla cuando lo hace en el juego original, también en Windows y Mac. Ahora dice «I end my turn» al terminar su turno.
+- Los retratos de Joey se ven enteros.
+- Los clics del duelo no suenan, como en el original.
+- Al robar, la carta y el lugar en la mano se mueven juntos.
+- Al actualizar, Windows, Mac y la web muestran las novedades.
+- Time Machine no se activa si caen los dos monstruos.
+- Sacamos el aviso «Tip» del duelo.
+
 Versión 1.15
 - La campaña se puede jugar sin actualizar. Solo el online y LAN piden la última versión.
 - Windows: ya no se actualiza solo al abrir, lo elegís en el launcher.
