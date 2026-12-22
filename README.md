@@ -8,7 +8,11 @@ El juego se reescribió en C con SDL3 a partir del estudio del ejecutable origin
 
 **Estado:** beta cerrada · Progreso en vivo: https://mdallagata.github.io/joey-landing/
 
-**Actualización del 22 de diciembre** · Android 1.11, Windows 102, Joey.app 65 y paquete Mac 107. En Android usá «Elegir archivos» para importar varios archivos juntos. Para jugar se requiere conexión al iniciar y una cuenta de Google. Usá la misma cuenta de tu partida. Para jugar online, ambos deben actualizar a la versión de su plataforma y crear una sala nueva.
+**Actualización del 22 de diciembre** · Android 1.12, Windows 103, Joey.app 66 y paquete Mac 108. En Android usá «Elegir archivos» para importar varios archivos juntos. Para jugar se requiere conexión al iniciar y una cuenta de Google. Usá la misma cuenta de tu partida. Para jugar online, ambos deben actualizar a la versión de su plataforma y crear una sala nueva.
+
+En **Online → Duelos en vivo** podés mirar partidas normales de amigos y partidas Ranked. Vas a ver nombres, rangos y puntos de vida. El juego abierto te avisa cuando un amigo se conecta, busca Ranked o te invita. Al terminar, el marcador entre ambos se calcula con el historial de ese equipo.
+
+Al reportar un error podés revisar la versión, la plataforma y las últimas acciones antes de enviarlas. El resumen automático excluye mensajes, correos y códigos de sala.
 
 [Reportar un error](https://mdallagata.github.io/joey-landing/reportar.html) · Usá Google. El reporte es privado.
 
@@ -74,7 +78,7 @@ En **Jugadores**, tocá **Ver duelo** para mirar partidas normales de amigos o p
 
 Podés mandar un **zumbido** cada 10 segundos. Al recibirlo, el dispositivo vibra si tenés la vibración activada y usás Android o un navegador compatible.
 
-También podés [jugar desde el navegador](https://mdallagata.github.io/joey-landing/jugar/) con la misma cuenta de Google. La versión web de esta tanda es la 0.1.13.
+También podés [jugar desde el navegador](https://mdallagata.github.io/joey-landing/jugar/) con la misma cuenta de Google. La versión web de esta tanda es la 0.1.15.
 
 Entrá en **Online** con Google y configurá un nickname y una foto de perfil.
 

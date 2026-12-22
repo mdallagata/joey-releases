@@ -1,3 +1,8 @@
+Versión 1.12
+• En Online → Duelos en vivo podés ver quién juega, su rango y los LP de cada lado.
+• Recibís avisos de amigos dentro del juego y ves el historial entre ambos al terminar.
+• Los reportes incluyen datos técnicos que podés revisar antes de enviar.
+
 Versión 1.11
 • Online consulta el perfil en segundo plano y permite volver mientras carga.
 • Tocá una carta de cualquier cementerio para verla completa y volvé a tocar para cerrar la ficha.
