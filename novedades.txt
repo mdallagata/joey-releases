@@ -1,3 +1,9 @@
+Versión 1.15
+- La campaña se puede jugar sin actualizar. Solo el online y LAN piden la última versión.
+- Windows: ya no se actualiza solo al abrir, lo elegís en el launcher.
+- La End Phase sigue el orden del juego original.
+- Corregidas Lady Panther, Crimson Sentry, Fairy Guardian, The Forgiving Maiden, Last Will, Dark Necrofear y Ekibyo Drakmord.
+
 Versión 1.14
 - La Standby Phase sigue el orden del juego original.
 - Se pagan bien Imperial Order, Mirror Wall, Messenger of Peace, Mask of Brutality y Fairy Box.
