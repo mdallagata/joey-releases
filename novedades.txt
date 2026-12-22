@@ -1,3 +1,7 @@
+Versión 1.17
+- Joey aparece con su retrato también en Windows, Mac y la web, arriba y sin frenar el duelo.
+- Las caras y los globos de Joey se ven enteros.
+
 Versión 1.16
 - Joey habla cuando lo hace en el juego original, también en Windows y Mac. Ahora dice «I end my turn» al terminar su turno.
 - Los retratos de Joey se ven enteros.
