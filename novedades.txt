@@ -1,3 +1,7 @@
+Versión 1.25
+- Notificaciones al instante: si te invitan a un duelo, tu rival te espera, alguien busca Ranked o un amigo se conecta, te enterás en menos de un minuto aunque tengas el juego cerrado.
+- Abrí el juego una vez con tu cuenta de Google para activarlas.
+
 Versión 1.24
 - Los avisos llegan a cualquier hora y ya no tienen un máximo por día.
 
