@@ -1,3 +1,12 @@
+Versión 1.21
+- Ranked es una sola: se juega por temporadas de un mes y muestra tu rango, tu ELO y los días que quedan. Ya no hay una opción aparte de «Temporada mensual».
+- El ATK y la DEF de Machine King, Buster Blader, Dark Magician Girl, Insect Queen, Muka Muka, Harpie's Pet Dragon y otros cambian según el campo, la mano o el cementerio, como en el original.
+- Gilasaurus se invoca de forma especial desde la mano.
+- Fairy Box tira la moneda también en el ataque en el que la activás.
+- Rigras Leever: cada jugador elige qué carta de su mano descarta.
+- Corregidos Spear Cretin, Michizure, Mystic Box y Bait Doll.
+- Para jugar online, los dos tienen que tener esta versión.
+
 Versión 1.20
 - Cartas ganadas: mantené apretada una carta para leer su descripción, y tocá «Equipar» para sumarla a tu mazo.
 - The Rock Spirit, Insect Soldiers of the Sky y Cold Wave funcionan como en el original.
