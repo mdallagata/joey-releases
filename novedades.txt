@@ -1,3 +1,10 @@
+Versión 1.14
+- La Standby Phase sigue el orden del juego original.
+- Se pagan bien Imperial Order, Mirror Wall, Messenger of Peace, Mask of Brutality y Fairy Box.
+- Corregidas Blind Destruction, Sinister Serpent, Revival Jam, Greenkappa y The Unfriendly Amazon.
+- Dark Hole, Giant Trunade y otras empiezan por el lado del jugador del turno.
+- Windows: si una actualización falla, el launcher dice por qué.
+
 Versión 1.13
 • Los duelos siguen más de cerca al original: Beast of Gilfer, Nobleman of Crossout, Graceful Dice, Skull Dice, Tornado Bird, Call of the Haunted y Blast Sphere.
 • Los monstruos de fusión, ritual e invocación propia solo se pueden revivir si antes salieron por su método.
