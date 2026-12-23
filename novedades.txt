@@ -1,3 +1,9 @@
+Versión 1.45
+- Mientras grabás un audio, el juego se calla para que no se meta en la grabación.
+- Los audios de la partida se escuchan mucho más fuerte y el juego baja mientras suenan.
+- Celular vertical: fondo azul, ni tan claro ni tan oscuro.
+- Los que miran un duelo ya ven los 10 emojis.
+
 Versión 1.44
 - Emojis en el duelo: abrí la tira y tocá todas las veces que quieras, flotan en la pantalla de los dos.
 - Nueva animación al terminar una Ranked: ves subir o bajar tu ELO punto por punto y tu lugar en los rangos.
