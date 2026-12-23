@@ -1,3 +1,9 @@
+Versión 1.34
+- En vertical, la mano del rival se ve entera arriba del campo.
+- El cartel que pide elegir un tributo o a quién atacar aparece abajo del campo y ya no tapa los monstruos. También se puede mover con el dedo.
+- Castle of Dark Illusions y Pumpking the King of Ghosts tienen su efecto, como en el original.
+- Para jugar online, los dos tienen que actualizar.
+
 Versión 1.33
 - Ranked: al terminar ves cómo se mueve tu ELO, con la medalla de tu rango y una animación si subís o bajás. El ELO se guarda al instante; antes podía quedar trabado.
 - Revancha al final de Ranked y de los duelos normales: si los dos aceptan, arranca otra partida.
