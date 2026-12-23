@@ -1,3 +1,10 @@
+Versión 1.44
+- Emojis en el duelo: abrí la tira y tocá todas las veces que quieras, flotan en la pantalla de los dos.
+- Nueva animación al terminar una Ranked: ves subir o bajar tu ELO punto por punto y tu lugar en los rangos.
+- En el duelo online hay dos botones separados: Chat de la partida y Mensajes de amigos.
+- Celular vertical: fondo celeste claro, y Batalla y Terminar turno siempre con su color.
+- Corregido: los botones del título ya no se pisan.
+
 Versión 1.43
 - Varias partidas a la vez: tocá Minimizar, hacé otra cosa y seguila desde «Partidas». Sirve online y en la campaña.
 - Corregido: si salías de una partida online y buscabas otra, la primera se perdía. Ahora vuelven a aparecer solas en Online.
