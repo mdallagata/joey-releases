@@ -1,3 +1,13 @@
+Versión 1.32
+- Lista de cartas nueva: en PC, Mac y horizontal es la pantalla del juego original. En vertical, y también el armado de mazo, tienen el mismo estilo que el resto.
+- En el celular, si arrastrás una carta y le das un tirón al costado, se da vuelta: al soltarla queda boca abajo.
+- Los rangos (Plata, Oro...) se ven con su medalla en los duelos online, al empezar y al terminar.
+- Notificación con sonido y vibración cuando un amigo te escribe por el chat. Los avisos de Ranked y las invitaciones llegan al instante.
+- Mientras buscás rival en Ranked suena la música de piedra, papel o tijera.
+- En Android, el juego gira con el celular: la opción quedó prendida (se apaga desde el launcher). El cartel de comienzo ya no sale cortado en vertical.
+- Skull Lair queda en el campo y se puede volver a usar. Slime Token sirve como tributo. Parasite Paracide y la Draw Phase salteada funcionan como en el original.
+- Cambió el motor: para jugar online, los dos tienen que actualizar.
+
 Versión 1.31
 - Nuevo límite online: si en 3 horas no jugás tu turno, perdés el duelo. De 0 a 9 (hora argentina) el reloj no corre.
 - Avisos nuevos en Android: es tu turno, queda 1 hora para jugar, resultado por tiempo, alguien te pasó en el ranking y versión nueva apenas sale.
