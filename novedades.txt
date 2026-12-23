@@ -1,3 +1,13 @@
+Versión 1.31
+- Nuevo límite online: si en 3 horas no jugás tu turno, perdés el duelo. De 0 a 9 (hora argentina) el reloj no corre.
+- Avisos nuevos en Android: es tu turno, queda 1 hora para jugar, resultado por tiempo, alguien te pasó en el ranking y versión nueva apenas sale.
+- El aviso de que alguien busca Ranked puede llegar cada 1 hora.
+- En Android, el juego abre en la misma posición que el launcher.
+- Goblin Attack Force queda en ataque si le niegan el ataque. Limiter Removal y Riryoku dejan fijo el ATK. Numinous Healer no se activa al pagar vida como costo.
+- Spear Cretin no puede revivirse a sí misma. Tornado Wall necesita que Umi ya esté resuelta. Collected Power también cuenta a los monstruos equipados.
+- Se puede responder a los efectos que se activan en el cementerio después de una cadena, como el de Witch of the Black Forest.
+- Cambió el motor: para jugar online, los dos tienen que actualizar.
+
 Versión 1.30
 - Pantallas nuevas con las ventanas del propio juego: Online completo, Mensajes, Opciones y el launcher de PC y Mac.
 - Ahora se ve la carta que tu rival suma a su mano con un efecto (Sangan, Witch of the Black Forest, Backup Soldier y otros), como en el original.
