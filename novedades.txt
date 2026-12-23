@@ -1,3 +1,17 @@
+Versión 1.37
+- La carta que miraste queda a la vista en el panel izquierdo del duelo, como en el original.
+- El ATK y la DEF suben o bajan de a poco, con una flecha, y en PC, Mac y web van al lado de la carta como en el original.
+- Cuando podés activar una carta, la pregunta dice qué pasó. Por eso los dados preguntan dos veces: una al declararse el ataque y otra en el paso de daño.
+- Si hay un solo monstruo para atacar, el ataque sale directo.
+- En pantallas anchas, el volumen y los mensajes van al costado del duelo.
+- La campaña se congela si minimizás el juego o cambiás de pestaña.
+- Volumen de fábrica: música 30, efectos 30 y voces 10. Se aplica una vez a todos.
+- El clic derecho vuelve para atrás en todas las pantallas, y «Volver» lleva a la vista anterior.
+- Rangos explicados y una pantalla con el progreso del port.
+- Launchers con el fondo celeste. La versión web usa toda la ventana y se puede instalar como app.
+- Motor: 31 diferencias con el original corregidas. Ya hay 309 de las 350 cartas de Joey probadas.
+- Para jugar online, los dos tienen que actualizar.
+
 Versión 1.36
 - Para revivir un monstruo Toon hace falta tener Toon World boca arriba, como en el original. Vale para Monster Reborn, Call of the Haunted, Premature Burial y las demás.
 - Al señalar a Dark-Eyes Illusionist se ve con un ícono a qué monstruo no deja atacar.
