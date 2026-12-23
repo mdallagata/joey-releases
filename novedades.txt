@@ -1,3 +1,9 @@
+Versión 1.35
+- El launcher de Android tiene el estilo del juego: logo, pergamino con ladrillos y tablas de madera.
+- Al señalar una carta del campo, las cartas relacionadas (equipo, continuas, campo y monstruos que cambian el ATK) muestran su ícono, como en el original.
+- Las estrellas de la moneda salen donde salen en el original.
+- Para jugar online, los dos tienen que actualizar.
+
 Versión 1.34
 - En vertical, la mano del rival se ve entera arriba del campo.
 - El cartel que pide elegir un tributo o a quién atacar aparece abajo del campo y ya no tapa los monstruos. También se puede mover con el dedo.
