@@ -1,3 +1,12 @@
+Versión 1.38
+- Kuriboh ya funciona: si vas a recibir daño de batalla en el turno rival, podés descartarlo para no perder LP.
+- Celular vertical: arreglado un cartel que en algunos equipos salía con otra parte de la pantalla, y ahora se lee entera la descripción de la carta que podés activar.
+- Al ganar cartas, tocá una para verla en grande.
+- En PC, Mac y web, la Construcción de Deck marca las cartas nuevas.
+- Corregidos Type Zero Magic Crusher, Vengeful Bog Spirit, los tributos de Joey para los Toon y el cierre de la Battle Phase.
+- Ya hay 324 de las 350 cartas de Joey probadas contra el original.
+- Para jugar online, los dos tienen que actualizar.
+
 Versión 1.37
 - La carta que miraste queda a la vista en el panel izquierdo del duelo, como en el original.
 - El ATK y la DEF suben o bajan de a poco, con una flecha, y en PC, Mac y web van al lado de la carta como en el original.
