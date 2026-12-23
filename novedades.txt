@@ -1,3 +1,9 @@
+Versión 1.39
+- Vengeful Bog Spirit vuelve a frenar a los monstruos recién invocados (la 1.38 lo había roto para la invocación normal).
+- Joey ya no tributa primero el monstruo que te robó con Snatch Steal, como en el original.
+- Ya hay 331 de las 350 cartas de Joey probadas contra el original.
+- Para jugar online, los dos tienen que actualizar.
+
 Versión 1.38
 - Kuriboh ya funciona: si vas a recibir daño de batalla en el turno rival, podés descartarlo para no perder LP.
 - Celular vertical: arreglado un cartel que en algunos equipos salía con otra parte de la pantalla, y ahora se lee entera la descripción de la carta que podés activar.
