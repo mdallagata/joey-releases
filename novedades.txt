@@ -1,3 +1,13 @@
+Versión 1.29
+- Duelos en vivo: ahora se ven como un duelo normal, con el mismo tablero, animaciones y música.
+- Menú Online nuevo, con las tablas del juego e íconos en cada sección.
+- Las notificaciones de amigos conectados traen el botón «Invitar a duelo», que manda la invitación sin abrir el juego. Te avisa cuando la aceptan.
+- Big Shield Gardna pasa a ataque después de que lo atacan y niega las mágicas que lo apuntan boca abajo, como en el original.
+- Funcionan Gaia Power, Umiiruka, Molten Destruction, Rising Air Current, Luminous Spark, Mystic Plasma Zone, Chorus of Sanctuary, Maha Vailo, Dark Artist y Hourglass of Courage.
+- En Android la descarga pasa de 23 a 3 MB, y el juego borra los restos de copias y actualizaciones que quedaron a medias.
+- El volumen empieza en 80 y la voz de Joey en 50, si nunca lo cambiaste.
+- Cambió el motor: para jugar online, los dos tienen que actualizar.
+
 Versión 1.28
 - Notificaciones con el sonido de sacar carta, una vibración corta e ícono propio. El sonido sale de tu Voice.dat y queda listo después de entrar una vez al juego.
 - Al tocar una notificación vas directo a la invitación, a Ranked o a tu duelo.
