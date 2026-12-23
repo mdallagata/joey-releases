@@ -1,3 +1,10 @@
+Versión 1.41
+- 345 de las 350 cartas de Joey ya están probadas contra el juego original.
+- Chosen One, Major Riot, De-Fusion, The Immortal of Thunder y Magical Labyrinth funcionan igual que en el original.
+- La CPU ya no juega cartas que Armored Glass o World Suppression negaron ese turno.
+- Se puede jugar la campaña con hasta 10 versiones de atraso. Con más, hay que actualizar. Para el online sigue haciendo falta la última.
+- En vertical, el cartel de salir del juego se ve entero.
+
 Versión 1.40
 - Si entrás en Batalla con un solo monstruo que puede atacar y el rival tiene uno solo (o ninguno), el ataque sale solo, sin tocar nada. Si a la vista vas a perder el choque, elegís vos.
 - Ya hay 331 de las 350 cartas de Joey probadas contra el original.
