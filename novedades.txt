@@ -1,3 +1,12 @@
+Versión 1.30
+- Pantallas nuevas con las ventanas del propio juego: Online completo, Mensajes, Opciones y el launcher de PC y Mac.
+- Ahora se ve la carta que tu rival suma a su mano con un efecto (Sangan, Witch of the Black Forest, Backup Soldier y otros), como en el original.
+- Con dos cartas de dados, el ATK cambia cuando cae cada uno. Siempre se sumaron los dos, pero parecía que contaba uno solo.
+- Funcionan como en el original: Sword Hunter, Fire Princess, Skull Lair, Kunai with Chain, Fairy Box y Magic Drain.
+- La computadora invoca mejor a The Legendary Fisherman y descarta como en el original.
+- En PC, los botones ya no tapan el cartel cuando un amigo te invita desde Online.
+- Cambió el motor: para jugar online, los dos tienen que actualizar.
+
 Versión 1.29
 - Duelos en vivo: ahora se ven como un duelo normal, con el mismo tablero, animaciones y música.
 - Menú Online nuevo, con las tablas del juego e íconos en cada sección.
