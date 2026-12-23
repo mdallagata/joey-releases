@@ -1,3 +1,8 @@
+Versión 1.28
+- Notificaciones con el sonido de sacar carta, una vibración corta e ícono propio. El sonido sale de tu Voice.dat y queda listo después de entrar una vez al juego.
+- Al tocar una notificación vas directo a la invitación, a Ranked o a tu duelo.
+- Las invitaciones traen los botones Aceptar y Rechazar.
+
 Versión 1.27
 - Cambios en el registro de las notificaciones al instante. Abrí el juego una vez con tu cuenta de Google para activarlas.
 
