@@ -1,3 +1,7 @@
+Versión 1.40
+- Si entrás en Batalla con un solo monstruo que puede atacar y el rival tiene uno solo (o ninguno), el ataque sale solo, sin tocar nada. Si a la vista vas a perder el choque, elegís vos.
+- Ya hay 331 de las 350 cartas de Joey probadas contra el original.
+
 Versión 1.39
 - Vengeful Bog Spirit vuelve a frenar a los monstruos recién invocados (la 1.38 lo había roto para la invocación normal).
 - Joey ya no tributa primero el monstruo que te robó con Snatch Steal, como en el original.
