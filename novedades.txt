@@ -1,3 +1,6 @@
+Versión 1.27
+- Cambios en el registro de las notificaciones al instante. Abrí el juego una vez con tu cuenta de Google para activarlas.
+
 Versión 1.26
 - Mejoras en el registro de las notificaciones de Android.
 - Nuevo tipo de notificación: mensajes del desarrollador. Se apagan con «Ajustes», como las demás.
