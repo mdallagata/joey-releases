@@ -1,3 +1,8 @@
+Versión 1.42
+- 347 de las 350 cartas de Joey ya están probadas contra el juego original. Se sumaron World Suppression y Makiu.
+- Chosen One, Major Riot y otros efectos ya no pueden invocar monstruos como Wall Shadow, igual que en el original.
+- Para jugar online, los dos tienen que actualizar.
+
 Versión 1.41
 - 345 de las 350 cartas de Joey ya están probadas contra el juego original.
 - Chosen One, Major Riot, De-Fusion, The Immortal of Thunder y Magical Labyrinth funcionan igual que en el original.
