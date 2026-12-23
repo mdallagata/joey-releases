@@ -1,3 +1,11 @@
+Versión 1.33
+- Ranked: al terminar ves cómo se mueve tu ELO, con la medalla de tu rango y una animación si subís o bajás. El ELO se guarda al instante; antes podía quedar trabado.
+- Revancha al final de Ranked y de los duelos normales: si los dos aceptan, arranca otra partida.
+- Podés buscar rival en Ranked y seguir usando el menú, el mazo o la lista de cartas. Cuando aparece alguien, entrás al duelo.
+- En vertical, el campo es más grande y está más centrado.
+- Slime Token sirve como tributo y Sheep Token no, como en el original.
+- Para jugar online, los dos tienen que actualizar.
+
 Versión 1.32
 - Lista de cartas nueva: en PC, Mac y horizontal es la pantalla del juego original. En vertical, y también el armado de mazo, tienen el mismo estilo que el resto.
 - En el celular, si arrastrás una carta y le das un tirón al costado, se da vuelta: al soltarla queda boca abajo.
