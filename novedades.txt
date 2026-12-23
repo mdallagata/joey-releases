@@ -1,3 +1,10 @@
+Versión 1.43
+- Varias partidas a la vez: tocá Minimizar, hacé otra cosa y seguila desde «Partidas». Sirve online y en la campaña.
+- Corregido: si salías de una partida online y buscabas otra, la primera se perdía. Ahora vuelven a aparecer solas en Online.
+- Cada jugador tiene 1 hora para jugar. Si no juega, pierde la partida.
+- En el celular vertical, Batalla y Terminar turno quedan en los bordes, altos y fáciles de tocar.
+- Vibración distinta para cada cosa: robar, invocar, destruir, recibir daño, tu turno y el final.
+
 Versión 1.42
 - 347 de las 350 cartas de Joey ya están probadas contra el juego original. Se sumaron World Suppression y Makiu.
 - Chosen One, Major Riot y otros efectos ya no pueden invocar monstruos como Wall Shadow, igual que en el original.
