@@ -1,3 +1,8 @@
+Versión 1.36
+- Para revivir un monstruo Toon hace falta tener Toon World boca arriba, como en el original. Vale para Monster Reborn, Call of the Haunted, Premature Burial y las demás.
+- Al señalar a Dark-Eyes Illusionist se ve con un ícono a qué monstruo no deja atacar.
+- Para jugar online, los dos tienen que actualizar.
+
 Versión 1.35
 - El launcher de Android tiene el estilo del juego: logo, pergamino con ladrillos y tablas de madera.
 - Al señalar una carta del campo, las cartas relacionadas (equipo, continuas, campo y monstruos que cambian el ATK) muestran su ícono, como en el original.
