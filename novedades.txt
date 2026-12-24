@@ -1,3 +1,7 @@
+Versión 1.60
+- La escena de Exodia ahora es igual a la del original: las luces, la bola, los destellos y el campo a media luz detrás.
+- El launcher avisa que algunas escenas tienen luces que parpadean.
+
 Versión 1.59
 - La escena de Exodia sigue la del original: las cinco cartas en círculo, la luz que las descubre y Exodia en toda la pantalla, sin carteles encima.
 - El chat de la partida tiene el estilo del juego: tus mensajes a la derecha, los del rival a la izquierda y una pestaña con las últimas jugadas.
