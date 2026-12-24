@@ -1,3 +1,9 @@
+Versión 1.52
+- Íconos nuevos en los menús, tallados en la madera como la letra.
+- Rango del duelista, Torneo y Nivel de Joey con el estilo del juego.
+- Las fotos de antes ya no valen: para entrar al Online hay que cargar una nueva, elegida o sacada en el momento.
+- «Volver» es igual en todas las pantallas, y en vertical las pantallas cortas quedan más al medio.
+
 Versión 1.51
 - Perfil nuevo: duelos jugados, ganados, perdidos y KD de campaña y online, mejor racha, tiempo jugado y carta favorita. También se ve el de los demás.
 - Fotos en alta calidad. El juego te va a pedir la tuya de nuevo: podés elegir una o sacártela.
