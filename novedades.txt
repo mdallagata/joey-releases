@@ -1,3 +1,6 @@
+Versión 1.47
+- Llega un aviso cuando alguien nuevo se suma a Joey Online, con un botón para invitarlo a un duelo.
+
 Versión 1.46
 - Celular: menú principal nuevo, parado y acostado. Campaña, Online, deck, lista, mensajes y opciones, con el mismo estilo que Online.
 - Todos los botones con la misma letra, en mayúsculas y gastada como la del juego original. Se encienden al tocarlos.
