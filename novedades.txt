@@ -1,3 +1,15 @@
+Versión 1.57
+- Elegís la zona donde va la carta: arrastrala desde la mano y soltala sobre la zona libre que quieras. Vale para monstruos, mágicas y trampas.
+- Torneo online: al volver de un duelo ves avanzar la llave con animación, y el campeón gana 3 cartas.
+- Crear un torneo, entrar o salir ya no tarda tanto.
+- Podés jugar sin internet: entrás con la partida de tu equipo y se sincroniza sola cuando vuelve la conexión. Si jugaste en dos lugares, se juntan y no perdés cartas.
+- La campaña se puede jugar con hasta 5 versiones de atraso. Para Online hace falta la última.
+- Pantalla nueva para responder con una carta en el celular vertical: ves las cartas y abajo Activar o Pasar.
+- El tablero ya no se pone apaisado por un momento cuando jugás en vertical.
+- Rigras Leever: el mensaje ahora dice que descartás una carta de tu mano. El efecto no cambió.
+- Un solo símbolo de carga en todo el juego, y las novedades se abren siempre desde arriba.
+- Para jugar online, los dos tienen que tener esta versión.
+
 Versión 1.56
 - Torneo online de 4 u 8 jugadores: creás el torneo, invitás a tus amigos o pasás el código, y la llave se arma sola. Cada duelo tiene 24 horas para presentarse.
 - Varios mazos guardados, hasta 8 y con nombre. Antes de cada duelo elegís con cuál jugar, y en Online también.
