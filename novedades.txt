@@ -1,3 +1,7 @@
+Versión 1.54
+- Al entrar al Online ya no aparece otra pantalla por un instante en medio de la carga.
+- Los íconos de las tablas doradas (Duelo individual, Torneo, Repetición y Duelo por LAN) van en el mismo marrón que la letra y se distinguen mejor.
+
 Versión 1.53
 - «Acerca de» en el menú principal: qué es el juego, quién lo hace y el progreso del port, que antes estaba en Opciones.
 - Idioma de los textos en Opciones: español, inglés, alemán, francés o italiano. Se aplica al volver a abrir el juego.
