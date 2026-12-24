@@ -1,3 +1,7 @@
+Versión 1.49
+- Ranked: el ELO ahora también tiene en cuenta las cartas. Ganarle a uno con más colección que vos suma más; perder con uno que tiene menos resta más.
+- Al empezar un duelo Ranked se ve cuánto sumás si ganás y cuánto perdés si perdés.
+
 Versión 1.48
 - Fotos de los jugadores en la lista, en Rankings y en las solicitudes de amistad.
 - Tocá la foto de un perfil para verla en grande.
