@@ -1,3 +1,9 @@
+Versión 1.53
+- «Acerca de» en el menú principal: qué es el juego, quién lo hace y el progreso del port, que antes estaba en Opciones.
+- Idioma de los textos en Opciones: español, inglés, alemán, francés o italiano. Se aplica al volver a abrir el juego.
+- Idioma de las voces en Opciones, si tu Voice.dat trae más de uno. De fábrica, todo en español.
+- Un Voice.dat solo en español, francés, italiano o japonés ya no deja el juego mudo.
+
 Versión 1.52
 - Íconos nuevos en los menús, tallados en la madera como la letra.
 - Rango del duelista, Torneo y Nivel de Joey con el estilo del juego.
