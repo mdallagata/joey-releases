@@ -1,3 +1,10 @@
+Versión 1.46
+- Celular: menú principal nuevo, parado y acostado. Campaña, Online, deck, lista, mensajes y opciones, con el mismo estilo que Online.
+- Todos los botones con la misma letra, en mayúsculas y gastada como la del juego original. Se encienden al tocarlos.
+- Un solo azul, más oscuro, en el juego y en los launchers.
+- Si tenés apagada la rotación automática del celular, el juego ya no gira.
+- El chat y los audios de una partida solo los pueden leer los dos jugadores.
+
 Versión 1.45
 - Mientras grabás un audio, el juego se calla para que no se meta en la grabación.
 - Los audios de la partida se escuchan mucho más fuerte y el juego baja mientras suenan.
