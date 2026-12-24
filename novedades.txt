@@ -1,3 +1,8 @@
+Versión 1.50
+- Ranked: ya no se arranca con 1000 de ELO. Empezás sin rango y jugás 10 duelos de colocación. En las temporadas siguientes, con 5 alcanza.
+- Después de cada duelo de colocación ves tu rango estimado, y en el último se revela el tuyo.
+- Los duelos que ya jugaste este mes cuentan.
+
 Versión 1.49
 - Ranked: el ELO ahora también tiene en cuenta las cartas. Ganarle a uno con más colección que vos suma más; perder con uno que tiene menos resta más.
 - Al empezar un duelo Ranked se ve cuánto sumás si ganás y cuánto perdés si perdés.
