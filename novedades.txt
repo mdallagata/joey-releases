@@ -1,3 +1,11 @@
+Versión 1.55
+- Batalla, Terminar turno, Menú y las fases tienen el estilo del juego: placas de puntas redondeadas con tornillos. Minimizar queda solo dentro del Menú.
+- Las animaciones de varios pasos duran lo mismo que en el original: cartas que vuelven al mazo, que se muestran, que se equipan o que se barajan. Morphing Jar #2 ya no pasa de golpe.
+- Call of the Haunted: si la destruyen, el monstruo revivido cae también aunque haya cambiado de lado. Y si vuelve a la mano, el monstruo también cae.
+- Al subir o bajar de nivel, la estrella nueva cae sobre el rango del duelista, aunque hayas cerrado el juego en el medio.
+- Al volver de Online ya no se ve una pantalla intermedia.
+- Para jugar online, los dos tienen que tener esta versión.
+
 Versión 1.54
 - Al entrar al Online ya no aparece otra pantalla por un instante en medio de la carga.
 - Los íconos de las tablas doradas (Duelo individual, Torneo, Repetición y Duelo por LAN) van en el mismo marrón que la letra y se distinguen mejor.
