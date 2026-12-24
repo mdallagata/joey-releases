@@ -1,3 +1,10 @@
+Versión 1.48
+- Fotos de los jugadores en la lista, en Rankings y en las solicitudes de amistad.
+- Tocá la foto de un perfil para verla en grande.
+- Foto de perfil: acepta más fotos JPG y ahora podés sacarte una con la cámara.
+- Mensajes: los que tienen un mensaje nuevo aparecen primero y en dorado.
+- La letra de los botones está menos gastada y se lee mejor.
+
 Versión 1.47
 - Llega un aviso cuando alguien nuevo se suma a Joey Online, con un botón para invitarlo a un duelo.
 
