@@ -1,3 +1,6 @@
+Versión 1.61
+- Antes de que aparezca Exodia, sus cinco cartas se desvanecen de la mano una por una, como en el original.
+
 Versión 1.60
 - La escena de Exodia ahora es igual a la del original: las luces, la bola, los destellos y el campo a media luz detrás.
 - El launcher avisa que algunas escenas tienen luces que parpadean.
