@@ -1,3 +1,9 @@
+Versión 1.58
+- Ranked comprueba que tengas la última versión antes de buscar, y también mientras busca. Si salió una nueva, volvés al menú y te dice que hay que actualizar.
+- Si alguien está buscando con una versión anterior, te avisa.
+- Al arrastrar una carta, vuelve a caer en la primera zona libre, como antes.
+- Sin internet, Novedades muestra las últimas que se bajaron.
+
 Versión 1.57
 - Elegís la zona donde va la carta: arrastrala desde la mano y soltala sobre la zona libre que quieras. Vale para monstruos, mágicas y trampas.
 - Torneo online: al volver de un duelo ves avanzar la llave con animación, y el campeón gana 3 cartas.
