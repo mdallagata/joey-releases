@@ -1,3 +1,14 @@
+Versión 1.51
+- Perfil nuevo: duelos jugados, ganados, perdidos y KD de campaña y online, mejor racha, tiempo jugado y carta favorita. También se ve el de los demás.
+- Fotos en alta calidad. El juego te va a pedir la tuya de nuevo: podés elegir una o sacártela.
+- Botón redondo con tu foto, arriba a la derecha: Mi perfil, Amigos, Mensajes, Historial e Invitaciones.
+- Amigos y Rankings van por separado. Se ve contra quién juega cada uno, y un botón para mirar el duelo.
+- Repeticiones: al terminar un duelo te pregunta si guardarlo, y quedan todas en una lista.
+- Las pantallas aparecen recién cuando cargó todo.
+- Armado de mazo: arrastrá las cartas, o tocalas dos veces y confirmá. Filtro nuevo por tipo de monstruo.
+- Temporadas de Ranked de dos meses. La Temporada 1 empieza el 1 de enero, y el ELO de todos arrancó de cero.
+- Opciones más ordenadas.
+
 Versión 1.50
 - Ranked: ya no se arranca con 1000 de ELO. Empezás sin rango y jugás 10 duelos de colocación. En las temporadas siguientes, con 5 alcanza.
 - Después de cada duelo de colocación ves tu rango estimado, y en el último se revela el tuyo.
