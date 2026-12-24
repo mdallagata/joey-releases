@@ -1,3 +1,11 @@
+Versión 1.56
+- Torneo online de 4 u 8 jugadores: creás el torneo, invitás a tus amigos o pasás el código, y la llave se arma sola. Cada duelo tiene 24 horas para presentarse.
+- Varios mazos guardados, hasta 8 y con nombre. Antes de cada duelo elegís con cuál jugar, y en Online también.
+- Cuánto vas contra cada amigo («Vas 7 a 4»): en Amigos, en su perfil y al terminar el duelo.
+- Reportar algo raro, en el menú del duelo: con dos toques se manda el duelo completo para revisarlo. No lleva tu nombre ni el chat.
+- Si una partida online se separa, el reporte se manda solo. Si el juego se cierra solo, al volver a abrirlo te pregunta si mandar el detalle.
+- Para jugar online, los dos tienen que tener esta versión.
+
 Versión 1.55
 - Batalla, Terminar turno, Menú y las fases tienen el estilo del juego: placas de puntas redondeadas con tornillos. Minimizar queda solo dentro del Menú.
 - Las animaciones de varios pasos duran lo mismo que en el original: cartas que vuelven al mazo, que se muestran, que se equipan o que se barajan. Morphing Jar #2 ya no pasa de golpe.
