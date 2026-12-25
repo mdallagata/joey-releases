@@ -1,3 +1,8 @@
+Versión 1.64
+- La vibración ahora es solo tuya: vibra lo que hacés vos y, del rival, únicamente cuando te ataca.
+- Cuando Exodia lanza su poder, el celular vibra fuerte en los dos jugadores.
+- En pantallas anchas, los dibujos de los botones ya no tapan el texto.
+
 Versión 1.63
 - Modo Random, en Online: jugá con el mazo del otro o con un mazo sorpresa, contra un amigo o contra Joey. No cuenta para el ELO.
 - Al terminar un duelo hay un resumen con las fotos de los dos, el daño, la carta figura y la revancha ahí mismo. Lo podés compartir.
