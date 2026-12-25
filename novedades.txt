@@ -1,3 +1,8 @@
+Versión 1.63
+- Ranked muestra cuánto te falta para subir o bajar. Consultá tu mejor rango y tus temporadas en Mi perfil. El historial empieza con los resultados guardados desde esta versión.
+- En Repeticiones podés pausar, avanzar un paso, saltar de turno, cambiar la velocidad y compartir los mazos y las jugadas sin nombres.
+- En la web, las repeticiones guardadas se conservan al recargar en el mismo navegador.
+
 Versión 1.61
 - Antes de que aparezca Exodia, sus cinco cartas se desvanecen de la mano una por una, como en el original.
 
