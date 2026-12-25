@@ -1,3 +1,13 @@
+Versión 1.66
+- Podés estar en varios torneos a la vez: los ves todos en «Tus torneos».
+- Torneos en vivo: la llave muestra la vida de cada jugador, y si tocás un duelo entrás a mirarlo. Con el link también podés mirar un torneo en el que no jugás.
+- Si cambiás tu nombre, también cambia en los torneos.
+- Gráfico de tu ELO por temporada, 7 o 30 días: tocá una temporada en tu perfil. Empieza a contar con esta versión.
+- Ves qué hacen tus amigos: armando el mazo, en un torneo, mirando un duelo, y te avisa cuando se conectan.
+- Las cartas del premio se guardan recién cuando elegís si querés cambiarlas, como en el original.
+- Al pegar un código, avisa que estás entrando.
+- En el navegador: la manito y los globos aparecen siempre, y la foto de perfil se carga sin salir del juego.
+
 Versión 1.65
 - Elegí la velocidad del juego: x1, x1,25, x1,50, x1,75 o x2. Está en el launcher y en Opciones, y cambia en el momento.
 - Cuando un efecto suma una carta a la mano y hay que mostrarla, se ve como en el original. Ahora también ves cuando le mostrás la tuya al rival.
