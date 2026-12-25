@@ -1,4 +1,6 @@
 Versión 1.63
+- Modo Random, en Online: jugá con el mazo del otro o con un mazo sorpresa, contra un amigo o contra Joey. No cuenta para el ELO.
+- Al terminar un duelo hay un resumen con las fotos de los dos, el daño, la carta figura y la revancha ahí mismo. Lo podés compartir.
 - Ranked muestra cuánto te falta para subir o bajar. Consultá tu mejor rango y tus temporadas en Mi perfil. El historial empieza con los resultados guardados desde esta versión.
 - En Repeticiones podés pausar, avanzar un paso, saltar de turno, cambiar la velocidad y compartir los mazos y las jugadas sin nombres.
 - En la web, las repeticiones guardadas se conservan al recargar en el mismo navegador.
