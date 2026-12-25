@@ -1,3 +1,10 @@
+Versión 1.65
+- Elegí la velocidad del juego: x1, x1,25, x1,50, x1,75 o x2. Está en el launcher y en Opciones, y cambia en el momento.
+- Cuando un efecto suma una carta a la mano y hay que mostrarla, se ve como en el original. Ahora también ves cuando le mostrás la tuya al rival.
+- Torneos más fáciles de compartir: copiá solo el código, tocá Pegar para entrar, o mandá un link que abre el juego en ese torneo.
+- El teclado vuelve a aparecer si minimizás el juego mientras escribís.
+- En el celular, los emojis están debajo de tu mazo.
+
 Versión 1.64
 - La vibración ahora es solo tuya: vibra lo que hacés vos y, del rival, únicamente cuando te ataca.
 - Cuando Exodia lanza su poder, el celular vibra fuerte en los dos jugadores.
