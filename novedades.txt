@@ -1,3 +1,7 @@
+Versión 1.70
+- El online aguanta mucha más gente: Rankings gasta menos internet y carga igual aunque haya más jugadores.
+- Si un día se llena el online, el juego te avisa y la campaña sigue andando.
+
 Versión 1.69
 - Ranked: con 5 duelos ya tenés rango.
 - Los rangos están más cerca entre sí: Plata 950, Oro 1025, Platino 1100, Diamante 1200 y Maestro 1300.
