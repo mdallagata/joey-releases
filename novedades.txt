@@ -1,3 +1,6 @@
+Versión 1.71
+Al minimizar y volver tocando el ícono, volvés a la partida que estabas jugando, también si el celular cerró el juego: campaña, partidas en curso, Modo Random y online. Las repeticiones ya no se traban y sus botones no tapan el campo.
+
 Versión 1.70
 - El online aguanta mucha más gente: Rankings gasta menos internet y carga igual aunque haya más jugadores.
 - Si un día se llena el online, el juego te avisa y la campaña sigue andando.
