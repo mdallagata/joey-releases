@@ -1,3 +1,12 @@
+Versión 1.68
+- Mi perfil → Editar: elegí tu marco, un título y hasta tres insignias. Se desbloquean jugando.
+- Torneo → Campeones: la lista de quiénes ganaron los torneos.
+- Construcción de deck: filtros combinados, buscador por nombre o efecto, análisis del mazo y mano de prueba.
+- En el perfil de otro jugador, «Más»: podés bloquearlo o denunciarlo.
+- Mi perfil → Cuenta: jugadores bloqueados, privacidad y borrar tu cuenta.
+- Las solicitudes de amistad llegan al instante, y el juego usa menos internet.
+- Arreglado: en celulares alargados algunas pantallas se cortaban abajo.
+
 Versión 1.67
 - Al mirar un duelo ves la foto de los dos jugadores, qué monstruo ataca y a quién.
 - Chat del público: los que miran un duelo pueden charlar entre ellos. Los jugadores no lo ven.
