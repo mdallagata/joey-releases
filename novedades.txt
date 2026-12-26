@@ -1,3 +1,9 @@
+Versión 1.67
+- Al mirar un duelo ves la foto de los dos jugadores, qué monstruo ataca y a quién.
+- Chat del público: los que miran un duelo pueden charlar entre ellos. Los jugadores no lo ven.
+- Emoji explosivo: mantené apretado un emoji y soltalo.
+- Dibujos nuevos para ver qué está haciendo cada amigo.
+
 Versión 1.66
 - Podés estar en varios torneos a la vez: los ves todos en «Tus torneos».
 - Torneos en vivo: la llave muestra la vida de cada jugador, y si tocás un duelo entrás a mirarlo. Con el link también podés mirar un torneo en el que no jugás.
