@@ -1,3 +1,6 @@
+Versión 1.72
+Si el servidor llega a su tope diario, los duelos empezados siguen y se puede volver a entrar. Mirar duelos en vivo anda mejor y el online aguanta mucha más gente. Con Jinzo en el campo, DNA Surgery y The Regulation of Tribe dejan de tener efecto, como en el original. Para jugar online tienen que actualizar los dos.
+
 Versión 1.71
 Al minimizar y volver tocando el ícono, volvés a la partida que estabas jugando, también si el celular cerró el juego: campaña, partidas en curso, Modo Random y online. Las repeticiones ya no se traban y sus botones no tapan el campo.
 
