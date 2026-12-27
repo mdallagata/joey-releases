@@ -1,3 +1,6 @@
+Versión 1.74
+Esta es la última actualización obligatoria por un buen tiempo: desde ahora, para jugar online solo hace falta actualizar cuando cambian las reglas del juego. Las demás son opcionales y el juego te lo dice. Si tenías un duelo contra Joey sin terminar, sigue donde lo dejaste. Acerca de tiene texto nuevo.
+
 Versión 1.73
 Los mensajes que ya leíste no vuelven a figurar como nuevos, tampoco en otro equipo. En Notificaciones ya no aparece quién está conectado: queda solo lo que es para vos. El aviso de que un amigo está conectado se borra cuando se va.
 
