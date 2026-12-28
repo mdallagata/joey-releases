@@ -1,20 +1,49 @@
+Versión 1.77
+- Los efectos que se disparan solos (Solemn Wishes, Skull Invitation, los de cada Standby y muchos más) destellan sobre su carta, como en el original.
+- Los monstruos con efecto FLIP y los que se activan al ir al cementerio también destellan.
+- La carta elegida titila antes de lo que le pasa: la sorteada de la mano, las de Soul Release, Chosen One, Magical Hats y otras.
+- Cuando se elige una carta del cementerio, sale de la pila para que la veas.
+- Ground Collapse marca con piedras las zonas que no se pueden usar.
+- Al llegar Jinzo o activarse Imperial Order, se marcan las cartas que quedan sin efecto.
+- 5 emojis nuevos para los duelos online.
+- Al minimizar una partida contra Joey ya no pregunta si querés guardar la repetición.
+- El juego usa menos memoria después de ver muchas cartas.
+- Es opcional: podés jugar online con quien tenga la 1.74 o más nueva.
+
 Versión 1.76
-El tablero cambia de fondo con las magias de campo (el mar, el bosque, la montaña y las demás), como en el original. Cuando dos o más cartas se encadenan, cada una muestra su número de eslabón. Las cartas negadas tienen su efecto. Las cartas que se van del campo o de la mano ya no desaparecen un momento antes de su animación. En el celular en vertical, las listas de cartas vuelven a salir al medio y los carteles se pueden mover con el dedo, para arriba o para abajo. Es una actualización opcional.
+- El tablero cambia de fondo con las magias de campo (el mar, el bosque, la montaña y las demás), como en el original.
+- Cuando dos o más cartas se encadenan, cada una muestra su número de eslabón.
+- Las cartas negadas tienen su efecto.
+- Las cartas que se van del campo o de la mano ya no desaparecen un momento antes de su animación.
+- En el celular en vertical, las listas de cartas vuelven a salir al medio y los carteles se pueden mover con el dedo, para arriba o para abajo.
+- Es una actualización opcional.
 
 Versión 1.75
-Cuando alguien juega una carta que apunta a otra, la carta elegida titila en el campo, como en el original. En el celular, la pregunta para responder también te dice a qué apunta. En vertical: podés atacar arrastrando tu monstruo hasta el rival, el Sí y el No salen abajo y grandes, la carta que tocás en tu mano se agranda, y el botón Volver quedó cerca del pulgar. Es una actualización opcional: podés jugar online con quien tenga la 1.74.
+- Cuando alguien juega una carta que apunta a otra, la carta elegida titila en el campo, como en el original.
+- En el celular, la pregunta para responder también te dice a qué apunta.
+- En vertical: podés atacar arrastrando tu monstruo hasta el rival, el Sí y el No salen abajo y grandes, la carta que tocás en tu mano se agranda, y el botón Volver quedó cerca del pulgar.
+- Es una actualización opcional: podés jugar online con quien tenga la 1.74.
 
 Versión 1.74
-Esta es la última actualización obligatoria por un buen tiempo: desde ahora, para jugar online solo hace falta actualizar cuando cambian las reglas del juego. Las demás son opcionales y el juego te lo dice. Si tenías un duelo contra Joey sin terminar, sigue donde lo dejaste. Acerca de tiene texto nuevo.
+- Esta es la última actualización obligatoria por un buen tiempo: desde ahora, para jugar online solo hace falta actualizar cuando cambian las reglas del juego.
+- Las demás son opcionales y el juego te lo dice.
+- Si tenías un duelo contra Joey sin terminar, sigue donde lo dejaste.
+- Acerca de tiene texto nuevo.
 
 Versión 1.73
-Los mensajes que ya leíste no vuelven a figurar como nuevos, tampoco en otro equipo. En Notificaciones ya no aparece quién está conectado: queda solo lo que es para vos. El aviso de que un amigo está conectado se borra cuando se va.
+- Los mensajes que ya leíste no vuelven a figurar como nuevos, tampoco en otro equipo.
+- En Notificaciones ya no aparece quién está conectado: queda solo lo que es para vos.
+- El aviso de que un amigo está conectado se borra cuando se va.
 
 Versión 1.72
-Si el servidor llega a su tope diario, los duelos empezados siguen y se puede volver a entrar. Mirar duelos en vivo anda mejor y el online aguanta mucha más gente. Con Jinzo en el campo, DNA Surgery y The Regulation of Tribe dejan de tener efecto, como en el original. Para jugar online tienen que actualizar los dos.
+- Si el servidor llega a su tope diario, los duelos empezados siguen y se puede volver a entrar.
+- Mirar duelos en vivo anda mejor y el online aguanta mucha más gente.
+- Con Jinzo en el campo, DNA Surgery y The Regulation of Tribe dejan de tener efecto, como en el original.
+- Para jugar online tienen que actualizar los dos.
 
 Versión 1.71
-Al minimizar y volver tocando el ícono, volvés a la partida que estabas jugando, también si el celular cerró el juego: campaña, partidas en curso, Modo Random y online. Las repeticiones ya no se traban y sus botones no tapan el campo.
+- Al minimizar y volver tocando el ícono, volvés a la partida que estabas jugando, también si el celular cerró el juego: campaña, partidas en curso, Modo Random y online.
+- Las repeticiones ya no se traban y sus botones no tapan el campo.
 
 Versión 1.70
 - El online aguanta mucha más gente: Rankings gasta menos internet y carga igual aunque haya más jugadores.
@@ -382,386 +411,438 @@ Versión 1.14
 - Windows: si una actualización falla, el launcher dice por qué.
 
 Versión 1.13
-• Los duelos siguen más de cerca al original: Beast of Gilfer, Nobleman of Crossout, Graceful Dice, Skull Dice, Tornado Bird, Call of the Haunted y Blast Sphere.
-• Los monstruos de fusión, ritual e invocación propia solo se pueden revivir si antes salieron por su método.
-• La CPU decide como el original cuándo usar Karate Man.
+- • Los duelos siguen más de cerca al original: Beast of Gilfer, Nobleman of Crossout, Graceful Dice, Skull Dice, Tornado Bird, Call of the Haunted y Blast Sphere.
+- • Los monstruos de fusión, ritual e invocación propia solo se pueden revivir si antes salieron por su método.
+- • La CPU decide como el original cuándo usar Karate Man.
 
 Versión 1.12
-• En Online → Duelos en vivo podés ver quién juega, su rango y los LP de cada lado.
-• Recibís avisos de amigos dentro del juego y ves el historial entre ambos al terminar.
-• Los reportes incluyen datos técnicos que podés revisar antes de enviar.
+- • En Online → Duelos en vivo podés ver quién juega, su rango y los LP de cada lado.
+- • Recibís avisos de amigos dentro del juego y ves el historial entre ambos al terminar.
+- • Los reportes incluyen datos técnicos que podés revisar antes de enviar.
 
 Versión 1.11
-• Online consulta el perfil en segundo plano y permite volver mientras carga.
-• Tocá una carta de cualquier cementerio para verla completa y volvé a tocar para cerrar la ficha.
-• Mensajes deja libres el buscador y los filtros del editor de mazos y la lista de cartas.
+- • Online consulta el perfil en segundo plano y permite volver mientras carga.
+- • Tocá una carta de cualquier cementerio para verla completa y volvé a tocar para cerrar la ficha.
+- • Mensajes deja libres el buscador y los filtros del editor de mazos y la lista de cartas.
 
 Versión 1.10
-• El botón Zumbido vuelve a estar disponible a los 10 segundos. Al recibirlo, el teléfono vibra si tiene activada la vibración.
+- • El botón Zumbido vuelve a estar disponible a los 10 segundos.
+- Al recibirlo, el teléfono vibra si tiene activada la vibración.
 
 Versión 1.09
-• Desde Jugadores, usá Ver duelo para seguir partidas normales entre amigos y Ranked en vivo.
+- • Desde Jugadores, usá Ver duelo para seguir partidas normales entre amigos y Ranked en vivo.
 
 Versión 1.08
-• Ranked muestra quién está buscando, tu rango y el del rival, y cómo cambió tu ELO al cerrar.
-• Retomá un duelo online en otro equipo con la misma cuenta.
-• En Android, el chat mantiene el mensaje y Enviar accesibles con el teclado abierto.
+- • Ranked muestra quién está buscando, tu rango y el del rival, y cómo cambió tu ELO al cerrar.
+- • Retomá un duelo online en otro equipo con la misma cuenta.
+- • En Android, el chat mantiene el mensaje y Enviar accesibles con el teclado abierto.
 
 Versión 1.07
-• Abrí Mensajes desde cualquier pantalla o usá Chat junto a un amigo en Jugadores. Podés escribirle e invitarlo a una partida normal.
+- • Abrí Mensajes desde cualquier pantalla o usá Chat junto a un amigo en Jugadores.
+- Podés escribirle e invitarlo a una partida normal.
 
 Versión 1.06
-• Las invitaciones online también se anuncian mientras jugás contra Joey.
-• «Continuar partida» muestra el nombre de tu rival cuando está disponible.
+- • Las invitaciones online también se anuncian mientras jugás contra Joey.
+- • «Continuar partida» muestra el nombre de tu rival cuando está disponible.
 
 Versión 1.05
-• Las respuestas a una invocación muestran el monstruo. «Ver campo» te deja mirar el tablero y volver a decidir si activás la trampa.
+- • Las respuestas a una invocación muestran el monstruo. «Ver campo» te deja mirar el tablero y volver a decidir si activás la trampa.
 
 Versión 1.04
-• La rendición especial con Exodia entrega el premio Ranked a quien ganó la partida si cumple las condiciones.
+- • La rendición especial con Exodia entrega el premio Ranked a quien ganó la partida si cumple las condiciones.
 
 Versión 1.03
-• Las mágicas colocadas se pueden activar en una fase principal propia desde el turno siguiente si cumplen sus condiciones.
+- • Las mágicas colocadas se pueden activar en una fase principal propia desde el turno siguiente si cumplen sus condiciones.
 
 Versión 1.02
-• Al armar el mazo, las cartas dejan de mostrar NEW después de revisarlas. En horizontal las copias disponibles aparecen primero, con brillo normal y un contador. Quitamos Importar y Exportar del editor.
+- • Al armar el mazo, las cartas dejan de mostrar NEW después de revisarlas.
+- En horizontal las copias disponibles aparecen primero, con brillo normal y un contador.
+- Quitamos Importar y Exportar del editor.
 
 Versión 1.01
-• Quitamos Créditos del menú principal y el botón de salida del aviso «Esperando al rival».
+- • Quitamos Créditos del menú principal y el botón de salida del aviso «Esperando al rival».
 
 Versión 1.00
-• La foto de perfil ahora se ve nítida. Hay que volver a subirla desde la página, con encuadre y zoom
+- • La foto de perfil ahora se ve nítida.
+- Hay que volver a subirla desde la página, con encuadre y zoom
 
 Versión 0.99
-• Más animaciones y sonidos del duelo, como en el juego original
+- • Más animaciones y sonidos del duelo, como en el juego original
 
 Versión 0.98
-• Mejoras en las animaciones del duelo y pequeños arreglos
+- • Mejoras en las animaciones del duelo y pequeños arreglos
 
 Versión 0.97
-• Android 0.97.1, Windows 88 y Mac 51/93 agrandan el retrato del rival y muestran su nombre debajo. El globo blanco muestra el texto y avisa cuando se reproduce una nota de voz. Las notas nuevas se escuchan en orden y el juego se silencia durante la reproducción.
-• Al abrir el launcher primero se sincroniza la cuenta y se buscan actualizaciones, con una pantalla de carga; después aparecen los botones.
-• Windows 87 actualiza solo los componentes que cambiaron y vuelve a abrir el juego. El launcher incluye «Actualizar y reiniciar».
+- • Android 0.97.1, Windows 88 y Mac 51/93 agrandan el retrato del rival y muestran su nombre debajo.
+- El globo blanco muestra el texto y avisa cuando se reproduce una nota de voz.
+- Las notas nuevas se escuchan en orden y el juego se silencia durante la reproducción.
+- • Al abrir el launcher primero se sincroniza la cuenta y se buscan actualizaciones, con una pantalla de carga; después aparecen los botones.
+- • Windows 87 actualiza solo los componentes que cambiaron y vuelve a abrir el juego.
+- El launcher incluye «Actualizar y reiniciar».
 
 Versión 0.96
-• Si el rival no tiene monstruos, el ataque directo se hace sin preguntar.
+- • Si el rival no tiene monstruos, el ataque directo se hace sin preguntar.
 
 Versión 0.95
-• Pedir amistad ya no se traba.
-• La fase de Standby sigue el orden del original (Blast Sphere, Mask of Brutality, Mask of Dispel).
-• Penguin Soldier, Beast of Gilfer y Backup Soldier se comportan como en el original.
-• La invocación por fusión usa el azar del original.
+- • Pedir amistad ya no se traba.
+- • La fase de Standby sigue el orden del original (Blast Sphere, Mask of Brutality, Mask of Dispel).
+- • Penguin Soldier, Beast of Gilfer y Backup Soldier se comportan como en el original.
+- • La invocación por fusión usa el azar del original.
 
 Versión 0.94
-• Jugadores muestra tu cuenta y las victorias de campaña. La cuenta de desarrollo puede mostrar una escena de cinco cartas al rendirse. El rival recibe la victoria mediante el cierre normal.
+- • Jugadores muestra tu cuenta y las victorias de campaña.
+- La cuenta de desarrollo puede mostrar una escena de cinco cartas al rendirse.
+- El rival recibe la victoria mediante el cierre normal.
 
 Versión 0.93
-• Armado de mazo (Deck Construction) con el aspecto del juego original en PC, Mac y celular horizontal: carta grande con su descripción, contadores, cofre plegable con filtros y orden
-• En el celular vertical el armado sigue como antes
+- • Armado de mazo (Deck Construction) con el aspecto del juego original en PC, Mac y celular horizontal: carta grande con su descripción, contadores, cofre plegable con filtros y orden
+- • En el celular vertical el armado sigue como antes
 
 Versión 0.92
-• Modo de prueba para la cuenta de desarrollo. En la partida online, la foto del rival, su etiqueta de desarrollador y el globo de chat se ven arriba a la derecha.
+- • Modo de prueba para la cuenta de desarrollo.
+- En la partida online, la foto del rival, su etiqueta de desarrollador y el globo de chat se ven arriba a la derecha.
 
 Versión 0.91
-• Mucho más fiel al original: Chain Destruction, Magic-Arm Shield, Panther Warrior (con Mask of Restrict y su tributo), Tornado Bird y cartas devueltas a la mano
-• La CPU decide como el original en más situaciones
-• 41 de los 71 duelos grabados del original ya salen idénticos
+- • Mucho más fiel al original: Chain Destruction, Magic-Arm Shield, Panther Warrior (con Mask of Restrict y su tributo), Tornado Bird y cartas devueltas a la mano
+- • La CPU decide como el original en más situaciones
+- • 41 de los 71 duelos grabados del original ya salen idénticos
 
 Versión 0.90
-• El paquete Mac compilable abre el launcher antes de importar datos. Los dos paquetes de Mac comprueban la versión del ZIP antes de instalarlo.
+- • El paquete Mac compilable abre el launcher antes de importar datos.
+- Los dos paquetes de Mac comprueban la versión del ZIP antes de instalarlo.
 
 Versión 0.89
-• El cementerio actualiza la carta de arriba y el contador cuando termina el vuelo tras una destrucción.
+- • El cementerio actualiza la carta de arriba y el contador cuando termina el vuelo tras una destrucción.
 
 Versión 0.88
-• El sonido de robo ahora acompaña el primer cuadro de la carta, aunque haya efectos en cola.
+- • El sonido de robo ahora acompaña el primer cuadro de la carta, aunque haya efectos en cola.
 
 Versión 0.87
-• El launcher de Mac y Windows indica si encontró data.dat, Voice.dat y hd.dat. Podés elegir esos archivos desde el panel, incluso en la primera apertura.
-• Agregamos la comprobación de actualizaciones con un indicador mientras se consulta.
+- • El launcher de Mac y Windows indica si encontró data.dat, Voice.dat y hd.dat.
+- Podés elegir esos archivos desde el panel, incluso en la primera apertura.
+- • Agregamos la comprobación de actualizaciones con un indicador mientras se consulta.
 
 Versión 0.86
-• Los estados de amigos y las invitaciones se refrescan al volver a la app.
-• Joey.app incorpora la recuperación de duelos y de jugadas pendientes.
+- • Los estados de amigos y las invitaciones se refrescan al volver a la app.
+- • Joey.app incorpora la recuperación de duelos y de jugadas pendientes.
 
 Versión 0.85
-• Más fiel al original: Rocket Warrior, Mask of Dispel, Dark Zebra y Premature Burial/Call of the Haunted devueltas a la mano
-• La CPU elige la posición de sus invocaciones especiales como el original
-• Online: reconexión mejorada (duelos pendientes)
-• PC/Mac: el launcher arranca en español
+- • Más fiel al original: Rocket Warrior, Mask of Dispel, Dark Zebra y Premature Burial/Call of the Haunted devueltas a la mano
+- • La CPU elige la posición de sus invocaciones especiales como el original
+- • Online: reconexión mejorada (duelos pendientes)
+- • PC/Mac: el launcher arranca en español
 
 Versión 0.84
-• Windows: ya no se abren y cierran ventanas negras de CMD (sobre todo en el menú)
-• Sanga of the Thunder, Kazejin y Suijin funcionan como el original (el ATK del atacante pasa a 0 en ese cálculo)
-• Morphing Jar #2: los mazos se mezclan igual que en el original
-• La CPU decide más como el original: cartas de equipo, Earthshaker, Regulation of Tribe, Ceasefire, Aqua Chorus y Chain Destruction
+- • Windows: ya no se abren y cierran ventanas negras de CMD (sobre todo en el menú)
+- • Sanga of the Thunder, Kazejin y Suijin funcionan como el original (el ATK del atacante pasa a 0 en ese cálculo)
+- • Morphing Jar #2: los mazos se mezclan igual que en el original
+- • La CPU decide más como el original: cartas de equipo, Earthshaker, Regulation of Tribe, Ceasefire, Aqua Chorus y Chain Destruction
 
 Versión 0.83
-• Los efectos de Witch of the Black Forest y Sangan cuando se ofrecen como tributo salen después de la invocación, como el original
+- • Los efectos de Witch of the Black Forest y Sangan cuando se ofrecen como tributo salen después de la invocación, como el original
 
 Versión 0.82
-• Repetición de ataque como el original: si aparece o se va un monstruo durante la declaración, el atacante vuelve a elegir objetivo (no se pierde el ataque)
-• Límite de 6 cartas: ahora elegís qué carta descartar; la CPU descarta como en el original
-• Call of the Haunted va al cementerio después de su monstruo
+- • Repetición de ataque como el original: si aparece o se va un monstruo durante la declaración, el atacante vuelve a elegir objetivo (no se pierde el ataque)
+- • Límite de 6 cartas: ahora elegís qué carta descartar; la CPU descarta como en el original
+- • Call of the Haunted va al cementerio después de su monstruo
 
 Versión 0.81
-• Más fiel al original: la CPU usa Mystical Space Typhoon como el original (en la End Phase solo contra cartas puestas ese turno y eligiendo el objetivo igual)
-• Morphing Jar #2 mezcla de lugar los monstruos que deja boca abajo, como el original
-• La carta del cementerio que se elige o que activa su efecto sube arriba del cementerio, y esos efectos salen al terminar la cadena
-• Los monstruos que invocan del mazo solo barajan si invocaron algo
+- • Más fiel al original: la CPU usa Mystical Space Typhoon como el original (en la End Phase solo contra cartas puestas ese turno y eligiendo el objetivo igual)
+- • Morphing Jar #2 mezcla de lugar los monstruos que deja boca abajo, como el original
+- • La carta del cementerio que se elige o que activa su efecto sube arriba del cementerio, y esos efectos salen al terminar la cadena
+- • Los monstruos que invocan del mazo solo barajan si invocaron algo
 
 Versión 0.80
-• Los monstruos rituales (y de fusión) ya no se pueden invocar normal ni colocar: solo con su magia, como el original
-• Kunai with Chain se equipa al monstruo: el +500 de ATK dura mientras siga equipada, como el original
+- • Los monstruos rituales (y de fusión) ya no se pueden invocar normal ni colocar: solo con su magia, como el original
+- • Kunai with Chain se equipa al monstruo: el +500 de ATK dura mientras siga equipada, como el original
 
 Versión 0.79
-• Corregimos la pantalla recortada al abrir o girar el juego en Android.
-• La pantalla se vuelve a ajustar al cambiar el tamaño de la ventana.
+- • Corregimos la pantalla recortada al abrir o girar el juego en Android.
+- • La pantalla se vuelve a ajustar al cambiar el tamaño de la ventana.
 
 Versión 0.78
-• Online pide nickname y foto. Jugadores muestra ELO y colección, y en el duelo se ve la foto del rival.
-• El menú muestra amigos conectados y en duelo. Las amistades nuevas se aceptan desde Invitaciones.
-• Normal permite salas por código. Ranked busca un rival y da una carta del set de Joey al ganar un duelo elegible.
-• El chat avisa cuando llega un mensaje y silencia el juego al escuchar audios.
-• Corregimos el resorteo de cartas repetidas y los toques en diálogos. Mac y Windows usan el editor de mazos de escritorio.
-• Para jugar online, ambos deben actualizar a la versión de su plataforma y crear una sala nueva.
+- • Online pide nickname y foto.
+- Jugadores muestra ELO y colección, y en el duelo se ve la foto del rival.
+- • El menú muestra amigos conectados y en duelo.
+- Las amistades nuevas se aceptan desde Invitaciones.
+- • Normal permite salas por código.
+- Ranked busca un rival y da una carta del set de Joey al ganar un duelo elegible.
+- • El chat avisa cuando llega un mensaje y silencia el juego al escuchar audios.
+- • Corregimos el resorteo de cartas repetidas y los toques en diálogos.
+- Mac y Windows usan el editor de mazos de escritorio.
+- • Para jugar online, ambos deben actualizar a la versión de su plataforma y crear una sala nueva.
 
 Versión 0.77
-• La versión de la esquina tiene un fondito oscuro y ya no se pisa con otros textos
+- • La versión de la esquina tiene un fondito oscuro y ya no se pisa con otros textos
 
 Versión 0.76
-• La versión y la plataforma se ven chiquitas abajo a la derecha, en todas las pantallas
+- • La versión y la plataforma se ven chiquitas abajo a la derecha, en todas las pantallas
 
 Versión 0.75
-• Más fiel al original: la carta de campo tiene su propia zona, aparte de las 5 de magias y trampas
-• Las magias y trampas ya resueltas quedan en el campo hasta que termina la cadena, como en el original
+- • Más fiel al original: la carta de campo tiene su propia zona, aparte de las 5 de magias y trampas
+- • Las magias y trampas ya resueltas quedan en el campo hasta que termina la cadena, como en el original
 
 Versión 0.74
-• Más fiel al original: Magic-Arm Shield toma el control del monstruo, Graceful Dice y Skull Dice piden monstruos boca arriba
-• El monstruo invocado con tributo ocupa la zona del tributo, como en el original
-• Barajadas, búsquedas (Sangan, Witch) e invocaciones especiales usan el azar igual que el original
+- • Más fiel al original: Magic-Arm Shield toma el control del monstruo, Graceful Dice y Skull Dice piden monstruos boca arriba
+- • El monstruo invocado con tributo ocupa la zona del tributo, como en el original
+- • Barajadas, búsquedas (Sangan, Witch) e invocaciones especiales usan el azar igual que el original
 
 Versión 0.73
-• Más fiel al original: Morphing Jar #2, las barajadas en medio del duelo y el azar quedan como en el juego original
-• Cuando vuelven cartas del campo a la mano, la mano se mezcla como en el original
+- • Más fiel al original: Morphing Jar #2, las barajadas en medio del duelo y el azar quedan como en el juego original
+- • Cuando vuelven cartas del campo a la mano, la mano se mezcla como en el original
 
 Versión 0.72
-• Las cartas caen en la primera zona libre desde la izquierda, como en el juego original
-• Online: retomar un duelo no repite las animaciones y respeta el tiempo de espera
+- • Las cartas caen en la primera zona libre desde la izquierda, como en el juego original
+- • Online: retomar un duelo no repite las animaciones y respeta el tiempo de espera
 
 Versión 0.71
-• El online acepta guardados antiguos con una lista de fusiones vacía.
-• El historial muestra el rival, la fecha y el resultado.
-• Tocá un jugador para ver su ELO y las partidas que jugaron. En Mi perfil podés elegir una foto.
+- • El online acepta guardados antiguos con una lista de fusiones vacía.
+- • El historial muestra el rival, la fecha y el resultado.
+- • Tocá un jugador para ver su ELO y las partidas que jugaron.
+- En Mi perfil podés elegir una foto.
 
 Versión 0.70
-• Premio: como en el original, cuando toca te pregunta «¿Quieres robar otra carta?» (Sí / No)
-• Amigos de ida y vuelta: si agregás a alguien, vos también quedás en su lista
-• En Amigos se ve quién está en línea, jugando o desconectado
+- • Premio: como en el original, cuando toca te pregunta «¿Quieres robar otra carta?» (Sí / No)
+- • Amigos de ida y vuelta: si agregás a alguien, vos también quedás en su lista
+- • En Amigos se ve quién está en línea, jugando o desconectado
 
 Versión 0.69
-• Si hay una versión nueva hay que actualizar para jugar (se puede terminar la partida online que tengas en curso)
-• Online: sin «Editar mazo» (se edita desde el menú normal) ni «Red local» (está en Modo Duelo)
-• Las partidas online sin movimiento se cierran solas al día
+- • Si hay una versión nueva hay que actualizar para jugar (se puede terminar la partida online que tengas en curso)
+- • Online: sin «Editar mazo» (se edita desde el menú normal) ni «Red local» (está en Modo Duelo)
+- • Las partidas online sin movimiento se cierran solas al día
 
 Versión 0.68
-• Menú en vertical con la imagen completa del título original (alambrado, parque y calle)
-• Contra Joey ya no aparece el recuadro con su nombre y cara, como en el original (en el online sí se ve el rival)
+- • Menú en vertical con la imagen completa del título original (alambrado, parque y calle)
+- • Contra Joey ya no aparece el recuadro con su nombre y cara, como en el original (en el online sí se ve el rival)
 
 Versión 0.67
-• Celular en vertical: el globo de Joey sale de su boca
-• Arriba, abajo y detrás de los LP, el mismo piso celeste del tablero
-• El menú vuelve a los colores del juego original
-• La mano de Joey se ve como antes
+- • Celular en vertical: el globo de Joey sale de su boca
+- • Arriba, abajo y detrás de los LP, el mismo piso celeste del tablero
+- • El menú vuelve a los colores del juego original
+- • La mano de Joey se ve como antes
 
 Versión 0.66
-• Al terminar de actualizarse, el juego avisa con una notificación: tocala para abrirlo (Android no deja que la app se abra sola)
-• La primera vez te pide permiso para mostrar notificaciones
+- • Al terminar de actualizarse, el juego avisa con una notificación: tocala para abrirlo (Android no deja que la app se abra sola)
+- • La primera vez te pide permiso para mostrar notificaciones
 
 Versión 0.65
-• Celular en vertical: tu mano entra entera de borde a borde, sin taparse
-• Al tocar una carta se ve grande con sus botones, sin tapar el tablero
-• Fases más grandes y fáciles de tocar; la cara de Joey en su recuadro
-• El cartel para elegir objetivo aparece en el medio y se puede arrastrar
-• Joey habla en un cartel más grande; menús con fondo más claro
-• Sin brillos dorados en las cartas ni monstruos oscurecidos tras atacar
+- • Celular en vertical: tu mano entra entera de borde a borde, sin taparse
+- • Al tocar una carta se ve grande con sus botones, sin tapar el tablero
+- • Fases más grandes y fáciles de tocar; la cara de Joey en su recuadro
+- • El cartel para elegir objetivo aparece en el medio y se puede arrastrar
+- • Joey habla en un cartel más grande; menús con fondo más claro
+- • Sin brillos dorados en las cartas ni monstruos oscurecidos tras atacar
 
 Versión 0.64
-• Las ventanas de invocación y Trap Hole siguen a la carta correcta, incluso si otra copia ocupa la misma zona. Los eventos simultáneos de un tablero lleno se procesan juntos.
+- • Las ventanas de invocación y Trap Hole siguen a la carta correcta, incluso si otra copia ocupa la misma zona.
+- Los eventos simultáneos de un tablero lleno se procesan juntos.
 
 Versión 0.63
-• Mejoras de batalla y cadenas. Seven Tools responde a una trampa pagando 1000 LP, y el daño se cancela si el atacante o el objetivo original fue reemplazado.
+- • Mejoras de batalla y cadenas.
+- Seven Tools responde a una trampa pagando 1000 LP, y el daño se cancela si el atacante o el objetivo original fue reemplazado.
 
 Versión 0.62
-• La ventana de respuesta muestra todas las opciones que ofrece el motor, con páginas cuando hay más de cinco.
+- • La ventana de respuesta muestra todas las opciones que ofrece el motor, con páginas cuando hay más de cinco.
 
 Versión 0.61
-• Las cadenas conservan la copia elegida del cementerio cuando cambia de posición. El menú de respuesta indica de qué zona sale cada carta.
+- • Las cadenas conservan la copia elegida del cementerio cuando cambia de posición.
+- El menú de respuesta indica de qué zona sale cada carta.
 
 Versión 0.60
-• Cada Fairy Box activa tiene su lanzamiento de moneda y su mantenimiento por separado. Actualicen ambos clientes antes de iniciar una partida online.
+- • Cada Fairy Box activa tiene su lanzamiento de moneda y su mantenimiento por separado.
+- Actualicen ambos clientes antes de iniciar una partida online.
 
 Versión 0.59
-• Monster Reborn y los efectos de reanimación controlados respetan el historial de cada Toon clásico. Descartar una copia que nunca fue invocada correctamente no permite revivirla.
+- • Monster Reborn y los efectos de reanimación controlados respetan el historial de cada Toon clásico.
+- Descartar una copia que nunca fue invocada correctamente no permite revivirla.
 
 Versión 0.58
-• Destruir Mundo Toon con efectos como Tifón del Espacio Místico destruye a los Toon clásicos boca arriba. Devolverlo a la mano los deja en el campo.
+- • Destruir Mundo Toon con efectos como Tifón del Espacio Místico destruye a los Toon clásicos boca arriba.
+- Devolverlo a la mano los deja en el campo.
 
 Versión 0.57
-• Los Toon clásicos esperan un turno para atacar, pagan 500 LP al declarar el ataque y respetan los objetivos Toon.
+- • Los Toon clásicos esperan un turno para atacar, pagan 500 LP al declarar el ataque y respetan los objetivos Toon.
 
 Versión 0.56
-• Los cuatro Toon clásicos requieren Mundo Toon propio boca arriba y sus tributos para invocarse desde la mano. Para jugar online, ambos deben actualizar y abrir una sala nueva.
+- • Los cuatro Toon clásicos requieren Mundo Toon propio boca arriba y sus tributos para invocarse desde la mano.
+- Para jugar online, ambos deben actualizar y abrir una sala nueva.
 
 Versión 0.55
-• Corregimos el cierre al abrir la app en Android 0.54. El launcher vuelve a abrir y muestra el estado de data.dat, Voice.dat y hd.dat.
+- • Corregimos el cierre al abrir la app en Android 0.54.
+- El launcher vuelve a abrir y muestra el estado de data.dat, Voice.dat y hd.dat.
 
 Versión 0.54
-• El launcher de Android ahora indica si encontró data.dat, Voice.dat y hd.dat. Conserva el archivo anterior si la nueva importación está vacía.
+- • El launcher de Android ahora indica si encontró data.dat, Voice.dat y hd.dat.
+- Conserva el archivo anterior si la nueva importación está vacía.
 
 Versión 0.53
-• Pausamos música, voces y efectos al minimizar. Si falla la próxima pista, la música anterior recupera su volumen.
+- • Pausamos música, voces y efectos al minimizar.
+- Si falla la próxima pista, la música anterior recupera su volumen.
 
 Versión 0.52
-• Ajustamos la sombra del mazo, las listas de cartas y las animaciones de barajado, fusión, moneda y dado.
+- • Ajustamos la sombra del mazo, las listas de cartas y las animaciones de barajado, fusión, moneda y dado.
 
 Versión 0.51
-• Validamos los mazos de ambos jugadores y detectamos fusiones desincronizadas. La recuperación protege el perfil local si la copia en la nube es inválida.
+- • Validamos los mazos de ambos jugadores y detectamos fusiones desincronizadas.
+- La recuperación protege el perfil local si la copia en la nube es inválida.
 
 Versión 0.50
-• Reducimos el tamaño de los indicadores de ATK y DEF en móvil y corregimos las proporciones de Joey cuando habla.
+- • Reducimos el tamaño de los indicadores de ATK y DEF en móvil y corregimos las proporciones de Joey cuando habla.
 
 Versión 0.49
-• Ajustamos el orden de Fairy Box y la selección de respuestas de la IA. Probamos el daño y la devolución del atacante con Penguin Soldier.
+- • Ajustamos el orden de Fairy Box y la selección de respuestas de la IA.
+- Probamos el daño y la devolución del atacante con Penguin Soldier.
 
 Versión 0.48
-• Reportes privados con Google y captura opcional, sin cuenta de GitHub.
+- • Reportes privados con Google y captura opcional, sin cuenta de GitHub.
 
 Versión 0.47
-• Pasar de defensa a ataque ya no consume el ataque del turno. Total Defense Shogun puede atacar en defensa boca arriba.
-• Se vuelve a comprobar al atacante después de las respuestas a la declaración de ataque.
-• En campaña, si el contador supera 19 y todo el premio está repetido, podés tocar para ver el segundo sorteo. Se guarda solo el resultado final. Puede volver a salir una repetida.
-• Para jugar online actualicen ambos jugadores y creen una sala nueva.
+- • Pasar de defensa a ataque ya no consume el ataque del turno.
+- Total Defense Shogun puede atacar en defensa boca arriba.
+- • Se vuelve a comprobar al atacante después de las respuestas a la declaración de ataque.
+- • En campaña, si el contador supera 19 y todo el premio está repetido, podés tocar para ver el segundo sorteo.
+- Se guarda solo el resultado final.
+- Puede volver a salir una repetida.
+- • Para jugar online actualicen ambos jugadores y creen una sala nueva.
 
 Versión 0.46
-• Fusiones y rituales con campo lleno exigen materiales que liberen espacio. El borde dorado indica un efecto de monstruo disponible.
-• Al retomar una partida, se comprueban las jugadas pendientes guardadas en ese dispositivo. Si hay conflicto se usa la copia de la nube. El límite de 24 horas requiere una lectura reciente del servidor.
-• El historial muestra imágenes de cartas públicas. En el chat podés cancelar una grabación y ver cuándo escribe el rival. El indicador transmite la hora de escritura, sin el borrador.
-• Buscá cartas por nombre o efecto en el editor móvil y revisá la composición del mazo. Ajustamos el robo, los sacrificios, la destrucción y la fusión.
-• Actualicen ambos jugadores y creen una sala nueva. Queda por probar la recuperación tras cortes de internet en equipos reales.
+- • Fusiones y rituales con campo lleno exigen materiales que liberen espacio.
+- El borde dorado indica un efecto de monstruo disponible.
+- • Al retomar una partida, se comprueban las jugadas pendientes guardadas en ese dispositivo.
+- Si hay conflicto se usa la copia de la nube.
+- El límite de 24 horas requiere una lectura reciente del servidor.
+- • El historial muestra imágenes de cartas públicas.
+- En el chat podés cancelar una grabación y ver cuándo escribe el rival.
+- El indicador transmite la hora de escritura, sin el borrador.
+- • Buscá cartas por nombre o efecto en el editor móvil y revisá la composición del mazo.
+- Ajustamos el robo, los sacrificios, la destrucción y la fusión.
+- • Actualicen ambos jugadores y creen una sala nueva.
+- Queda por probar la recuperación tras cortes de internet en equipos reales.
 
 Versión 0.43
-• Cyber-Stein solo permite elegir fusiones. Cancelar los tributos de Amazon Archer o Hysteric Fairy conserva los monstruos. Bazoo permite cancelar antes de retirar la primera carta.
-• Online descarta jugadas incompletas y detecta cuando falta un objetivo en lugar de elegir otra carta por su posición.
-• El chat divide los mensajes largos en varias líneas. El editor de mazos muestra cuántas cartas faltan para llegar a 40 y resalta las acciones disponibles.
-• Actualicen ambos jugadores y creen una sala nueva.
+- • Cyber-Stein solo permite elegir fusiones.
+- Cancelar los tributos de Amazon Archer o Hysteric Fairy conserva los monstruos.
+- Bazoo permite cancelar antes de retirar la primera carta.
+- • Online descarta jugadas incompletas y detecta cuando falta un objetivo en lugar de elegir otra carta por su posición.
+- • El chat divide los mensajes largos en varias líneas.
+- El editor de mazos muestra cuántas cartas faltan para llegar a 40 y resalta las acciones disponibles.
+- • Actualicen ambos jugadores y creen una sala nueva.
 
 Versión 0.40
-• Android permite elegir los archivos del juego sin acceso general al almacenamiento y evita descargar dos veces el motor al actualizar el APK.
-• Chat adaptado al modo vertical con últimas jugadas. Tocá el campo de texto para escribir.
-• Tocá la imagen en el editor de mazos para ampliarla. Ajustamos las animaciones de ataque e invocación.
-• Royal Command ahora niega efectos FLIP pendientes. El online comprueba también el mazo de fusión y modificadores de combate.
-• Actualicen ambos jugadores y creen una sala nueva.
+- • Android permite elegir los archivos del juego sin acceso general al almacenamiento y evita descargar dos veces el motor al actualizar el APK.
+- • Chat adaptado al modo vertical con últimas jugadas.
+- Tocá el campo de texto para escribir.
+- • Tocá la imagen en el editor de mazos para ampliarla.
+- Ajustamos las animaciones de ataque e invocación.
+- • Royal Command ahora niega efectos FLIP pendientes.
+- El online comprueba también el mazo de fusión y modificadores de combate.
+- • Actualicen ambos jugadores y creen una sala nueva.
 
 Versión 0.37
-• Penguin Soldier y Morphing Jar #2 ahora resuelven el efecto después del daño y la destrucción en combate.
-• Borde verde para atacantes disponibles, cartas atenuadas tras atacar y botones de batalla y fin de turno más separados.
-• Números más grandes en celular y vibraciones distintas para daño y destrucción.
-• Mejoras de barajado, fusión, envío al cementerio y cambios de fase.
-• Reconexión automática, estado del rival e historial local por cuenta. Los reportes incluyen jugadas recientes. Revisalos antes de publicarlos.
-• Para jugar online actualicen ambos y creen una sala nueva.
+- • Penguin Soldier y Morphing Jar #2 ahora resuelven el efecto después del daño y la destrucción en combate.
+- • Borde verde para atacantes disponibles, cartas atenuadas tras atacar y botones de batalla y fin de turno más separados.
+- • Números más grandes en celular y vibraciones distintas para daño y destrucción.
+- • Mejoras de barajado, fusión, envío al cementerio y cambios de fase.
+- • Reconexión automática, estado del rival e historial local por cuenta.
+- Los reportes incluyen jugadas recientes.
+- Revisalos antes de publicarlos.
+- • Para jugar online actualicen ambos y creen una sala nueva.
 
 Versión 0.36
-• Online: cada jugador usa su propio mazo. Actualicen ambos y creen una sala nueva. Las partidas anteriores sin mazos guardados no se pueden retomar.
-• Hace falta iniciar sesión con Google y tener conexión al entrar. Usá la misma cuenta de tu partida.
-• Mantené pulsada una carta para ampliarla y tocá de nuevo para cerrar.
-• Menú del duelo: Reportar un error abre un borrador público en GitHub. Revisalo antes de enviarlo.
+- • Online: cada jugador usa su propio mazo.
+- Actualicen ambos y creen una sala nueva.
+- Las partidas anteriores sin mazos guardados no se pueden retomar.
+- • Hace falta iniciar sesión con Google y tener conexión al entrar.
+- Usá la misma cuenta de tu partida.
+- • Mantené pulsada una carta para ampliarla y tocá de nuevo para cerrar.
+- • Menú del duelo: Reportar un error abre un borrador público en GitHub.
+- Revisalo antes de enviarlo.
 
 Versión 0.35
-• Un solo mazo: el online usa el mismo mazo de la campaña (Editar mazo desde el menú online cambia ese)
+- • Un solo mazo: el online usa el mismo mazo de la campaña (Editar mazo desde el menú online cambia ese)
 
 Versión 0.34
-• Arreglado: la 0.33 salió con una versión vieja del juego (menú online y traducción de cartas); vuelve todo lo de la 0.32 más lo nuevo
-• Online: podés editar tu mazo del online desde el menú (es aparte del de la campaña)
-• Ranked: el premio de carta ya no tiene tope por día ni por rival
-• Fusion Gate: si la tiene Joey en el campo, ahora podés usarla vos también
+- • Arreglado: la 0.33 salió con una versión vieja del juego (menú online y traducción de cartas); vuelve todo lo de la 0.32 más lo nuevo
+- • Online: podés editar tu mazo del online desde el menú (es aparte del de la campaña)
+- • Ranked: el premio de carta ya no tiene tope por día ni por rival
+- • Fusion Gate: si la tiene Joey en el campo, ahora podés usarla vos también
 
 Versión 0.32
-• Online: nuevo menú con el estilo del juego, modos Ranked y Normal
-• Ranked: al ganar te llevás una copia de una carta al azar del rival
-• Arreglado: al entrar al online ya no salta directo a crear partida
-• Opciones: volumen de música, efectos y voces, y vibración
-• Botón Atrás, toques más fáciles, pantalla encendida en el duelo
+- • Online: nuevo menú con el estilo del juego, modos Ranked y Normal
+- • Ranked: al ganar te llevás una copia de una carta al azar del rival
+- • Arreglado: al entrar al online ya no salta directo a crear partida
+- • Opciones: volumen de música, efectos y voces, y vibración
+- • Botón Atrás, toques más fáciles, pantalla encendida en el duelo
 
 Versión 0.31
-• Torneo: si salís de la app en medio de un duelo, al volver seguís en el mismo match con su marcador
+- • Torneo: si salís de la app en medio de un duelo, al volver seguís en el mismo match con su marcador
 
 Versión 0.30
-• Tablero en vertical: nombre del rival y cartas en el cementerio
-• Joey comenta más: al dar vuelta cartas, cambiar posición y terminar el turno
+- • Tablero en vertical: nombre del rival y cartas en el cementerio
+- • Joey comenta más: al dar vuelta cartas, cambiar posición y terminar el turno
 
 Versión 0.29
-• Joey comenta el duelo con su voz (invocaciones, golpes, trampas, pocos LP)
-• Repetición: botón Salir más grande en vertical
-• Actualizaciones: se borra el APK descargado y la app se reabre sola
+- • Joey comenta el duelo con su voz (invocaciones, golpes, trampas, pocos LP)
+- • Repetición: botón Salir más grande en vertical
+- • Actualizaciones: se borra el APK descargado y la app se reabre sola
 
 Versión 0.28
-• Botón LAN del submenú: duelo en red local
-• Torneo: marcador más grande en vertical y premio de 3 cartas
+- • Botón LAN del submenú: duelo en red local
+- • Torneo: marcador más grande en vertical y premio de 3 cartas
 
 Versión 0.27
-• Novedades con el estilo del panel; actualizaciones sin reinstalar
+- • Novedades con el estilo del panel; actualizaciones sin reinstalar
 
 Versión 0.26
-• Novedades al día
+- • Novedades al día
 
 Versión 0.24
-• Modo TORNEO (al mejor de 3), Rango y Repetición
-• Online: chat, zumbido, notas de voz, conectados, LAN y cambiar nick
-• Más pantallas en vertical (opciones, online, nivel y premio)
-• Arreglo al elegir cartas en vertical
+- • Modo TORNEO (al mejor de 3), Rango y Repetición
+- • Online: chat, zumbido, notas de voz, conectados, LAN y cambiar nick
+- • Más pantallas en vertical (opciones, online, nivel y premio)
+- • Arreglo al elegir cartas en vertical
 
 Versión 0.23
-• Busca data.dat, Voice.dat y hd.dat en Descargas, WhatsApp y Telegram
+- • Busca data.dat, Voice.dat y hd.dat en Descargas, WhatsApp y Telegram
 
 Versión 0.22
-• Arreglo del cierre del panel
+- • Arreglo del cierre del panel
 
 Versión 0.21
-• Online: amigos, invitaciones, rankings y partida rápida
-• Joey vuelve a hablar sin frenar el duelo
-• Diálogos, menús y lista de cartas más grandes
-• ATK/DEF a la vista en el campo
-• Imágenes HD opcionales con hd.dat
+- • Online: amigos, invitaciones, rankings y partida rápida
+- • Joey vuelve a hablar sin frenar el duelo
+- • Diálogos, menús y lista de cartas más grandes
+- • ATK/DEF a la vista en el campo
+- • Imágenes HD opcionales con hd.dat
 
 Versión 0.20
-• Gráficos y letras en alta resolución (nítidos en pantallas Full HD y 2K)
+- • Gráficos y letras en alta resolución (nítidos en pantallas Full HD y 2K)
 
 Versión 0.19
-• Modo ONLINE (beta): duelo contra otra persona con tu cuenta
-• Joey juega más parecido al original
-• Animaciones nuevas: barajar, moneda, dado y fusión
+- • Modo ONLINE (beta): duelo contra otra persona con tu cuenta
+- • Joey juega más parecido al original
+- • Animaciones nuevas: barajar, moneda, dado y fusión
 
 Versión 0.18
-• Letra nueva, más grande y con tildes
-• Las cartas en otros idiomas muestran bien los acentos
-• Piedra, papel o tijera con un solo toque
+- • Letra nueva, más grande y con tildes
+- • Las cartas en otros idiomas muestran bien los acentos
+- • Piedra, papel o tijera con un solo toque
 
 Versión 0.17
-• Pantalla de título en vertical con fondo nuevo
-• Detalle de magias y trampas con su subtipo
-• Armado de mazo cómodo en el celular con búsqueda, filtros y zoom
-• Soporte de joystick
-• El panel muestra la versión y las novedades
+- • Pantalla de título en vertical con fondo nuevo
+- • Detalle de magias y trampas con su subtipo
+- • Armado de mazo cómodo en el celular con búsqueda, filtros y zoom
+- • Soporte de joystick
+- • El panel muestra la versión y las novedades
 
 Versión 0.16
-• Ajustes en los créditos
+- • Ajustes en los créditos
 
 Versión 0.15
-• Duelo en vertical rediseñado (tablero a todo el ancho, fases y botones abajo, fondo con arte)
-• Detalle de carta con descripción
-• Elegir idioma del texto y de las voces
-• Nueva pantalla de CRÉDITOS
+- • Duelo en vertical rediseñado (tablero a todo el ancho, fases y botones abajo, fondo con arte)
+- • Detalle de carta con descripción
+- • Elegir idioma del texto y de las voces
+- • Nueva pantalla de CRÉDITOS
 
 Versión 0.14
-• Se actualiza solo sin token
+- • Se actualiza solo sin token
