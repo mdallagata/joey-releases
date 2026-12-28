@@ -1,3 +1,6 @@
+Versión 1.75
+Cuando alguien juega una carta que apunta a otra, la carta elegida titila en el campo, como en el original. En el celular, la pregunta para responder también te dice a qué apunta. En vertical: podés atacar arrastrando tu monstruo hasta el rival, el Sí y el No salen abajo y grandes, la carta que tocás en tu mano se agranda, y el botón Volver quedó cerca del pulgar. Es una actualización opcional: podés jugar online con quien tenga la 1.74.
+
 Versión 1.74
 Esta es la última actualización obligatoria por un buen tiempo: desde ahora, para jugar online solo hace falta actualizar cuando cambian las reglas del juego. Las demás son opcionales y el juego te lo dice. Si tenías un duelo contra Joey sin terminar, sigue donde lo dejaste. Acerca de tiene texto nuevo.
 
