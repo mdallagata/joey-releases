@@ -1,5 +1,11 @@
 Versión 1.80
-- Emojis nuevos: dormido (zzz) y labios.\n- Los emojis van siempre a la misma velocidad, aunque el juego esté en x1.25, x1.5, x1.75 o x2.\n- Los que miran un duelo ya pueden mandar todos los emojis.\n- Toon: al sacrificar a Witch of the Black Forest o Sangan entra el monstruo Toon. Antes podía entrar otra carta de tu mano, hasta una magia.\n- Toon boca abajo: para voltearlo hace falta Toon World, y no ataca ese turno.\n- El online gasta mucho menos y no se corta cuando hay más gente.\n- Para jugar online hace falta esta versión.
+- Emojis nuevos: dormido (zzz) y labios.
+- Los emojis van siempre a la misma velocidad, aunque el juego esté en x1.25, x1.5, x1.75 o x2.
+- Los que miran un duelo ya pueden mandar todos los emojis.
+- Toon: al sacrificar a Witch of the Black Forest o Sangan entra el monstruo Toon. Antes podía entrar otra carta de tu mano, hasta una magia.
+- Toon boca abajo: para voltearlo hace falta Toon World, y no ataca ese turno.
+- El online gasta mucho menos y no se corta cuando hay más gente.
+- Para jugar online hace falta esta versión.
 
 Versión 1.79
 - Nuevo modo «Probar cartas», en el menú de la campaña: elegís hasta 5 cartas y jugás un duelo de prueba con el mazo lleno de ellas.
