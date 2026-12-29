@@ -1,3 +1,15 @@
+Versión 1.81
+- Carta nueva: Dark Magician. Ya puede salir en los premios, y es la primera que no es de Joey.
+- Cuando el juego suma cartas, te las muestra al abrirlo con una animación.
+- En PC, en la web y con el celular acostado, al preguntarte si querés responder se ve la carta y su texto.
+- La lista de Prohibition siempre tiene buscador, y busca por el nombre en español o en inglés.
+- El puntero se ve también sobre el panel de Mensajes.
+- El volumen ya no queda tapado por la foto en pantallas anchas.
+- Los carteles del launcher de Android tienen el estilo del juego.
+- Kotodama ahora tiene su efecto: no puede haber dos monstruos con el mismo nombre en el campo.
+- Más de 40 correcciones en cartas y en cómo juega la CPU, comparando 169 duelos nuevos con el juego original.
+- Hay que actualizar para jugar online.
+
 Versión 1.80
 - Emojis nuevos: dormido (zzz) y labios.
 - Los emojis van siempre a la misma velocidad, aunque el juego esté en x1.25, x1.5, x1.75 o x2.
