@@ -8,7 +8,7 @@ El juego se reescribió en C con SDL3 a partir del estudio del ejecutable origin
 
 **Estado:** beta cerrada · Progreso en vivo: https://mdallagata.github.io/joey-landing/
 
-**Actualización del 25 de diciembre** · Android 1.77, Windows 162, Joey.app 120 y paquete Mac 167. En Android usá «Elegir archivos» para importar varios archivos juntos. Hace falta una cuenta de Google; la primera vez, con internet. Después podés jugar la campaña sin conexión. Usá la misma cuenta de tu partida. Para jugar online, ambos deben actualizar a la versión de su plataforma y crear una sala nueva.
+**Actualización del 25 de diciembre** · Android 1.78, Windows 163, Joey.app 121 y paquete Mac 168. En Android usá «Elegir archivos» para importar varios archivos juntos. Hace falta una cuenta de Google; la primera vez, con internet. Después podés jugar la campaña sin conexión. Usá la misma cuenta de tu partida. Para jugar online, ambos deben actualizar a la versión de su plataforma y crear una sala nueva.
 
 En tu perfil podés consultar las temporadas de Ranked y tu mejor rango registrado. Las repeticiones permiten pausar, avanzar un paso, ir al siguiente turno, cambiar la velocidad y compartir el registro sin nombres.
 

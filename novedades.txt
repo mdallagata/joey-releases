@@ -1,3 +1,7 @@
+Versión 1.78
+- Los efectos se resuelven enseguida: sin la pausa de casi un segundo que había antes de cada uno.
+- Cuando tu rival usa Backup Soldier, primero ves todas las cartas que eligió y después pasan a su mano.
+
 Versión 1.77
 - Los efectos que se disparan solos (Solemn Wishes, Skull Invitation, los de cada Standby y muchos más) destellan sobre su carta, como en el original.
 - Los monstruos con efecto FLIP y los que se activan al ir al cementerio también destellan.
