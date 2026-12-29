@@ -1,3 +1,16 @@
+Versión 1.82
+- Las magias normales que colocás se pueden activar en el mismo turno.
+- Lord of D. ahora protege a los Dragon de casi todas las cartas que apuntan a un monstruo.
+- Cold Wave tiene que ser lo primero que hacés en tu Main Phase 1.
+- Scapegoat y Dark Magic Curtain no se pueden usar si ya invocaste ese turno.
+- Torrential Tribute y Chain Destruction también responden a tus propias invocaciones.
+- Magical Hats se puede usar en cualquier momento de la Batalla del rival.
+- Solemn Wishes, Appropriate y Card of Safe Return cuentan bien cuando se roban varias cartas o tenés más de una copia.
+- Magic Jammer y Riryoku Field ya no niegan el efecto de una carta que estaba boca arriba.
+- Bazoo solo puede sacar monstruos del cementerio.
+- Casi 20 correcciones más en otras cartas, revisadas una por una contra el juego original.
+- Hay que actualizar para jugar online.
+
 Versión 1.81
 - Carta nueva: Dark Magician. Ya puede salir en los premios, y es la primera que no es de Joey.
 - Cuando el juego suma cartas, te las muestra al abrirlo con una animación.
