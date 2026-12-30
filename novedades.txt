@@ -1,3 +1,31 @@
+Versión 1.84
+- «Mazo aleatorio» y «Mazo invertido» ahora son dos modos separados en el menú Online.
+- Los dos tienen «Buscar rival», sin crear una sala.
+- Mazo aleatorio: los dos juegan con el mismo mazo sorteado.
+- Mazo invertido: ya no se elige mazo, se usa el último con el que ganaste un duelo.
+- Cada modo explica cómo se juega, también Partida rápida y Ranked.
+- Ranked: el que pasa 10 minutos sin jugar pierde el duelo. Se ve cuánto queda y avisa antes.
+- Ranked busca primero por cartas (hasta 20 % de diferencia) y después por ELO. Te dice entre qué valores buscás y si te vas a encontrar con cada uno.
+- Ranked: con más del 50 % de las cartas, tu premio sale del mazo del rival.
+- El Torneo contra Joey se cierra cuando tenés el 50 % de las cartas; el Duelo individual sigue siempre.
+- Insignia nueva «Beta cerrada» para todos los que ya juegan. Nadie más la va a poder conseguir.
+- La Temporada 1 de Ranked empieza el 1 de enero: todos arrancan de 1000 de ELO.
+- Mientras esperás al rival andan el chat, los mensajes de amigos, los emojis y el zumbido.
+- Minimizar la partida pasó al menú.
+- El zumbido vibra más fuerte en el celular.
+- El emoji que explota es más exagerado.
+- La imagen para compartir muestra el tipo de duelo y el porcentaje de cartas de cada uno, y las fotos ya no salen oscuras.
+- La carta en grande ya no se sale del marco.
+- El 100 % de la colección cuenta las 350 cartas de Joey.
+- Arreglado: «No se pudo subir la jugada (401)» trababa la partida.
+- Beast of Gilfer, Berfomet y Dreamsprite preguntan antes de usar su efecto: podés decir que no.
+- Perfectly Ultimate Great Moth aparece en el lugar de Petit Moth.
+- Gust también puede destruir a Cocoon of Evolution equipada.
+- Magic Drain y Magic Jammer ya no responden a Cocoon of Evolution.
+- La CPU usa mejor Jowgen, Graverobber's Retribution y las cartas que curan.
+- Las 350 cartas de Joey ya están probadas en 10 duelos o más del juego original.
+- Hay que actualizar para jugar online.
+
 Versión 1.83
 - Seis cartas nuevas: Masaki the Legendary Swordsman, Flame Manipulator, Petit Moth, Fire Kraken, Silver Fang y Winged Dragon, Guardian of the Fortress #1.
 - El cartel de cartas nuevas ahora se desliza para verlas todas.
