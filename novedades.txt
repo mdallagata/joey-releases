@@ -1,3 +1,22 @@
+Versión 1.83
+- Seis cartas nuevas: Masaki the Legendary Swordsman, Flame Manipulator, Petit Moth, Fire Kraken, Silver Fang y Winged Dragon, Guardian of the Fortress #1.
+- El cartel de cartas nuevas ahora se desliza para verlas todas.
+- Dark Necrofear también se queda con un monstruo si la destruye un efecto del rival, y se puede revivir.
+- The Legendary Fisherman y Deepsea Warrior con Umi atacan aunque haya Swords of Revealing Light, Insect Barrier o Messenger of Peace.
+- Tornado Wall sigue protegiendo aunque Imperial Order niegue a Umi.
+- Beast of Gilfer no se equipa si la ofrecés como tributo.
+- Michizure responde cuando Panther Warrior o Insect Queen ofrecen un monstruo, y también si el monstruo era tuyo y lo tenía el rival.
+- Drill Bug baraja y deja a Parasite Paracide arriba del mazo como corresponde.
+- Con dos DNA Surgery manda la última.
+- Dust Tornado te deja colocar una carta en cualquier momento.
+- Goblin Attack Force no pasa a defensa si otro monstruo atacó en su lugar.
+- Kycoo y Drill Bug también hacen su efecto cuando los atacan y causan daño.
+- Kiseitai y Blast Sphere quedan sin efecto con Imperial Order.
+- Torrential Tribute se puede activar cuando aparece una ficha.
+- La CPU ya no gasta magias que Imperial Order le va a negar.
+- 58 correcciones en total, comparadas con más de 1.500 duelos del juego original.
+- Hay que actualizar para jugar online.
+
 Versión 1.82
 - Las magias normales que colocás se pueden activar en el mismo turno.
 - Lord of D. ahora protege a los Dragon de casi todas las cartas que apuntan a un monstruo.
