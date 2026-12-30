@@ -8,7 +8,7 @@ El juego se reescribió en C con SDL3 a partir del estudio del ejecutable origin
 
 **Estado:** beta cerrada · Progreso en vivo: https://mdallagata.github.io/joey-landing/
 
-**Actualización del 25 de diciembre** · Android 1.84, Windows 169, Joey.app 127 y paquete Mac 174. En Android usá «Elegir archivos» para importar varios archivos juntos. Hace falta una cuenta de Google; la primera vez, con internet. Después podés jugar la campaña sin conexión. Usá la misma cuenta de tu partida. Para jugar online, ambos deben actualizar a la versión de su plataforma y crear una sala nueva.
+**Actualización del 25 de diciembre** · Android 1.84, Windows 169 y Joey.app 127. En Android usá «Elegir archivos» para importar varios archivos juntos. Hace falta una cuenta de Google; la primera vez, con internet. Después podés jugar la campaña sin conexión. Usá la misma cuenta de tu partida. Para jugar online, ambos deben actualizar a la versión de su plataforma y crear una sala nueva.
 
 En tu perfil podés consultar las temporadas de Ranked y tu mejor rango registrado. Las repeticiones permiten pausar, avanzar un paso, ir al siguiente turno, cambiar la velocidad y compartir el registro sin nombres.
 
@@ -72,7 +72,7 @@ Para instalar por primera vez, seguí estos pasos.
 
 El juego puede usar las imágenes de la interfaz reescaladas x2 con IA (estilo anime): menús, tablero, efectos, retratos. Van en un archivo aparte, `hd.dat`, que **cada uno genera con su propia copia del juego** (no se distribuye, porque es arte del original). Sin `hd.dat` el juego se ve igual que siempre.
 
-La herramienta que arma `hd.dat` a partir de tu `data.dat` (usa [Real-ESRGAN ncnn](https://github.com/xinntao/Real-ESRGAN), ~144 MB con todas las cartas) viene en el zip de Mac (`herramientas/hd/armar_hd.sh`, necesita ImageMagick). Después se copia junto a `data.dat`.
+La herramienta que lo arma no se publica por ahora.
 
 ## Online (en prueba)
 
@@ -94,7 +94,3 @@ Se juega con tu mazo de campaña. El chat avisa cuando llega un mensaje y silenc
 ## Reportar errores
 
 [Contanos qué pasó](https://mdallagata.github.io/joey-landing/reportar.html). Escribí qué pasó, en qué versión jugabas y cómo se puede repetir.
-
-## Compilar
-
-El zip de Mac (`mac/joey_mac.zip`) trae el código fuente y `build_mac.sh` (necesita `brew install sdl3`).
