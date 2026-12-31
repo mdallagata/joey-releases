@@ -1,3 +1,17 @@
+Versión 1.87
+- Hay que actualizar para jugar online.
+- Duelos más ágiles en el celular: menos carteles y menos esperas entre turnos.
+- En Opciones, «Ritmo del duelo»: elegís ágil u original.
+- El ataque automático solo sale si es obvio, y solo al entrar en la Battle Phase.
+- Los descartes se eligen tocando la carta en tu mano.
+- Mantener el dedo en la mano ya no agranda la carta al pasar.
+- Los carteles aparecen siempre en el medio de la pantalla.
+- Partida normal: invitá a tus amigos directo, también desde adentro de la sala.
+- Podés cancelar una sala que creaste.
+- Tocar el aviso «quiere revancha» ahora te lleva a jugarla.
+- Los audios del chat se escuchan más fuerte.
+- Una carta ya activada no se puede cancelar, como en el original.
+
 Versión 1.86
 - Arreglado: a veces se jugaba una carta de la mano que no era la que tocaste.
 - Arreglado: la carta temblaba con el dedo cerca del borde.
