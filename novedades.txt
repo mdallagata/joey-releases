@@ -1,3 +1,13 @@
+Versión 1.90
+- Hay que actualizar para jugar online.
+- Ranked: cada duelo cuenta una sola vez para el ELO.
+- Ranked: ganar por tiempo se confirma con la hora del servidor.
+- Condiciones de uso cortas: se aceptan una sola vez, al entrar a Online.
+- Botón de Discord en «Acerca de».
+- El cartel pasa a «Beta pública» el 1 de enero.
+- Android: el celular ahora lo reconoce como un juego.
+- Arreglos de seguridad.
+
 Versión 1.89
 - El ataque automático vuelve a atacar también a los monstruos boca abajo.
 - El torneo contra Joey queda guardado entre un duelo y el siguiente.
