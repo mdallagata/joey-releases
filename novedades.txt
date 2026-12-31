@@ -1,3 +1,9 @@
+Versión 1.88
+- Torneo contra Joey: con la mitad de las cartas o más, podés jugar 3 por día.
+- El menú te dice cuántos torneos te quedan hoy.
+- Si cambiás un premio y vuelve a salir repetido, podés tirar de nuevo.
+- Los duelos vuelven a su ritmo original.
+
 Versión 1.87
 - Hay que actualizar para jugar online.
 - Duelos más ágiles en el celular: menos carteles y menos esperas entre turnos.
