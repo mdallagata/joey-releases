@@ -1,3 +1,9 @@
+Version 1.93
+- Android: the update notice shows the right numbers for the new version and yours.
+- English: clearer texts in Online, and nothing is left in Spanish in Android notices.
+- The website is now available in English too.
+- Website: clearer installation steps and privacy information.
+
 Version 1.92
 - If you choose English, the cards switch to English too.
 - Android: the launcher is now fully in English if you choose that language.
@@ -102,48 +108,4 @@ Version 1.84
 - Magic Drain and Magic Jammer no longer respond to Cocoon of Evolution.
 - The CPU makes better use of Jowgen, Graverobber's Retribution and healing cards.
 - All 350 Joey cards have now been tested in 10 or more duels of the original game.
-- You need to update to play online.
-
-Version 1.83
-- Six new cards: Masaki the Legendary Swordsman, Flame Manipulator, Petit Moth, Fire Kraken, Silver Fang and Winged Dragon, Guardian of the Fortress #1.
-- The new cards screen now scrolls so you can see them all.
-- Dark Necrofear also takes a monster if an opponent's effect destroys it, and can be revived.
-- The Legendary Fisherman and Deepsea Warrior with Umi can attack despite Swords of Revealing Light, Insect Barrier or Messenger of Peace.
-- Tornado Wall keeps protecting even if Imperial Order negates Umi.
-- Beast of Gilfer doesn't equip if you offer it as a Tribute.
-- Michizure responds when Panther Warrior or Insect Queen Tribute a monster, even if it was yours and your opponent had it.
-- Drill Bug shuffles and leaves Parasite Paracide on top of the deck as it should.
-- With two DNA Surgery, the latest one wins.
-- Dust Tornado lets you Set a card at any time.
-- Goblin Attack Force doesn't switch to defense if another monster attacked instead.
-- Kycoo and Drill Bug also use their effect when attacked and they deal damage.
-- Kiseitai and Blast Sphere have no effect under Imperial Order.
-- Torrential Tribute can be activated when a token appears.
-- The CPU no longer wastes Spell Cards that Imperial Order will negate.
-- 58 fixes in total, checked against more than 1,500 duels of the original game.
-- You need to update to play online.
-
-Version 1.82
-- Normal Spell Cards you Set can be activated on the same turn.
-- Lord of D. now protects Dragons from almost all cards that target a monster.
-- Cold Wave must be the first thing you do in your Main Phase 1.
-- Scapegoat and Dark Magic Curtain can't be used if you already Summoned that turn.
-- Torrential Tribute and Chain Destruction also respond to your own Summons.
-- Magical Hats can be used at any point in your opponent's Battle Phase.
-- Solemn Wishes, Appropriate and Card of Safe Return count correctly when drawing several cards or with more than one copy.
-- Magic Jammer and Riryoku Field no longer negate the effect of a card that was already face-up.
-- Bazoo can only remove monsters from the Graveyard.
-- Almost 20 more fixes to other cards, checked one by one against the original game.
-- You need to update to play online.
-
-Version 1.81
-- New card: Dark Magician. It can now show up in prizes, and it's the first that isn't Joey's.
-- When the game adds cards, it shows them with an animation when you open it.
-- On PC, web and sideways phones, you see the card and its text when asked whether to respond.
-- The Prohibition list always has a search box, and finds names in Spanish or English.
-- The pointer also shows over the Messages panel.
-- The volume control is no longer hidden behind the photo on wide screens.
-- Android launcher messages now match the game's style.
-- Kotodama now has its effect: there can't be two monsters with the same name on the field.
-- Over 40 fixes to cards and how the CPU plays, comparing 169 new duels with the original game.
 - You need to update to play online.

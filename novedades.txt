@@ -1,3 +1,9 @@
+Versión 1.93
+- Android: el aviso de actualización muestra bien la versión nueva y la tuya.
+- Inglés: textos más claros en Online, y ya no queda nada en castellano en los avisos de Android.
+- La página ahora también está en inglés.
+- Página: pasos de instalación y privacidad más claros.
+
 Versión 1.92
 - Si elegís inglés, las cartas también pasan a inglés.
 - Android: el launcher ahora está todo en inglés si elegís ese idioma.
