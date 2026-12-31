@@ -1,3 +1,8 @@
+Version 1.92
+- If you choose English, the cards switch to English too.
+- Android: the launcher is now fully in English if you choose that language.
+- Android: if data.dat is missing, "Play" tells you and lets you choose it.
+
 Version 1.91
 - The game in English: it asks for your language when you open it.
 - Your progress is safe if you use two accounts on the same device.

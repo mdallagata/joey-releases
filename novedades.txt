@@ -1,3 +1,8 @@
+Versión 1.92
+- Si elegís inglés, las cartas también pasan a inglés.
+- Android: el launcher ahora está todo en inglés si elegís ese idioma.
+- Android: si falta data.dat, «Jugar» te avisa y te deja elegirlo.
+
 Versión 1.91
 - El juego en inglés: al entrar te pregunta en qué idioma querés jugar.
 - Tu partida queda protegida si usás dos cuentas en el mismo equipo.
