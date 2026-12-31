@@ -1,3 +1,20 @@
+Versión 1.85
+- Los premios ahora vienen en un sobre: lo rasgás y salen las cartas de a una.
+- Desde el sobre podés sumar una carta a tu mazo.
+- Racha de 7 días: si jugás al menos un duelo por día, al séptimo ganás un sobre de regalo.
+- Reloj de turnos a la vista en las cartas que duran una cantidad de turnos.
+- Se ve un ícono cuando a una carta le cambian el tipo o el atributo.
+- Prohibition muestra qué carta se nombró.
+- Las placas de fase se dan vuelta y se iluminan como en el original.
+- Volvieron dos sonidos del original que faltaban.
+- Ceremonial Bell: se ve la mano del rival mientras está en el campo.
+- Respect Play muestra la mano solo en el turno que corresponde.
+- Arreglo de seguridad importante en PC y Mac.
+- Online más seguro: se controlan los mazos y las jugadas de los dos jugadores.
+- Entrar a Online es más liviano.
+- Si hay un aviso para todos, lo vas a ver dentro del juego.
+- Hay que actualizar para jugar online.
+
 Versión 1.84
 - «Mazo aleatorio» y «Mazo invertido» ahora son dos modos separados en el menú Online.
 - Los dos tienen «Buscar rival», sin crear una sala.
