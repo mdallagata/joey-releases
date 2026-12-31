@@ -8,7 +8,7 @@ The game was rewritten in C with SDL3 by studying the original executable. It is
 > **This repo contains no files from the original game.** To play, you need your own copy of Joey the Passion for PC. That is where `data.dat` (required) and `Voice.dat` (voices, optional) come from.
 > Personal, non-profit project, not affiliated with Konami. Yu-Gi-Oh! and Power of Chaos are trademarks of their respective owners.
 
-**Latest version** · Android 1.90, Windows 175 and Joey.app 133
+**Latest version** · Android 1.91, Windows 176 and Joey.app 134
 
 [Website](https://mdallagata.github.io/joey-landing/) · [Report a bug](https://mdallagata.github.io/joey-landing/reportar.html)
 

@@ -1,0 +1,144 @@
+Version 1.91
+- The game in English: it asks for your language when you open it.
+- Your progress is safe if you use two accounts on the same device.
+- Player photos use less data.
+- "Rival away" no longer shows up by mistake when a rematch starts.
+- Nicknames and chat are shown exactly as each player wrote them.
+- Android: the update notice shows the right version number.
+- Security fixes.
+- You need to update to play online.
+
+Version 1.90
+- You need to update to play online.
+- Ranked: each duel counts only once for ELO.
+- Ranked: wins on time are confirmed with the server clock.
+- Short terms of use: you accept them once, when you enter Online.
+- Discord button in "About".
+- The sign changes to "Public beta" on January 1.
+- Android: your phone now recognizes it as a game.
+- Security fixes.
+
+Version 1.89
+- Auto-attack attacks face-down monsters again.
+- The tournament against Joey is saved between duels.
+- You can resume the tournament from the menu or from "Ongoing matches".
+- Today's tournament only counts once you start the first duel.
+
+Version 1.88
+- Tournament against Joey: with half the cards or more, you can play 3 a day.
+- The menu shows how many tournaments you have left today.
+- If you swap a prize and get a duplicate again, you can reroll.
+- Duels are back to their original pace.
+
+Version 1.87
+- You need to update to play online.
+- Faster duels on phones: fewer messages and shorter waits between turns.
+- In Options, "Duel pace": choose fast or original.
+- Auto-attack only happens when it's obvious, and only on entering the Battle Phase.
+- Choose discards by tapping the card in your hand.
+- Holding your finger on your hand no longer enlarges cards as you pass over them.
+- Messages now always appear in the middle of the screen.
+- Casual match: invite friends directly, even from inside the room.
+- You can cancel a room you created.
+- Tapping the "wants a rematch" notice now takes you to play it.
+- Chat audio is louder.
+- A card that's already activated can't be canceled, just like the original.
+
+Version 1.86
+- Fixed: sometimes a different card from your hand was played than the one you tapped.
+- Fixed: the card shook when your finger was near the edge.
+- If you tap a card quickly, before your turn, the game keeps that one.
+- Once a card is picked, moving your finger won't switch to another.
+- Windows: fixed "Couldn't check the version" when finding an opponent.
+- Panther Warrior and Insect Queen: only monsters you can Tribute are highlighted.
+- Phone: removed the message that covered your monsters when choosing a target.
+- Phone: removed the "Tap the screen to return to menu" message.
+
+Version 1.85
+- Prizes now come in a pack: tear it open and the cards come out one by one.
+- You can add a card to your deck straight from the pack.
+- 7-day streak: play at least one duel a day and get a gift pack on day seven.
+- Cards that last a number of turns now show a turn counter.
+- An icon shows when a card's type or attribute is changed.
+- Prohibition shows which card was named.
+- Phase plates flip and light up like in the original.
+- Two missing sounds from the original are back.
+- Ceremonial Bell: you see your opponent's hand while it's on the field.
+- Respect Play shows the hand only on the proper turn.
+- Important security fix on PC and Mac.
+- Safer online: both players' decks and moves are checked.
+- Entering Online is lighter.
+- If there's an announcement for everyone, you'll see it in the game.
+- You need to update to play online.
+
+Version 1.84
+- "Random deck" and "Swapped decks" are now two separate modes in the Online menu.
+- Both have "Find opponent", with no need to create a room.
+- Random deck: both play with the same randomly drawn deck.
+- Swapped decks: you no longer pick a deck, your last winning deck is used.
+- Each mode explains how to play, including Quick match and Ranked.
+- Ranked: going 10 minutes without playing loses the duel. You see the time left and get a warning.
+- Ranked matches by cards first (up to 20% difference), then by ELO. It shows your search range and whether you'll match each player.
+- Ranked: with over 50% of the cards, your prize comes from your opponent's deck.
+- The Tournament against Joey closes when you have 50% of the cards; Single duel is always open.
+- New "Closed beta" badge for everyone already playing. No one else will be able to get it.
+- Ranked Season 1 starts January 1: everyone begins at 1000 ELO.
+- Chat, friend messages, emojis and buzz work while you wait for your opponent.
+- Minimize match moved to the menu.
+- The buzz vibrates harder on phones.
+- The exploding emoji is more over the top.
+- The share image shows the duel type and each player's card percentage, and photos are no longer dark.
+- The enlarged card no longer spills out of its frame.
+- 100% collection counts Joey's 350 cards.
+- Fixed: "Couldn't upload the move (401)" froze the match.
+- Beast of Gilfer, Berfomet and Dreamsprite ask before using their effect: you can say no.
+- Perfectly Ultimate Great Moth appears where Petit Moth was.
+- Gust can also destroy an equipped Cocoon of Evolution.
+- Magic Drain and Magic Jammer no longer respond to Cocoon of Evolution.
+- The CPU makes better use of Jowgen, Graverobber's Retribution and healing cards.
+- All 350 Joey cards have now been tested in 10 or more duels of the original game.
+- You need to update to play online.
+
+Version 1.83
+- Six new cards: Masaki the Legendary Swordsman, Flame Manipulator, Petit Moth, Fire Kraken, Silver Fang and Winged Dragon, Guardian of the Fortress #1.
+- The new cards screen now scrolls so you can see them all.
+- Dark Necrofear also takes a monster if an opponent's effect destroys it, and can be revived.
+- The Legendary Fisherman and Deepsea Warrior with Umi can attack despite Swords of Revealing Light, Insect Barrier or Messenger of Peace.
+- Tornado Wall keeps protecting even if Imperial Order negates Umi.
+- Beast of Gilfer doesn't equip if you offer it as a Tribute.
+- Michizure responds when Panther Warrior or Insect Queen Tribute a monster, even if it was yours and your opponent had it.
+- Drill Bug shuffles and leaves Parasite Paracide on top of the deck as it should.
+- With two DNA Surgery, the latest one wins.
+- Dust Tornado lets you Set a card at any time.
+- Goblin Attack Force doesn't switch to defense if another monster attacked instead.
+- Kycoo and Drill Bug also use their effect when attacked and they deal damage.
+- Kiseitai and Blast Sphere have no effect under Imperial Order.
+- Torrential Tribute can be activated when a token appears.
+- The CPU no longer wastes Spell Cards that Imperial Order will negate.
+- 58 fixes in total, checked against more than 1,500 duels of the original game.
+- You need to update to play online.
+
+Version 1.82
+- Normal Spell Cards you Set can be activated on the same turn.
+- Lord of D. now protects Dragons from almost all cards that target a monster.
+- Cold Wave must be the first thing you do in your Main Phase 1.
+- Scapegoat and Dark Magic Curtain can't be used if you already Summoned that turn.
+- Torrential Tribute and Chain Destruction also respond to your own Summons.
+- Magical Hats can be used at any point in your opponent's Battle Phase.
+- Solemn Wishes, Appropriate and Card of Safe Return count correctly when drawing several cards or with more than one copy.
+- Magic Jammer and Riryoku Field no longer negate the effect of a card that was already face-up.
+- Bazoo can only remove monsters from the Graveyard.
+- Almost 20 more fixes to other cards, checked one by one against the original game.
+- You need to update to play online.
+
+Version 1.81
+- New card: Dark Magician. It can now show up in prizes, and it's the first that isn't Joey's.
+- When the game adds cards, it shows them with an animation when you open it.
+- On PC, web and sideways phones, you see the card and its text when asked whether to respond.
+- The Prohibition list always has a search box, and finds names in Spanish or English.
+- The pointer also shows over the Messages panel.
+- The volume control is no longer hidden behind the photo on wide screens.
+- Android launcher messages now match the game's style.
+- Kotodama now has its effect: there can't be two monsters with the same name on the field.
+- Over 40 fixes to cards and how the CPU plays, comparing 169 new duels with the original game.
+- You need to update to play online.

@@ -1,3 +1,13 @@
+Versión 1.91
+- El juego en inglés: al entrar te pregunta en qué idioma querés jugar.
+- Tu partida queda protegida si usás dos cuentas en el mismo equipo.
+- Las fotos de los jugadores gastan menos datos.
+- Ya no aparece «Rival ausente» por error al empezar la revancha.
+- Los apodos y el chat se ven tal como los escribió cada uno.
+- Android: el aviso de actualización muestra bien el número de versión.
+- Arreglos de seguridad.
+- Hay que actualizar para jugar online.
+
 Versión 1.90
 - Hay que actualizar para jugar online.
 - Ranked: cada duelo cuenta una sola vez para el ELO.
