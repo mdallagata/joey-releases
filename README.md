@@ -1,96 +1,79 @@
-# Joey the Passion — port nativo (beta cerrada)
+### English · [Español](README.es.md)
 
-Port no oficial y hecho por fans de **Yu-Gi-Oh! Power of Chaos: Joey the Passion** (PC, 2004) para **Android, Mac y Windows**.
-El juego se reescribió en C con SDL3 a partir del estudio del ejecutable original: la beta todavía tiene diferencias de lógica y animaciones respecto al original.
+# Joey the Passion: native port (closed beta)
 
-> ⚠️ **Este repo no incluye ningún archivo del juego.** Para jugar necesitás tu propia copia original de Joey the Passion, de donde salen `data.dat` (obligatorio) y `Voice.dat` (voces, opcional).
-> Proyecto personal, sin fines de lucro y sin relación con Konami. Yu-Gi-Oh! y Power of Chaos son marcas de sus respectivos dueños.
+Unofficial, fan-made port of **Yu-Gi-Oh! Power of Chaos: Joey the Passion** (PC, 2004) for **Android, Windows and Mac**. You can also [play in your browser](https://mdallagata.github.io/joey-landing/jugar/).
+The game was rewritten in C with SDL3 by studying the original executable. It is still a beta: some animations may differ from the original.
 
-**Estado:** beta cerrada · Progreso en vivo: https://mdallagata.github.io/joey-landing/
+> **This repo contains no files from the original game.** To play, you need your own copy of Joey the Passion for PC. That is where `data.dat` (required) and `Voice.dat` (voices, optional) come from.
+> Personal, non-profit project, not affiliated with Konami. Yu-Gi-Oh! and Power of Chaos are trademarks of their respective owners.
 
-**Actualización del 31 de diciembre** · Android 1.89, Windows 174 y Joey.app 132. En Android usá «Elegir archivos» para importar varios archivos juntos. Hace falta una cuenta de Google; la primera vez, con internet. Después podés jugar la campaña sin conexión. Usá la misma cuenta de tu partida. Para jugar online, ambos deben actualizar a la versión de su plataforma y crear una sala nueva.
+**Latest version** · Android 1.89, Windows 174 and Joey.app 132
 
-En tu perfil podés consultar las temporadas de Ranked y tu mejor rango registrado. Las repeticiones permiten pausar, avanzar un paso, ir al siguiente turno, cambiar la velocidad y compartir el registro sin nombres.
+[Website](https://mdallagata.github.io/joey-landing/) · [Report a bug](https://mdallagata.github.io/joey-landing/reportar.html)
 
-En **Online → Duelos en vivo** podés mirar partidas normales de amigos y partidas Ranked. Vas a ver nombres, rangos y puntos de vida. El juego abierto te avisa cuando un amigo se conecta, busca Ranked o te invita. Al terminar, el marcador entre ambos se calcula con el historial de ese equipo.
+## Contents
 
-Al reportar un error podés revisar la versión, la plataforma y las últimas acciones antes de enviarlas. El resumen automático excluye mensajes, correos y códigos de sala.
+- [Features](#features)
+- [Installation](#installation): [Android](#android) · [Windows](#windows) · [Mac](#mac)
+- [HD images](#hd-images-optional)
+- [Online](#online)
+- [Reporting bugs](#reporting-bugs)
 
-[Reportar un error](https://mdallagata.github.io/joey-landing/reportar.html) · Usá Google. El reporte es privado.
+## Features
 
-## Índice
+- Full campaign against Joey, with levels, win streaks and card prizes.
+- The 350 cards from Joey's set, with their effects.
+- Tournament mode (best of 3 against Joey), duelist rank and replays.
+- Portrait duels and touch controls on phones. On PC it plays like the original.
+- Sharp graphics and text in Full HD, 2K and 4K, with no black bars on 16:9 screens.
+- ATK and DEF always visible on the field.
+- Joey comments on the duel with his original voice and lines.
+- Online duels, private or Ranked, with friends, chat, voice notes, spectators and rematches.
+- Cloud saves with your Google account: same progress on every device.
+- Automatic updates.
 
-- [Qué tiene](#qué-tiene)
-- [Instalación](#instalación): [Android](#android) · [Windows](#windows) · [Mac](#mac-chip-apple-o-intel-macos-11)
-- [Imágenes en alta resolución (opcional)](#imágenes-en-alta-resolución-opcional)
-- [Online (en prueba)](#online-en-prueba)
-- [Reportar errores](#reportar-errores)
-- [Compilar](#compilar)
+## Installation
 
-## Qué tiene
-
-- Campaña completa contra Joey con su IA original, niveles, rachas y premios de cartas.
-- Las 350 cartas del set de Joey con sus efectos.
-- Duelo vertical y controles táctiles en el celular: diálogos, menús y lista de cartas pensados para el dedo, con letra grande. En PC se juega como el original.
-- Gráficos y letras en alta resolución: nítido en Full HD, 2K y 4K, y sin bordes negros en pantallas 16:9.
-- ATK/DEF de cada monstruo a la vista en el campo (azul si subió, rojo si bajó).
-- Online con dos modos. Normal permite salas por código. Ranked busca un rival, cuenta para el ELO y da una carta del set de Joey al ganar un duelo de al menos tres turnos.
-- En el celular: volumen separado, vibración, botón Atrás, toques más fáciles y pantalla encendida durante el duelo.
-- Joey comenta el duelo con su voz y sus frases originales: invocaciones, golpes, trampas, pocos LP (en el celular, sin frenar la partida).
-- En el celular, si salís de la app en medio de un duelo, al volver seguís donde estabas.
-- Guardado en la nube (cuenta de Google): la misma partida en el celular, la Mac y la PC.
-- Online entre dos jugadores (en prueba): amigos, invitaciones, rankings con ELO, partida rápida y revancha.
-- Se actualiza solo en las tres plataformas (en Android, la mayoría de las actualizaciones se bajan sin reinstalar).
-
-- Modo TORNEO (al mejor de 3 contra Joey), Rango del duelista y Repetición del último duelo.
-- Online: chat, zumbido, notas de voz, lista de conectados, duelo por LAN y cambio de nick (en prueba).
-
-## Instalación
+You need a Google account. The first time, you also need an internet connection. After that you can play the campaign offline.
 
 ### Android
-1. Bajá el APK: [joey.apk](https://github.com/mdallagata/joey-releases/raw/main/joey.apk)
-2. Abrilo y aceptá instalar apps de origen desconocido si el celular lo pide.
-3. Abrí **Joey the Passion**: en el panel tocá **Elegir archivos** y elegí `data.dat` (obligatorio) y, si los tenés, `Voice.dat` y `hd.dat`. Pasalos antes al celular desde tu copia del juego: el panel los busca en Descargas, WhatsApp y Telegram.
-4. Iniciá sesión con Google para jugar. Se necesita conexión al entrar.
+
+1. Download [joey.apk](https://github.com/mdallagata/joey-releases/raw/main/joey.apk).
+2. Open it and allow installing apps from unknown sources if your phone asks.
+3. Copy `data.dat` from your PC copy to your phone. `Voice.dat` and `hd.dat` are optional.
+4. Open the game, tap **Elegir archivos** (Choose files) and select them.
+5. Sign in with Google.
 
 ### Windows
 
-Si ya tenés el juego, cerralo y volvé a abrir `joey.exe` desde su carpeta. A partir de Windows 87, las actualizaciones descargan los componentes que cambiaron y vuelven a abrir el juego. También podés usar **Actualizar y reiniciar** en el launcher.
+1. Download [joey_windows.zip](https://github.com/mdallagata/joey-releases/raw/main/windows/joey_windows.zip) and unzip it.
+2. Open `joey.exe`. If you see "Windows protected your PC", choose **More info → Run anyway**.
+3. In the launcher, click **Elegir archivos** (Choose files) and select `data.dat` and, if you have them, `Voice.dat` and `hd.dat`.
 
-Para instalar por primera vez, seguí estos pasos.
+To update, just open `joey.exe` again from the same folder.
 
-1. Bajá [joey_windows.zip](https://github.com/mdallagata/joey-releases/raw/main/windows/joey_windows.zip) y descomprimilo.
-2. Abrí `joey.exe` desde la carpeta descomprimida. Si Windows muestra "Windows protegió su PC", elegí **Más información → Ejecutar de todas formas**.
-3. En el launcher, tocá **Elegir archivos** para importar `data.dat` y, si los tenés, `Voice.dat` y `hd.dat`. El launcher indica cuáles encontró y comprueba actualizaciones. La versión del paquete figura en `version.txt`.
+### Mac
 
-### Mac (chip Apple o Intel, macOS 11+)
-1. Bajá [Joey.zip](https://github.com/mdallagata/joey-releases/raw/main/mac/app/Joey.zip), descomprimilo y arrastrá **Joey.app** a Aplicaciones.
-2. La primera vez macOS avisa que no puede verificar al desarrollador: **Configuración del Sistema → Privacidad y seguridad → Abrir igual**.
-3. En el launcher, tocá **Elegir archivos** para importar `data.dat` de tu copia del juego. Podés importar `Voice.dat` y `hd.dat` en el mismo paso o agregarlos después.
+Apple silicon or Intel, macOS 11 or later.
 
-## Imágenes en alta resolución (opcional)
+1. Download [Joey.zip](https://github.com/mdallagata/joey-releases/raw/main/mac/app/Joey.zip), unzip it and move **Joey.app** to Applications.
+2. The first time, macOS says it can't verify the developer. Go to **System Settings → Privacy & Security → Open Anyway**.
+3. In the launcher, click **Elegir archivos** (Choose files) and select `data.dat` and any optional files.
 
-El juego puede usar las imágenes de la interfaz reescaladas x2 con IA (estilo anime): menús, tablero, efectos, retratos. Van en un archivo aparte, `hd.dat`, que **cada uno genera con su propia copia del juego** (no se distribuye, porque es arte del original). Sin `hd.dat` el juego se ve igual que siempre.
+## HD images (optional)
 
-La herramienta que lo arma no se publica por ahora.
+The game can use upscaled interface images from a separate file, `hd.dat`. It isn't distributed, because it contains artwork from the original game. Without it, the game looks the same as always.
 
-## Online (en prueba)
+## Online
 
-En **Jugadores**, tocá **Ver duelo** para mirar partidas normales de amigos o partidas Ranked en vivo. Las manos y las cartas boca abajo quedan ocultas.
+Both players need compatible versions. If the game asks you to update, do it before playing.
 
-Podés mandar un **zumbido** cada 10 segundos. Al recibirlo, el dispositivo vibra si tenés la vibración activada y usás Android o un navegador compatible.
+- **Normal match:** create a room, join with a six-letter code or invite a friend.
+- **Ranked:** finds an opponent automatically and counts toward your ELO.
+- **Players:** friends, profiles, rankings and match history.
+- **Live duels:** watch your friends' normal matches and any Ranked match. Hands and face-down cards stay hidden.
 
-También podés [jugar desde el navegador](https://mdallagata.github.io/joey-landing/jugar/) con la misma cuenta de Google. La versión web de esta tanda es la 0.1.15.
+## Reporting bugs
 
-Entrá en **Online** con Google y configurá un nickname y una foto de perfil.
-
-- **Partida normal** permite crear una sala o unirse con un código de seis letras. También podés invitar a un jugador a un duelo normal desde **Jugadores**.
-- **Partida Ranked** busca rivales automáticamente. Las victorias elegibles dan una carta del set de Joey.
-- **Jugadores** muestra a tus amigos primero y a los demás conectados después. Podés abrir su perfil para ver el ELO, su colección y el historial de partidas entre ustedes.
-- **Invitaciones** permite aceptar o rechazar solicitudes de amistad. En el menú Online también ves quién está en línea o en duelo.
-
-Se juega con tu mazo de campaña. El chat avisa cuando llega un mensaje y silencia el juego mientras escuchás una nota de voz.
-
-## Reportar errores
-
-[Contanos qué pasó](https://mdallagata.github.io/joey-landing/reportar.html). Escribí qué pasó, en qué versión jugabas y cómo se puede repetir.
+[Tell us what happened](https://mdallagata.github.io/joey-landing/reportar.html): which version you were using and how to make it happen again. You need a Google account. Reports are private.
