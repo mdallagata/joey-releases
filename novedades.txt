@@ -1,3 +1,13 @@
+Versión 1.86
+- Arreglado: a veces se jugaba una carta de la mano que no era la que tocaste.
+- Arreglado: la carta temblaba con el dedo cerca del borde.
+- Si tocás una carta apurado, antes de que te toque, el juego se queda con esa.
+- Con una carta ya elegida, mover el dedo no la cambia por otra.
+- Windows: arreglado «No se pudo comprobar la versión» al buscar rival.
+- Panther Warrior e Insect Queen: al elegir el sacrificio se marcan solo los monstruos que podés sacrificar.
+- Celular: se fue el cartel que tapaba tus monstruos al elegir a quién atacar.
+- Celular: se fue el cartel «Tocá la pantalla para volver al menú».
+
 Versión 1.85
 - Los premios ahora vienen en un sobre: lo rasgás y salen las cartas de a una.
 - Desde el sobre podés sumar una carta a tu mazo.
