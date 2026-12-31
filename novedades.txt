@@ -1,3 +1,9 @@
+Versión 1.89
+- El ataque automático vuelve a atacar también a los monstruos boca abajo.
+- El torneo contra Joey queda guardado entre un duelo y el siguiente.
+- Podés seguir el torneo desde el menú o desde «Partidas en curso».
+- El torneo del día se descuenta recién al empezar el primer duelo.
+
 Versión 1.88
 - Torneo contra Joey: con la mitad de las cartas o más, podés jugar 3 por día.
 - El menú te dice cuántos torneos te quedan hoy.
