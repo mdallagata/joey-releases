@@ -1,3 +1,7 @@
+Versión 1.97
+- Corregidos los acentos en el cartel para elegir quién empieza.
+- Ajustes internos y mantenimiento.
+
 Versión 1.96
 - ¡Feliz año nuevo! Entrá antes del 16 de enero y llevate una carta de regalo.
 

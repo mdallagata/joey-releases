@@ -1,3 +1,7 @@
+Version 1.97
+- Fixed missing accents in the Spanish sign for choosing who goes first.
+- Internal adjustments and maintenance.
+
 Version 1.96
 - Happy New Year! Open the game before January 16 and get a free card.
 
@@ -55,17 +59,3 @@ Version 1.88
 - The menu shows how many tournaments you have left today.
 - If you swap a prize and get a duplicate again, you can reroll.
 - Duels are back to their original pace.
-
-Version 1.87
-- You need to update to play online.
-- Faster duels on phones: fewer messages and shorter waits between turns.
-- In Options, "Duel pace": choose fast or original.
-- Auto-attack only happens when it's obvious, and only on entering the Battle Phase.
-- Choose discards by tapping the card in your hand.
-- Holding your finger on your hand no longer enlarges cards as you pass over them.
-- Messages now always appear in the middle of the screen.
-- Casual match: invite friends directly, even from inside the room.
-- You can cancel a room you created.
-- Tapping the "wants a rematch" notice now takes you to play it.
-- Chat audio is louder.
-- A card that's already activated can't be canceled, just like the original.
