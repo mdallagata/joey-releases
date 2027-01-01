@@ -1,23 +1,35 @@
-### [English](README.md) · Español
+<div align="center">
+
+[English](README.md) · **Español**
+
+<img src="img/portada.svg" alt="Joey the Passion" width="100%">
 
 # Joey the Passion: port nativo (beta pública)
 
-Port no oficial, hecho por fans, de **Yu-Gi-Oh! Power of Chaos: Joey the Passion** (PC, 2004) para **Android, Windows y Mac**. En iPhone, iPad, Linux o cualquier otra computadora podés [jugarlo en el navegador](https://mdallagata.github.io/joey-landing/jugar/), sin instalar nada.
-El juego se reescribió en C con SDL3 a partir del estudio del ejecutable original. Sigue en beta: algunas animaciones pueden ser distintas del original.
+Jugá de nuevo contra Joey, ahora en el celular, la compu o el navegador. Ganá cartas, armá tu mazo y desafiá a tus amigos online: tu partida te sigue a todos lados.
+
+<a href="https://github.com/mdallagata/joey-releases/raw/main/joey.apk"><img alt="Android" src="https://img.shields.io/badge/Bajar%20para%20Android-3DDC84?style=for-the-badge&logo=android&logoColor=white"></a>
+<a href="https://github.com/mdallagata/joey-releases/raw/main/windows/joey_windows.zip"><img alt="Windows" src="https://img.shields.io/badge/Bajar%20para%20Windows-0078D4?style=for-the-badge"></a>
+<a href="https://github.com/mdallagata/joey-releases/raw/main/mac/app/Joey.zip"><img alt="Mac" src="https://img.shields.io/badge/Bajar%20para%20Mac-444444?style=for-the-badge&logo=apple&logoColor=white"></a>
+
+<a href="https://mdallagata.github.io/joey-landing/jugar/"><img alt="Browser" src="https://img.shields.io/badge/Jugar%20en%20el%20navegador-E8912D?style=for-the-badge"></a>
+<a href="https://discord.gg/F39Z9GmR7V"><img alt="Discord" src="https://img.shields.io/badge/Entr%C3%A1%20al%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
+
+**Última versión** · Android 2.01, Windows 186 y Joey.app 144
+
+**[Cómo se instala](#instalación)** · [Novedades](novedades.txt) · [Página](https://mdallagata.github.io/joey-landing/) · [Reportar un error](https://mdallagata.github.io/joey-landing/reportar.html)
+
+</div>
+
+Port no oficial y gratuito, hecho por fans, de **Yu-Gi-Oh! Power of Chaos: Joey the Passion** (PC, 2004). Se reescribió en C con SDL3 a partir del estudio del ejecutable original. Está en beta pública: algunas animaciones pueden ser distintas del original. En iPhone, iPad y Linux se juega desde el navegador.
 
 > **Este repo no incluye ningún archivo del juego original.** Para jugar necesitás tu propia copia de Joey the Passion para PC. De ahí salen `data.dat` (obligatorio) y `Voice.dat` (música y voces, opcional).
 > Proyecto personal, sin fines de lucro y sin relación con Konami. Yu-Gi-Oh! y Power of Chaos son marcas de sus respectivos dueños.
 
-**Última versión** · Android 2.01, Windows 186 y Joey.app 144
-
-[Novedades](novedades.txt) · [Página](https://mdallagata.github.io/joey-landing/) · [Reportar un error](https://mdallagata.github.io/joey-landing/reportar.html)
-
-**💬 [Entrá al Discord](https://discord.gg/F39Z9GmR7V)** para encontrar rivales, pedir ayuda y enterarte de las versiones nuevas.
-
 ## Índice
 
 - [Qué tiene](#qué-tiene)
-- [Instalación](#instalación): [Android](#android) · [Windows](#windows) · [Mac](#mac)
+- [Instalación](#instalación): [Android](#android) · [Windows](#windows) · [Mac](#mac) · [iPhone, iPad, Linux](#iphone-ipad-linux-y-otros)
 - [Imágenes en HD](#imágenes-en-hd-opcional)
 - [Online](#online)
 - [Comunidad](#comunidad)
@@ -51,25 +63,28 @@ El juego se reescribió en C con SDL3 a partir del estudio del ejecutable origin
 
 ## Instalación
 
-Tené a mano `data.dat`, de tu copia de PC. Si querés música y voces, buscá también `Voice.dat`.
+**Antes de empezar:** buscá `data.dat` en la carpeta de tu copia del juego de PC. Si querés música y voces, buscá también `Voice.dat`. No vienen en la descarga.
 
 En Windows y Mac podés jugar la campaña sin conexión y sin cuenta. Necesitás una cuenta de Google para jugar online, para guardar en la nube y para usar la versión de Android o la del navegador.
+
+> **¿Te apareció un aviso al instalar?** Es normal: el juego no está en las tiendas, así que el celular o la compu no lo conocen. En cada sección está qué tocar. Bajalo solo de este repo o de la [página](https://mdallagata.github.io/joey-landing/).
 
 ### Android
 
 Celular de 64 bits con Android 7 o posterior.
 
-1. Bajá [joey.apk](https://github.com/mdallagata/joey-releases/raw/main/joey.apk).
-2. Abrilo y aceptá instalar apps de origen desconocido si el celular lo pide.
-3. Pasá `data.dat` de tu copia de PC al celular. `Voice.dat` y `hd.dat` son opcionales.
-4. Abrí el juego, tocá **Elegir archivos** y seleccionalos.
-5. Entrá con Google.
+1. Copiá `data.dat` a la carpeta Descargas del celular, por cable USB o desde tu nube personal. `Voice.dat` y `hd.dat` son opcionales.
+2. Bajá [joey.apk](https://github.com/mdallagata/joey-releases/raw/main/joey.apk) en el celular y abrilo.
+3. Si el celular te lo pide, permití instalar desde el navegador. Si aparece Play Protect, tocá **Más detalles → Instalar de todas formas**.
+4. Abrí el juego, tocá **Elegir archivos** y seleccioná los que copiaste.
+5. Entrá con Google y tocá **Jugar**.
 
 ### Windows
 
 1. Bajá [joey_windows.zip](https://github.com/mdallagata/joey-releases/raw/main/windows/joey_windows.zip) y descomprimilo.
 2. Abrí `joey.exe`. Si aparece «Windows protegió su PC», elegí **Más información → Ejecutar de todas formas**.
 3. En el launcher, tocá **Elegir archivos** y seleccioná `data.dat` y, si los tenés, `Voice.dat` y `hd.dat`.
+4. Hacé clic en **Jugar**. Para jugar online y guardar en la nube, entrá con Google.
 
 Para actualizar, volvé a abrir `joey.exe` desde la misma carpeta.
 
@@ -78,8 +93,17 @@ Para actualizar, volvé a abrir `joey.exe` desde la misma carpeta.
 Chip Apple o Intel, macOS 11 o posterior.
 
 1. Bajá [Joey.zip](https://github.com/mdallagata/joey-releases/raw/main/mac/app/Joey.zip), descomprimilo y mové **Joey.app** a Aplicaciones.
-2. La primera vez, macOS avisa que no puede verificar al desarrollador. Entrá en **Configuración del Sistema → Privacidad y seguridad → Abrir igual**.
+2. Intentá abrirlo una vez. macOS avisa que no puede verificar al desarrollador. Entrá en **Ajustes del Sistema → Privacidad y seguridad** y tocá **Abrir igualmente**.
 3. En el launcher, tocá **Elegir archivos** y seleccioná `data.dat` y los opcionales.
+4. Hacé clic en **Jugar**. Para jugar online y guardar en la nube, entrá con Google.
+
+### iPhone, iPad, Linux y otros
+
+1. Abrí la [versión del navegador](https://mdallagata.github.io/joey-landing/jugar/) en Chrome, Safari o Edge.
+2. Tocá **Elegir archivos** y seleccioná `data.dat`. `Voice.dat` y `hd.dat` son opcionales.
+3. Entrá con Google y abrí el juego.
+
+En iPhone podés instalarlo desde **Compartir → Agregar a inicio**.
 
 ## Imágenes en HD (opcional)
 
