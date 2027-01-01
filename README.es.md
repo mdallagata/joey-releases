@@ -2,7 +2,7 @@
 
 [English](README.md) · **Español**
 
-<img src="img/portada.svg" alt="Joey the Passion" width="100%">
+<img src="img/banner.es.svg" alt="Joey the Passion" width="100%">
 
 # Joey the Passion: port nativo (beta pública)
 
@@ -17,7 +17,7 @@ Jugá de nuevo contra Joey, ahora en el celular, la compu o el navegador. Ganá 
 
 **Última versión** · Android 2.01, Windows 186 y Joey.app 144
 
-**[Cómo se instala](#instalación)** · [Novedades](novedades.txt) · [Página](https://mdallagata.github.io/joey-landing/) · [Reportar un error](https://mdallagata.github.io/joey-landing/reportar.html)
+**[Cómo se instala](#instalación)** · [Novedades](changelog.es.txt) · [Página](https://mdallagata.github.io/joey-landing/) · [Reportar un error](https://mdallagata.github.io/joey-landing/reportar.html)
 
 </div>
 

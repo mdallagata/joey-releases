@@ -17,7 +17,7 @@ Duel Joey again, now on your phone, your computer or your browser. Win cards, bu
 
 **Latest version** · Android 2.01, Windows 186 and Joey.app 144
 
-**[How to install](#installation)** · [What's new](novedades_en.txt) · [Website](https://mdallagata.github.io/joey-landing/) · [Report a bug](https://mdallagata.github.io/joey-landing/reportar.html)
+**[How to install](#installation)** · [What's new](changelog.txt) · [Website](https://mdallagata.github.io/joey-landing/) · [Report a bug](https://mdallagata.github.io/joey-landing/reportar.html)
 
 </div>
 

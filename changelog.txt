@@ -1,0 +1,82 @@
+Version 2.01
+- Android: the launcher is back to its full wooden look, and its buttons sound and vibrate when you tap them. Version 2.00 left it half done.
+- 7-day streak: the menu sign is new, with numbered days, today marked and how long until the pack.
+- Tap that sign and it explains how the streak works.
+
+Version 2.00
+- Online: the faces of your connected friends, with what each one is doing. Tap one to invite, chat or watch their duel.
+- The Online button shows how many people are connected, and Ranked, Random deck and Swapped decks show how many are looking for an opponent.
+- Ranked: the "How it works" button explains who you face, what you win and when you start losing a card. It's there before and during the search.
+- Every menu button has its icon.
+- The YOU WIN at the end can no longer be skipped: you see it in full.
+- Launcher: buttons sound and vibrate like the menu ones, and there is a single game language (launcher, menus and cards) plus one for the voices.
+- Android: when an update finishes, a window with "Open" appears. It works from the next update you install.
+- Mac: "Update and restart" installs the new version and opens the game again.
+- In a duel, the buttons at the bottom vibrate a little more when you tap them.
+
+Version 1.99
+- Phones in portrait: the window to choose or view cards (Deck, Graveyard) is new. Large cards in several rows you scroll with your finger, what the selected card does below, and big buttons. Press and hold a card to see it in full.
+- The hit that ends the duel has its own slow-motion finish.
+- Your online profile, Ranked and the duel summary show your percentage of all cards, with your Joey percentage next to it. For other players you see the Joey one.
+- The second Main Phase button is now translated in English.
+
+Version 1.98
+- Tournament against Joey: the 3-a-day limit now counts all cards, not just Joey's. With less than half, there is no limit.
+- Duelist Rank shows how many tournaments you have left today and both of your percentages: all cards and Joey cards only.
+- On tablets in portrait, Duelist Rank now fits the whole screen.
+
+Version 1.97
+- Fixed missing accents in the Spanish sign for choosing who goes first.
+- Internal adjustments and maintenance.
+
+Version 1.96
+- Happy New Year! Open the game before January 16 and get a free card.
+
+Version 1.95
+- A one-time adjustment for the public beta. If you had more than 175 distinct Joey cards, you keep 175 at random and all their copies. Check your decks.
+- After syncing, 141 more cards complete the 146-card Yugi set.
+- Ranked saves a lost card with your collection so a retry won't deduct it twice.
+- Android keeps daily streaks and tournament counts when merging saves.
+
+Version 1.94
+- The public beta is here!
+- Ranked: with 80% of the cards or less, you can win any card. Above that, it comes from your opponent's deck.
+- Ranked: with 90% of the cards or more, losing costs you a random card. Never one that is in your decks.
+- The duel result shows which card you lost.
+
+Version 1.93
+- Android: the update notice shows the right numbers for the new version and yours.
+- English: clearer texts in Online, and nothing is left in Spanish in Android notices.
+- The website is now available in English too.
+- Website: clearer installation steps and privacy information.
+
+Version 1.92
+- If you choose English, the cards switch to English too.
+- Android: the launcher is now fully in English if you choose that language.
+- Android: if data.dat is missing, "Play" tells you and lets you choose it.
+
+Version 1.91
+- The game in English: it asks for your language when you open it.
+- Your progress is safe if you use two accounts on the same device.
+- Player photos use less data.
+- "Rival away" no longer shows up by mistake when a rematch starts.
+- Nicknames and chat are shown exactly as each player wrote them.
+- Android: the update notice shows the right version number.
+- Security fixes.
+- You need to update to play online.
+
+Version 1.90
+- You need to update to play online.
+- Ranked: each duel counts only once for ELO.
+- Ranked: wins on time are confirmed with the server clock.
+- Short terms of use: you accept them once, when you enter Online.
+- Discord button in "About".
+- The sign changes to "Public beta" on January 1.
+- Android: your phone now recognizes it as a game.
+- Security fixes.
+
+Version 1.89
+- Auto-attack attacks face-down monsters again.
+- The tournament against Joey is saved between duels.
+- You can resume the tournament from the menu or from "Ongoing matches".
+- Today's tournament only counts once you start the first duel.
