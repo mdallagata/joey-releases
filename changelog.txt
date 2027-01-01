@@ -1,3 +1,10 @@
+Version 2.02
+- Packs: you now open them by tearing them with your finger or the mouse. The last pull is harder, it sounds like paper, and on phones it vibrates more and more.
+- Tournament against Joey: no daily limit.
+- Rematches: up to 2 in a row in online duels.
+- Fixed: the "wants a rematch" notice could appear when your opponent had already left.
+- Emojis: to send the giant one, press and hold it for 3 seconds. Then it rests for 20.
+
 Version 2.01
 - Android: the launcher is back to its full wooden look, and its buttons sound and vibrate when you tap them. Version 2.00 left it half done.
 - 7-day streak: the menu sign is new, with numbered days, today marked and how long until the pack.

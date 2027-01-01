@@ -1,3 +1,10 @@
+Versión 2.02
+- Sobres: ahora se abren rasgándolos con el dedo o con el mouse. El último tirón cuesta más, suena a papel y en el celular vibra cada vez más fuerte.
+- Torneo contra Joey: sin límite por día.
+- Revancha: hasta 2 seguidas en los duelos online.
+- Arreglado: el aviso «quiere revancha» podía aparecer cuando tu rival ya se había ido.
+- Emojis: para mandar el gigante hay que mantenerlo apretado 3 segundos, y después descansa 20.
+
 Versión 2.01
 - Android: el launcher vuelve a verse entero en madera y sus botones suenan y vibran al tocarlos. En la 2.00 había quedado a medias.
 - Racha de 7 días: el cartel del menú es nuevo, con los días numerados, el de hoy marcado y cuánto falta para el sobre.
