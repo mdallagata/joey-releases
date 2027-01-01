@@ -1,3 +1,8 @@
+Versión 1.98
+- Torneo contra Joey: el límite de 3 por día ahora cuenta todas las cartas, no solo las de Joey. Con menos de la mitad jugás sin límite.
+- Rango del duelista muestra cuántos torneos te quedan hoy y tu porcentaje de cartas de Joey.
+- En tablets en vertical, Rango del duelista entra completo en la pantalla.
+
 Versión 1.97
 - Corregidos los acentos en el cartel para elegir quién empieza.
 - Ajustes internos y mantenimiento.

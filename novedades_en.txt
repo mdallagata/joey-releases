@@ -1,3 +1,8 @@
+Version 1.98
+- Tournament against Joey: the 3-a-day limit now counts all cards, not just Joey's. With less than half, there is no limit.
+- Duelist Rank shows how many tournaments you have left today and your percentage of Joey cards.
+- On tablets in portrait, Duelist Rank now fits the whole screen.
+
 Version 1.97
 - Fixed missing accents in the Spanish sign for choosing who goes first.
 - Internal adjustments and maintenance.
@@ -53,9 +58,3 @@ Version 1.89
 - The tournament against Joey is saved between duels.
 - You can resume the tournament from the menu or from "Ongoing matches".
 - Today's tournament only counts once you start the first duel.
-
-Version 1.88
-- Tournament against Joey: with half the cards or more, you can play 3 a day.
-- The menu shows how many tournaments you have left today.
-- If you swap a prize and get a duplicate again, you can reroll.
-- Duels are back to their original pace.
