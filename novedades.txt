@@ -1,3 +1,9 @@
+Versión 1.94
+- ¡Empezó la beta pública!
+- Ranked: con el 80 % de las cartas o menos podés ganar cualquiera. Con más, sale del mazo del rival.
+- Ranked: con el 90 % de las cartas o más, si perdés, perdés una carta al azar. Nunca una que esté en tus mazos.
+- El resultado del duelo te muestra qué carta perdiste.
+
 Versión 1.93
 - Android: el aviso de actualización muestra bien la versión nueva y la tuya.
 - Inglés: textos más claros en Online, y ya no queda nada en castellano en los avisos de Android.

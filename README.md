@@ -1,6 +1,6 @@
 ### English · [Español](README.es.md)
 
-# Joey the Passion: native port (closed beta)
+# Joey the Passion: native port (public beta)
 
 Unofficial, fan-made port of **Yu-Gi-Oh! Power of Chaos: Joey the Passion** (PC, 2004) for **Android, Windows and Mac**. You can also [play in your browser](https://mdallagata.github.io/joey-landing/jugar/).
 The game was rewritten in C with SDL3 by studying the original executable. It is still a beta: some animations may differ from the original.
@@ -8,7 +8,7 @@ The game was rewritten in C with SDL3 by studying the original executable. It is
 > **This repo contains no files from the original game.** To play, you need your own copy of Joey the Passion for PC. That is where `data.dat` (required) and `Voice.dat` (voices, optional) come from.
 > Personal, non-profit project, not affiliated with Konami. Yu-Gi-Oh! and Power of Chaos are trademarks of their respective owners.
 
-**Latest version** · Android 1.93, Windows 178 and Joey.app 136
+**Latest version** · Android 1.94, Windows 179 and Joey.app 137
 
 [Website](https://mdallagata.github.io/joey-landing/) · [Report a bug](https://mdallagata.github.io/joey-landing/reportar.html)
 

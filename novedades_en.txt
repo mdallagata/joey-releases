@@ -1,3 +1,9 @@
+Version 1.94
+- The public beta is here!
+- Ranked: with 80% of the cards or less, you can win any card. Above that, it comes from your opponent's deck.
+- Ranked: with 90% of the cards or more, losing costs you a random card. Never one that is in your decks.
+- The duel result shows which card you lost.
+
 Version 1.93
 - Android: the update notice shows the right numbers for the new version and yours.
 - English: clearer texts in Online, and nothing is left in Spanish in Android notices.
@@ -80,32 +86,4 @@ Version 1.85
 - Safer online: both players' decks and moves are checked.
 - Entering Online is lighter.
 - If there's an announcement for everyone, you'll see it in the game.
-- You need to update to play online.
-
-Version 1.84
-- "Random deck" and "Swapped decks" are now two separate modes in the Online menu.
-- Both have "Find opponent", with no need to create a room.
-- Random deck: both play with the same randomly drawn deck.
-- Swapped decks: you no longer pick a deck, your last winning deck is used.
-- Each mode explains how to play, including Quick match and Ranked.
-- Ranked: going 10 minutes without playing loses the duel. You see the time left and get a warning.
-- Ranked matches by cards first (up to 20% difference), then by ELO. It shows your search range and whether you'll match each player.
-- Ranked: with over 50% of the cards, your prize comes from your opponent's deck.
-- The Tournament against Joey closes when you have 50% of the cards; Single duel is always open.
-- New "Closed beta" badge for everyone already playing. No one else will be able to get it.
-- Ranked Season 1 starts January 1: everyone begins at 1000 ELO.
-- Chat, friend messages, emojis and buzz work while you wait for your opponent.
-- Minimize match moved to the menu.
-- The buzz vibrates harder on phones.
-- The exploding emoji is more over the top.
-- The share image shows the duel type and each player's card percentage, and photos are no longer dark.
-- The enlarged card no longer spills out of its frame.
-- 100% collection counts Joey's 350 cards.
-- Fixed: "Couldn't upload the move (401)" froze the match.
-- Beast of Gilfer, Berfomet and Dreamsprite ask before using their effect: you can say no.
-- Perfectly Ultimate Great Moth appears where Petit Moth was.
-- Gust can also destroy an equipped Cocoon of Evolution.
-- Magic Drain and Magic Jammer no longer respond to Cocoon of Evolution.
-- The CPU makes better use of Jowgen, Graverobber's Retribution and healing cards.
-- All 350 Joey cards have now been tested in 10 or more duels of the original game.
 - You need to update to play online.
