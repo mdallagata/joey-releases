@@ -2,15 +2,17 @@
 
 # Joey the Passion: port nativo (beta pública)
 
-Port no oficial, hecho por fans, de **Yu-Gi-Oh! Power of Chaos: Joey the Passion** (PC, 2004) para **Android, Windows y Mac**. También podés [jugarlo en el navegador](https://mdallagata.github.io/joey-landing/jugar/).
+Port no oficial, hecho por fans, de **Yu-Gi-Oh! Power of Chaos: Joey the Passion** (PC, 2004) para **Android, Windows y Mac**. En iPhone, iPad, Linux o cualquier otra computadora podés [jugarlo en el navegador](https://mdallagata.github.io/joey-landing/jugar/), sin instalar nada.
 El juego se reescribió en C con SDL3 a partir del estudio del ejecutable original. Sigue en beta: algunas animaciones pueden ser distintas del original.
 
-> **Este repo no incluye ningún archivo del juego original.** Para jugar necesitás tu propia copia de Joey the Passion para PC. De ahí salen `data.dat` (obligatorio) y `Voice.dat` (voces, opcional).
+> **Este repo no incluye ningún archivo del juego original.** Para jugar necesitás tu propia copia de Joey the Passion para PC. De ahí salen `data.dat` (obligatorio) y `Voice.dat` (música y voces, opcional).
 > Proyecto personal, sin fines de lucro y sin relación con Konami. Yu-Gi-Oh! y Power of Chaos son marcas de sus respectivos dueños.
 
 **Última versión** · Android 2.01, Windows 186 y Joey.app 144
 
-[Página](https://mdallagata.github.io/joey-landing/) · [Reportar un error](https://mdallagata.github.io/joey-landing/reportar.html)
+[Novedades](novedades.txt) · [Página](https://mdallagata.github.io/joey-landing/) · [Reportar un error](https://mdallagata.github.io/joey-landing/reportar.html)
+
+**💬 [Entrá al Discord](https://discord.gg/F39Z9GmR7V)** para encontrar rivales, pedir ayuda y enterarte de las versiones nuevas.
 
 ## Índice
 
@@ -18,26 +20,44 @@ El juego se reescribió en C con SDL3 a partir del estudio del ejecutable origin
 - [Instalación](#instalación): [Android](#android) · [Windows](#windows) · [Mac](#mac)
 - [Imágenes en HD](#imágenes-en-hd-opcional)
 - [Online](#online)
+- [Comunidad](#comunidad)
 - [Reportar errores](#reportar-errores)
 
 ## Qué tiene
 
+**Para jugar solo**
+
 - Campaña completa contra Joey, con niveles, rachas y premios de cartas.
-- Las 350 cartas del set de Joey, con sus efectos.
+- Las 350 cartas del set de Joey y las 146 del de Yugi, con sus efectos.
 - Modo Torneo (al mejor de 3 contra Joey), rango del duelista y repeticiones.
-- Duelo vertical y controles táctiles en el celular. En PC se juega como el original.
-- Gráficos y letras nítidos en Full HD, 2K y 4K, sin bordes negros en pantallas 16:9.
-- ATK y DEF siempre a la vista en el campo.
+- Duelos con mazo aleatorio o con los mazos invertidos.
+- Terminá un duelo por día durante siete días y ganás un sobre con una carta.
 - Joey comenta el duelo con su voz y sus frases originales.
-- Duelos online, privados o Ranked, con amigos, chat, notas de voz, espectadores y revancha.
+
+**Online**
+
+- Duelos privados y Ranked y torneos con amigos, con temporadas, revancha y varias partidas a la vez.
+- Amigos, perfiles, rankings, chat, emojis y notas de voz.
+- Duelos en vivo para mirar.
 - Guardado en la nube con tu cuenta de Google: el mismo progreso en todos tus equipos.
+
+**En tu pantalla**
+
+- Duelo vertical y controles táctiles en el celular. En PC se juega como el original.
+- 60 FPS, velocidad ajustable y gráficos y letras nítidos en Full HD, 2K y 4K, sin bordes negros en pantallas 16:9.
+- ATK y DEF siempre a la vista en el campo.
+- En castellano y en inglés, con el idioma de las voces aparte.
 - Se actualiza solo.
 
 ## Instalación
 
-Necesitás una cuenta de Google. La primera vez también hace falta internet. Después podés jugar la campaña sin conexión.
+Tené a mano `data.dat`, de tu copia de PC. Si querés música y voces, buscá también `Voice.dat`.
+
+En Windows y Mac podés jugar la campaña sin conexión y sin cuenta. Necesitás una cuenta de Google para jugar online, para guardar en la nube y para usar la versión de Android o la del navegador.
 
 ### Android
+
+Celular de 64 bits con Android 7 o posterior.
 
 1. Bajá [joey.apk](https://github.com/mdallagata/joey-releases/raw/main/joey.apk).
 2. Abrilo y aceptá instalar apps de origen desconocido si el celular lo pide.
@@ -70,10 +90,15 @@ El juego puede usar imágenes de la interfaz en mayor resolución desde un archi
 Los dos jugadores necesitan versiones compatibles. Si el juego te pide actualizar, hacelo antes de jugar.
 
 - **Partida normal:** creá una sala, entrá con un código de seis letras o invitá a un amigo.
-- **Ranked:** busca rival automáticamente y cuenta para el ELO.
+- **Ranked:** busca rival automáticamente y cuenta para el ELO. Si ganás, te llevás una carta. Si tenés el 90 % de las cartas o más, perder te cuesta una, nunca de las que usás en tus mazos.
+- **Mazo aleatorio y Mazo invertido:** partidas rápidas con mazos que no elegís.
 - **Jugadores:** amigos, perfiles, rankings e historial.
 - **Duelos en vivo:** mirá partidas normales de tus amigos y cualquier Ranked. Las manos y las cartas boca abajo quedan ocultas.
 
+## Comunidad
+
+El [servidor de Discord](https://discord.gg/F39Z9GmR7V) es el lugar para encontrar con quién jugar, pedir ayuda con la instalación y proponer ideas.
+
 ## Reportar errores
 
-[Contanos qué pasó](https://mdallagata.github.io/joey-landing/reportar.html): qué versión usabas y cómo se puede repetir. Necesitás una cuenta de Google. Los reportes son privados.
+[Contanos qué pasó](https://mdallagata.github.io/joey-landing/reportar.html): qué versión usabas y cómo se puede repetir. Necesitás una cuenta de Google. Los reportes son privados. También podés contarlo en [Discord](https://discord.gg/F39Z9GmR7V).
