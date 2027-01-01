@@ -1,3 +1,14 @@
+Versión 2.00
+- Online: las caras de tus amigos conectados, con lo que está haciendo cada uno. Tocá una para invitar, chatear o ver su duelo.
+- El botón Online muestra cuánta gente hay conectada, y los de Ranked, Mazo aleatorio y Mazo invertido, cuántos están buscando rival.
+- Ranked: el botón «Cómo funciona» explica quién te toca, qué ganás y desde cuándo perdés una carta. Está antes de buscar y mientras buscás.
+- Todos los botones de los menús tienen su icono.
+- El YOU WIN del final ya no se saltea: se ve entero.
+- Launcher: los botones suenan y vibran como los del menú, y hay un solo idioma del juego (launcher, menús y cartas) y otro para las voces.
+- Android: cuando termina una actualización aparece un cartel con «Abrir». Vale desde la próxima que instales.
+- Mac: «Actualizar y reiniciar» instala la versión nueva y vuelve a abrir el juego.
+- En el duelo, los botones de abajo vibran un poco más al tocarlos.
+
 Versión 1.99
 - Celular en vertical: la ventana para elegir o mirar cartas (mazo, cementerio) es nueva. Cartas grandes en varias filas que se corren con el dedo, abajo lo que hace la elegida y botones grandes. Mantené apretada una carta para verla entera.
 - El golpe que termina el duelo tiene su propio cierre, en cámara lenta.

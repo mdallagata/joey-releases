@@ -1,3 +1,14 @@
+Version 2.00
+- Online: the faces of your connected friends, with what each one is doing. Tap one to invite, chat or watch their duel.
+- The Online button shows how many people are connected, and Ranked, Random deck and Swapped decks show how many are looking for an opponent.
+- Ranked: the "How it works" button explains who you face, what you win and when you start losing a card. It's there before and during the search.
+- Every menu button has its icon.
+- The YOU WIN at the end can no longer be skipped: you see it in full.
+- Launcher: buttons sound and vibrate like the menu ones, and there is a single game language (launcher, menus and cards) plus one for the voices.
+- Android: when an update finishes, a window with "Open" appears. It works from the next update you install.
+- Mac: "Update and restart" installs the new version and opens the game again.
+- In a duel, the buttons at the bottom vibrate a little more when you tap them.
+
 Version 1.99
 - Phones in portrait: the window to choose or view cards (Deck, Graveyard) is new. Large cards in several rows you scroll with your finger, what the selected card does below, and big buttons. Press and hold a card to see it in full.
 - The hit that ends the duel has its own slow-motion finish.
