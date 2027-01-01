@@ -1,3 +1,6 @@
+Version 1.96
+- Happy New Year! Open the game before January 16 and get a free card.
+
 Version 1.95
 - A one-time adjustment for the public beta. If you had more than 175 distinct Joey cards, you keep 175 at random and all their copies. Check your decks.
 - After syncing, 141 more cards complete the 146-card Yugi set.
@@ -66,13 +69,3 @@ Version 1.87
 - Tapping the "wants a rematch" notice now takes you to play it.
 - Chat audio is louder.
 - A card that's already activated can't be canceled, just like the original.
-
-Version 1.86
-- Fixed: sometimes a different card from your hand was played than the one you tapped.
-- Fixed: the card shook when your finger was near the edge.
-- If you tap a card quickly, before your turn, the game keeps that one.
-- Once a card is picked, moving your finger won't switch to another.
-- Windows: fixed "Couldn't check the version" when finding an opponent.
-- Panther Warrior and Insect Queen: only monsters you can Tribute are highlighted.
-- Phone: removed the message that covered your monsters when choosing a target.
-- Phone: removed the "Tap the screen to return to menu" message.

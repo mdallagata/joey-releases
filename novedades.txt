@@ -1,3 +1,6 @@
+Versión 1.96
+- ¡Feliz año nuevo! Entrá antes del 16 de enero y llevate una carta de regalo.
+
 Versión 1.95
 - La beta nivela las colecciones una sola vez. Si tenías más de 175 cartas distintas de Joey, conservás 175 al azar y todas sus copias. Revisá tus mazos.
 - Después de sincronizar se suman 141 cartas y se completa el conjunto de 146 de Yugi.
