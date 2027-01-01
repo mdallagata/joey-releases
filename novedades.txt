@@ -1,6 +1,12 @@
+Versión 1.99
+- Celular en vertical: la ventana para elegir o mirar cartas (mazo, cementerio) es nueva. Cartas grandes en varias filas que se corren con el dedo, abajo lo que hace la elegida y botones grandes. Mantené apretada una carta para verla entera.
+- El golpe que termina el duelo tiene su propio cierre, en cámara lenta.
+- Tu perfil online, Ranked y el resumen del duelo muestran tu porcentaje de todas las cartas y, al lado, el de las de Joey. En los demás jugadores se ve el de Joey.
+- En inglés, el botón de la segunda fase principal ya sale traducido.
+
 Versión 1.98
 - Torneo contra Joey: el límite de 3 por día ahora cuenta todas las cartas, no solo las de Joey. Con menos de la mitad jugás sin límite.
-- Rango del duelista muestra cuántos torneos te quedan hoy y tu porcentaje de cartas de Joey.
+- Rango del duelista muestra cuántos torneos te quedan hoy y tus dos porcentajes: el de todas las cartas y el de las de Joey.
 - En tablets en vertical, Rango del duelista entra completo en la pantalla.
 
 Versión 1.97

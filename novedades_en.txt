@@ -1,6 +1,12 @@
+Version 1.99
+- Phones in portrait: the window to choose or view cards (Deck, Graveyard) is new. Large cards in several rows you scroll with your finger, what the selected card does below, and big buttons. Press and hold a card to see it in full.
+- The hit that ends the duel has its own slow-motion finish.
+- Your online profile, Ranked and the duel summary show your percentage of all cards, with your Joey percentage next to it. For other players you see the Joey one.
+- The second Main Phase button is now translated in English.
+
 Version 1.98
 - Tournament against Joey: the 3-a-day limit now counts all cards, not just Joey's. With less than half, there is no limit.
-- Duelist Rank shows how many tournaments you have left today and your percentage of Joey cards.
+- Duelist Rank shows how many tournaments you have left today and both of your percentages: all cards and Joey cards only.
 - On tablets in portrait, Duelist Rank now fits the whole screen.
 
 Version 1.97
