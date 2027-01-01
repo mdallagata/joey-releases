@@ -1,3 +1,9 @@
+Versión 1.95
+- La beta nivela las colecciones una sola vez. Si tenías más de 175 cartas distintas de Joey, conservás 175 al azar y todas sus copias. Revisá tus mazos.
+- Después de sincronizar se suman 141 cartas y se completa el conjunto de 146 de Yugi.
+- Ranked guarda la pérdida de una carta junto con tu colección para que un reintento no vuelva a descontarla.
+- Android conserva las rachas diarias y el uso de torneos al combinar partidas.
+
 Versión 1.94
 - ¡Empezó la beta pública!
 - Ranked: con el 80 % de las cartas o menos podés ganar cualquiera. Con más, sale del mazo del rival.

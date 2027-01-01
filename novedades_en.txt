@@ -1,3 +1,9 @@
+Version 1.95
+- A one-time adjustment for the public beta. If you had more than 175 distinct Joey cards, you keep 175 at random and all their copies. Check your decks.
+- After syncing, 141 more cards complete the 146-card Yugi set.
+- Ranked saves a lost card with your collection so a retry won't deduct it twice.
+- Android keeps daily streaks and tournament counts when merging saves.
+
 Version 1.94
 - The public beta is here!
 - Ranked: with 80% of the cards or less, you can win any card. Above that, it comes from your opponent's deck.
@@ -70,20 +76,3 @@ Version 1.86
 - Panther Warrior and Insect Queen: only monsters you can Tribute are highlighted.
 - Phone: removed the message that covered your monsters when choosing a target.
 - Phone: removed the "Tap the screen to return to menu" message.
-
-Version 1.85
-- Prizes now come in a pack: tear it open and the cards come out one by one.
-- You can add a card to your deck straight from the pack.
-- 7-day streak: play at least one duel a day and get a gift pack on day seven.
-- Cards that last a number of turns now show a turn counter.
-- An icon shows when a card's type or attribute is changed.
-- Prohibition shows which card was named.
-- Phase plates flip and light up like in the original.
-- Two missing sounds from the original are back.
-- Ceremonial Bell: you see your opponent's hand while it's on the field.
-- Respect Play shows the hand only on the proper turn.
-- Important security fix on PC and Mac.
-- Safer online: both players' decks and moves are checked.
-- Entering Online is lighter.
-- If there's an announcement for everyone, you'll see it in the game.
-- You need to update to play online.
