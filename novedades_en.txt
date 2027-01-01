@@ -1,3 +1,11 @@
+Version 2.03
+- Challenges with a bet: when you challenge someone you can bet 1 to 5 cards. They are picked at random from the ones you don't use in your decks, nobody sees them until the end, and the winner takes the other player's. Both players need this version. There are no bets in Ranked.
+- When someone challenges you with a bet, a new scene lets you accept, play without the bet or decline.
+- New animations: when you rank up, when you get 3 or more online wins in a row, and when you win a tournament.
+- 10 new emojis in online duels, including the sunglasses and several meme ones.
+- When the wait for your opponent ends, the game lets you know with a short sound and a vibration.
+- Buzz: the button is always there, on your turn too.
+
 Version 2.02
 - Packs: you now open them by tearing them with your finger or the mouse. The last pull is harder, it sounds like paper, and on phones it vibrates more and more.
 - Tournament against Joey: no daily limit.

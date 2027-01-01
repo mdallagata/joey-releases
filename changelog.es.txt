@@ -1,3 +1,11 @@
+Versión 2.03
+- Desafíos con apuesta: al desafiar a alguien podés apostar de 1 a 5 cartas. Salen al azar entre las que no usás en tus mazos, nadie las ve hasta el final y el que gana se lleva las del otro. Los dos necesitan esta versión. En Ranked no hay apuestas.
+- Cuando te desafían con una apuesta, aparece una escena nueva para aceptar, jugar sin apuesta o rechazar.
+- Animaciones nuevas: al subir de rango, al sumar 3 o más victorias online seguidas y al ganar un torneo.
+- 10 emojis nuevos en los duelos online, con los lentes de sol y varios de meme.
+- Cuando termina la espera por tu rival, el juego te avisa con un sonido corto y una vibración.
+- Zumbido: el botón está siempre a mano, también en tu turno.
+
 Versión 2.02
 - Sobres: ahora se abren rasgándolos con el dedo o con el mouse. El último tirón cuesta más, suena a papel y en el celular vibra cada vez más fuerte.
 - Torneo contra Joey: sin límite por día.
