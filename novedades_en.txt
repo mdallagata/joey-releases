@@ -1,3 +1,8 @@
+Version 2.01
+- Android: the launcher is back to its full wooden look, and its buttons sound and vibrate when you tap them. Version 2.00 left it half done.
+- 7-day streak: the menu sign is new, with numbered days, today marked and how long until the pack.
+- Tap that sign and it explains how the streak works.
+
 Version 2.00
 - Online: the faces of your connected friends, with what each one is doing. Tap one to invite, chat or watch their duel.
 - The Online button shows how many people are connected, and Ranked, Random deck and Swapped decks show how many are looking for an opponent.

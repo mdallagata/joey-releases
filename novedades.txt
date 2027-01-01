@@ -1,3 +1,8 @@
+Versión 2.01
+- Android: el launcher vuelve a verse entero en madera y sus botones suenan y vibran al tocarlos. En la 2.00 había quedado a medias.
+- Racha de 7 días: el cartel del menú es nuevo, con los días numerados, el de hoy marcado y cuánto falta para el sobre.
+- Tocá ese cartel y te explica cómo funciona la racha.
+
 Versión 2.00
 - Online: las caras de tus amigos conectados, con lo que está haciendo cada uno. Tocá una para invitar, chatear o ver su duelo.
 - El botón Online muestra cuánta gente hay conectada, y los de Ranked, Mazo aleatorio y Mazo invertido, cuántos están buscando rival.
