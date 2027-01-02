@@ -1,3 +1,8 @@
+Version 2.06
+- Tournament chat: everyone who has joined can talk from the tournament screen before, during and after it. In a tournament duel it is one more tab in the chat.
+- In the tournament chat, tap a message to block or report whoever wrote it.
+- 6-player tournaments and tournaments with random or swapped decks: they are in the game but don't work yet. They will be switched on later without another update; for now, create regular tournaments for 4 or 8.
+
 Version 2.05
 - Online: 5 minutes without a move is a loss. This applies to every match; it used to be 10 minutes in Ranked and 1 hour elsewhere.
 - Online tournaments: everyone now sees the champion scene, with their photo and name.

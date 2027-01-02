@@ -15,7 +15,7 @@ Duel Joey again, now on your phone, your computer or your browser. Win cards, bu
 <a href="https://mdallagata.github.io/joey-landing/jugar/"><img alt="Browser" src="https://img.shields.io/badge/Play%20in%20your%20browser-E8912D?style=for-the-badge"></a>
 <a href="https://discord.gg/F39Z9GmR7V"><img alt="Discord" src="https://img.shields.io/badge/Join%20the%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
 
-**Latest version** · Android 2.05, Windows 190 and Joey.app 148
+**Latest version** · Android 2.06, Windows 191 and Joey.app 149
 
 **[How to install](#installation)** · [What's new](changelog.txt) · [Website](https://mdallagata.github.io/joey-landing/) · [Report a bug](https://mdallagata.github.io/joey-landing/reportar.html)
 

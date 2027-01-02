@@ -1,3 +1,8 @@
+Versión 2.06
+- Chat del torneo: los anotados pueden escribirse desde la pantalla del torneo, antes, durante y después. En un duelo del torneo es una pestaña más del chat.
+- En el chat del torneo, tocá un mensaje para bloquear o denunciar a quien lo escribió.
+- Torneos de 6 jugadores y torneos con mazo aleatorio o invertido: ya están en el juego, pero todavía no funcionan. Se van a activar más adelante sin otra actualización; por ahora, creá torneos normales de 4 u 8.
+
 Versión 2.05
 - Online: si alguien pasa 5 minutos sin jugar, pierde. Vale para todas las partidas; antes eran 10 minutos en Ranked y 1 hora en las demás.
 - Torneos online: la escena del campeón ahora la ven todos, con su foto y su nombre.
