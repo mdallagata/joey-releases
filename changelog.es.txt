@@ -1,3 +1,8 @@
+Versión 2.04
+- Monstruos de 2500 ATK o más: cuando entran en un duelo, aparecen con una escena propia. Un toque la adelanta.
+- Perfil, Ranked y resumen: ahora ves el porcentaje de todas las cartas de tus rivales, no solo las de Joey.
+- Emojis al ver duelos: ahora andan todos. Antes, los que se sumaron después de los 10 primeros no le llegaban a nadie.
+
 Versión 2.03
 - Desafíos con apuesta: al desafiar a alguien podés apostar de 1 a 5 cartas. Salen al azar entre las que no usás en tus mazos, nadie las ve hasta el final y el que gana se lleva las del otro. Los dos necesitan esta versión. En Ranked no hay apuestas.
 - Cuando te desafían con una apuesta, aparece una escena nueva para aceptar, jugar sin apuesta o rechazar.

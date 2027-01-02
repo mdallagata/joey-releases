@@ -15,7 +15,7 @@ Jugá de nuevo contra Joey, ahora en el celular, la compu o el navegador. Ganá 
 <a href="https://mdallagata.github.io/joey-landing/jugar/"><img alt="Browser" src="https://img.shields.io/badge/Jugar%20en%20el%20navegador-E8912D?style=for-the-badge"></a>
 <a href="https://discord.gg/F39Z9GmR7V"><img alt="Discord" src="https://img.shields.io/badge/Entr%C3%A1%20al%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
 
-**Última versión** · Android 2.03, Windows 188 y Joey.app 146
+**Última versión** · Android 2.04, Windows 189 y Joey.app 147
 
 **[Cómo se instala](#instalación)** · [Novedades](changelog.es.txt) · [Página](https://mdallagata.github.io/joey-landing/) · [Reportar un error](https://mdallagata.github.io/joey-landing/reportar.html)
 
