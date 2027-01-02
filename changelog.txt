@@ -1,3 +1,8 @@
+Version 2.05
+- Online: 5 minutes without a move is a loss. This applies to every match; it used to be 10 minutes in Ranked and 1 hour elsewhere.
+- Online tournaments: everyone now sees the champion scene, with their photo and name.
+- Both players need this version to play online.
+
 Version 2.04
 - Monsters with 2500 ATK or more get their own entrance scene in duels. Tap to skip it.
 - Profile, Ranked and summary: you now see your opponents' share of all the cards, not just Joey's.
@@ -51,9 +56,3 @@ Version 1.97
 
 Version 1.96
 - Happy New Year! Open the game before January 16 and get a free card.
-
-Version 1.95
-- A one-time adjustment for the public beta. If you had more than 175 distinct Joey cards, you keep 175 at random and all their copies. Check your decks.
-- After syncing, 141 more cards complete the 146-card Yugi set.
-- Ranked saves a lost card with your collection so a retry won't deduct it twice.
-- Android keeps daily streaks and tournament counts when merging saves.
